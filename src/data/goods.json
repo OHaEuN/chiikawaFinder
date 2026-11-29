@@ -4053,34 +4053,6 @@
     ]
   },
   {
-    "id": "cm-4570189213295",
-    "name": "ちいかわクリニック Tシャツ ナースたち ホワイト",
-    "brand": "치이카와 마켓",
-    "category": "의류",
-    "releaseDate": "2026-11-27",
-    "price": "4,180엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189213295_1.jpg?v=1794361848",
-    "buyUrl": "https://chiikawamarket.jp/products/4570189213295",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ナース服のキャラクターがかわいい、クリックらしい優しい色の着やすいデザイン。ちいかわたちと一緒に健康を一緒に見つめよう！ サイズ（約）： Sサイズ：着丈65cm×身幅50cm×肩幅46cm×袖丈18cm Mサイズ：着丈69cm×身幅54cm×肩幅50cm×袖丈20cm Lサイズ：着丈73cm×身幅58cm×肩幅54cm",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "kabutomushi",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya"
-    ],
-    "available": true,
-    "sources": [
-      "https://chiikawamarket.jp/products/4570189213295"
-    ]
-  },
-  {
     "id": "cm-4570189213479",
     "name": "ちいかわクリニック スウェットカーディガン ドクター オフホワイト",
     "brand": "치이카와 마켓",
@@ -8367,7 +8339,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-26"
     ],
@@ -8436,7 +8408,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-26"
     ],
@@ -17416,7 +17388,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-10-29"
     ],
@@ -18958,7 +18930,7 @@
       "usagi",
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4995502124704"
     ]
@@ -46266,7 +46238,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4977324144436"
     ]
@@ -57114,181 +57086,6 @@
     "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4550213591988"
-    ]
-  },
-  {
-    "id": "cm-4570189203982",
-    "name": "パッカブルレインポンチョ カエル みんな チャコール",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-05-22",
-    "price": "4,950엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189203982_0.jpg?v=1779105121",
-    "buyUrl": "https://chiikawamarket.jp/products/4570189203982",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "急な雨に備える、パッカブル仕様のレインポンチョ。 コンパクトに折りたたんで持ち運べるため、バッグに常備しておけば外出先でも安心です。 ゆったりとしたシルエットで動きやすく、着脱もスムーズ。 大人サイズと子供サイズを展開しているため、親子でお揃いコーデも楽しめます。 サイズ（約）： 大人：前丈90×着丈103×肩幅152",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": true,
-    "restocks": [
-      "2026-05-28"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4570189203982"
-    ]
-  },
-  {
-    "id": "cm-4570189204002",
-    "name": "パッカブルレインポンチョ ウラヤハボウズ うさぎ ベージュ",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-05-22",
-    "price": "4,950엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189204002_0_507e6524-b282-47af-97a2-d6e78170bf04.jpg?v=1779105208",
-    "buyUrl": "https://chiikawamarket.jp/products/4570189204002",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "急な雨に備える、パッカブル仕様のレインポンチョ。 コンパクトに折りたたんで持ち運べるため、バッグに常備しておけば外出先でも安心です。 ゆったりとしたシルエットで動きやすく、着脱もスムーズ。 大人サイズと子供サイズを展開しているため、親子でお揃いコーデも楽しめます。 サイズ（約）： 大人：前丈90×着丈103×肩幅152",
-    "characters": [
-      "usagi"
-    ],
-    "available": true,
-    "restocks": [
-      "2026-05-28"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4570189204002"
-    ]
-  },
-  {
-    "id": "cm-4970093800107",
-    "name": "ビーチボール（流れ星）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2025-02-07",
-    "price": "1,210엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4970093800107_1.jpg?v=1738738380",
-    "buyUrl": "https://chiikawamarket.jp/products/4970093800107",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ビーチボールの中で流れ星もふくらむ、マスコットいりビーチボール。流れ星は裏と表で顔がかわる！ ボール表面にはちいかわたちのイラスト入り。 ※対象年齢 3歳以上 サイズ（約）： 本体：H250×W250×D250mm パッケージ：H220×W178×D20mm 重さ（約）：85g 材質：PVC(ノンフタル酸)、塗膜あり ",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "restocks": [
-      "2025-02-27",
-      "2025-03-13",
-      "2025-04-10",
-      "2025-05-22",
-      "2026-05-28"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4970093800107"
-    ]
-  },
-  {
-    "id": "cm-4994209318256",
-    "name": "刺繍ミニトート（ラッコ）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2025-12-19",
-    "price": "2,200엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4994209318256_1.jpg?v=1765943206",
-    "buyUrl": "https://chiikawamarket.jp/products/4994209318256",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ちょっとしたお出かけに便利なミニサイズ♪大きめ刺繍もワンカラーなので大人っぽい雰囲気になります！ サイズ（約）：H220×W200mm（取っ手部分除く） 材質：綿 製造地：中国",
-    "characters": [
-      "rakko"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-01-08",
-      "2026-05-28"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4994209318256"
-    ]
-  },
-  {
-    "id": "cm-4994209318270",
-    "name": "刺繍ミニトート（古本屋）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2025-12-19",
-    "price": "2,200엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4994209318270_1.jpg?v=1765943249",
-    "buyUrl": "https://chiikawamarket.jp/products/4994209318270",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ちょっとしたお出かけに便利なミニサイズ♪大きめ刺繍もワンカラーなので大人っぽい雰囲気になります！ サイズ（約）：H220×W200mm（取っ手部分除く） 材質：綿 製造地：中国",
-    "characters": [
-      "furuhonya"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-01-08",
-      "2026-05-28"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4994209318270"
-    ]
-  },
-  {
-    "id": "cm-4994209318287",
-    "name": "刺繍ミニトート（あのこ）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2025-12-19",
-    "price": "2,200엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4994209318287_1.jpg?v=1765943276",
-    "buyUrl": "https://chiikawamarket.jp/products/4994209318287",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ちょっとしたお出かけに便利なミニサイズ♪大きめ刺繍もワンカラーなので大人っぽい雰囲気になります！ サイズ（約）：H220×W200mm（取っ手部分除く） 材質：綿 製造地：中国",
-    "characters": [
-      "anoko"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-01-08",
-      "2026-05-28"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4994209318287"
-    ]
-  },
-  {
-    "id": "cm-4979866903236",
-    "name": "ちいかわ＆ハチワレ ミニ雛人形",
-    "brand": "치이카와 마켓",
-    "category": "피규어/프라이즈",
-    "releaseDate": "2026-01-09",
-    "price": "9,900엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4979866903236_1.jpg?v=1767783084",
-    "buyUrl": "https://chiikawamarket.jp/products/4979866903236",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ちいかわとハチワレが、ちいさくてかわいいおひなさまになりました！桃の節句のお祝いや、春の季節飾りにおすすめです。 ※対象年齢 15歳以上 サイズ（約）： 本体：H90×W180×D140mm 箱：H185×W225×D225mm 重さ（約）：500g 材質： 本体：PVC 台座・木札：ABS 製造地：中国",
-    "characters": [
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-01-15",
-      "2026-01-29",
-      "2026-05-28"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4979866903236"
     ]
   }
 ]
