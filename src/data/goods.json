@@ -4433,24 +4433,6 @@
     ]
   },
   {
-    "id": "cm-4571609415183",
-    "name": "ちいかわクリニック ぬいぐるみも入る！ おくすり袋風なポーチ",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-11-27",
-    "price": "1,980엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609415183_1_2c86b885-f892-4b61-9c47-280d65611897.jpg?v=1794365251",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609415183",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "もりもり健やか ごきげんになる とっておきマスコットを 常備して🆘 おでかけ先でも いつでも力に💊 サイズ（約）：H160×W125×D95mm 材質： 本体：ポリエステル、TPU、ナイロン カラビナ：亜鉛合金 製造地：中国",
-    "characters": [],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609415183"
-    ]
-  },
-  {
     "id": "cm-4571609415176",
     "name": "ちいかわクリニック ぬいぐるみも入る！ レントゲンなクリアポーチ",
     "brand": "치이카와 마켓",
@@ -4499,7 +4481,7 @@
     "country": "JP",
     "description": "【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約】ちいかわクリニック」商品は、その他の商品と同時にご購入いただけません。「【予約】ちいかわクリニック」商品同士に限って同時購入が可能です。 通常商品と一緒に購入された場合は、ご注文をキャンセルさせていただきます。ご了承くださいませ",
     "characters": [],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4571609408796-01"
     ]
@@ -5556,7 +5538,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4550432328822"
     ]
@@ -6205,7 +6187,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4550432331389"
     ]
@@ -6253,7 +6235,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4550432331396"
     ]
@@ -6969,7 +6951,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-10-30",
       "2026-11-26"
@@ -7316,7 +7298,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-08-27",
       "2026-10-15",
@@ -10005,7 +9987,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-10-15",
       "2026-11-19"
@@ -11016,7 +10998,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-19"
     ],
@@ -11831,7 +11813,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2023-12-21",
       "2024-01-25",
@@ -30527,7 +30509,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-04-24",
       "2025-08-21",
@@ -53629,7 +53611,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-08-07",
       "2025-04-03",
@@ -56728,364 +56710,6 @@
     ],
     "sources": [
       "https://chiikawamarket.jp/products/4907953224322"
-    ]
-  },
-  {
-    "id": "daewon-hanbok-mascot",
-    "name": "한국 오리지널 한복 마스코트(치이카와 · 하치와레 · 우사기)",
-    "brand": "대원미디어",
-    "collab": "치이카와샵 용산점 한국 오리지널",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-05-29",
-    "price": "가격 미정",
-    "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9197389113/B.webp",
-    "buyUrl": "https://www.popcondplay.com/ip/news/view/542",
-    "buyAt": "치이카와샵 용산점",
-    "country": "KR",
-    "description": "한복을 입은 한국 한정 마스코트 3종입니다. 2월 첫 출시 이후 5월 29일과 9월 21일에 재입고됐고 1종당 1개까지만 살 수 있습니다.",
-    "characters": [
-      "chiikawa",
-      "hachiware",
-      "usagi"
-    ],
-    "sources": [
-      "https://www.popcondplay.com/ip/news/view/542",
-      "https://www.popcondplay.com/ip/news/view/687"
-    ]
-  },
-  {
-    "id": "daewon-hanbok-goods",
-    "name": "한국 오리지널 한복 시리즈 9종(카드케이스 · 헤어클립 · 파우치 · 카라비너 · 부채 · 볼펜 · 메모패드 · 핀뱃지 · 타일마그넷)",
-    "brand": "대원미디어",
-    "collab": "치이카와샵 용산점 한국 오리지널",
-    "category": "잡화",
-    "releaseDate": "2026-05-29",
-    "price": "가격 미정",
-    "buyUrl": "https://www.popcondplay.com/ip/news/view/541",
-    "buyAt": "치이카와샵 용산점",
-    "country": "KR",
-    "description": "한복 디자인을 적용한 한국 한정 잡화 라인입니다. 부채와 타일마그넷처럼 국내에서만 나온 품목이 포함됩니다.",
-    "characters": [
-      "chiikawa",
-      "hachiware",
-      "usagi"
-    ],
-    "sources": [
-      "https://www.popcondplay.com/ip/news/view/541"
-    ]
-  },
-  {
-    "id": "cm-4550213591933",
-    "name": "IIIIfit プランプフレーム iPhone17e/16e MagSafe対応 ケース（ポーズ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-05-29",
-    "price": "4,378엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550213591933_1.jpg?v=1779851226",
-    "buyUrl": "https://chiikawamarket.jp/products/4550213591933",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ぷっくり膨らんだフチが特徴のケースです。ケースのデザイン以外はすりガラス調でおしゃれな見た目になっています。MagSafeアクセサリーに対応しています。 ※iPhone17e／16e対応 サイズ（約）：H154×W79×D13mm 重さ（約）：46g 材質：PC、TPU、磁石、PVC 製造地：中国 ※本品はiPhone",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550213591933"
-    ]
-  },
-  {
-    "id": "cm-4550213591889",
-    "name": "IIIIfit Clear iPhone17e/16e対応 ケース（ハチワレ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-05-29",
-    "price": "3,278엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550213591889_1.jpg?v=1779851031",
-    "buyUrl": "https://chiikawamarket.jp/products/4550213591889",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ケース背面は丈夫なPC、側面はやわらかいTPUを使用した耐衝撃に優れたケースです。ケース背面は手に自然に馴染むラウンド形状になっています。デザイン部分以外は透明になっているので、ステッカーなどを挟み込んでカスタマイズすることもできます。 ※iPhone17e／16e対応 サイズ（約）：H153×W79×D11mm 重さ",
-    "characters": [
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550213591889"
-    ]
-  },
-  {
-    "id": "cm-4550213591896",
-    "name": "IIIIfit Clear iPhone17e/16e対応 ケース（うさぎ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-05-29",
-    "price": "3,278엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550213591896_1.jpg?v=1779851051",
-    "buyUrl": "https://chiikawamarket.jp/products/4550213591896",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ケース背面は丈夫なPC、側面はやわらかいTPUを使用した耐衝撃に優れたケースです。ケース背面は手に自然に馴染むラウンド形状になっています。デザイン部分以外は透明になっているので、ステッカーなどを挟み込んでカスタマイズすることもできます。 ※iPhone17e／16e対応 サイズ（約）：H153×W79×D11mm 重さ",
-    "characters": [
-      "usagi"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550213591896"
-    ]
-  },
-  {
-    "id": "cm-4550213591872",
-    "name": "IIIIfit Clear iPhone17e/16e対応 ケース（ちいかわ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-05-29",
-    "price": "3,278엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550213591872_1.jpg?v=1779850990",
-    "buyUrl": "https://chiikawamarket.jp/products/4550213591872",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ケース背面は丈夫なPC、側面はやわらかいTPUを使用した耐衝撃に優れたケースです。ケース背面は手に自然に馴染むラウンド形状になっています。デザイン部分以外は透明になっているので、ステッカーなどを挟み込んでカスタマイズすることもできます。 ※iPhone17e／16e対応 サイズ（約）：H153×W79×D11mm 重さ",
-    "characters": [
-      "chiikawa"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550213591872"
-    ]
-  },
-  {
-    "id": "cm-4550213591926",
-    "name": "IIIIfit プランプフレーム iPhone17e/16e対応 ケース（ポーズ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-05-29",
-    "price": "2,728엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550213591926_1.jpg?v=1779851165",
-    "buyUrl": "https://chiikawamarket.jp/products/4550213591926",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ぷっくり膨らんだフチが特徴のケースです。ケースのデザイン以外はすりガラス調でおしゃれな見た目になっています。 ※iPhone17e／16e対応 サイズ（約）：H154×W79×D13mm 重さ（約）：42g 材質：PC、TPU 製造地：中国 ※本品はiPhone17e/16e対応ケースです。これ以外のスマートフォンには",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware",
-      "momonga"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550213591926"
-    ]
-  },
-  {
-    "id": "cm-4550213591940",
-    "name": "IIIIfit プランプフレーム iPhone17e/16e MagSafe対応 ケース（ピース）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-05-29",
-    "price": "4,378엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550213591940_1.jpg?v=1779851296",
-    "buyUrl": "https://chiikawamarket.jp/products/4550213591940",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ぷっくり膨らんだフチが特徴のケースです。ケースのデザイン以外はすりガラス調でおしゃれな見た目になっています。MagSafeアクセサリーに対応しています。 ※iPhone17e／16e対応 サイズ（約）：H154×W79×D13mm 重さ（約）：46g 材質：PC、TPU、磁石、PVC 製造地：中国 ※本品はiPhone",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550213591940"
-    ]
-  },
-  {
-    "id": "cm-4550213591995",
-    "name": "Camera Frame iPhone17e/16e MagSafe対応 ケース（ちいかわ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-05-29",
-    "price": "4,048엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550213591995_1.jpg?v=1779851550",
-    "buyUrl": "https://chiikawamarket.jp/products/4550213591995",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ケース裏面にPC、側面にTPUを用いたカメラフレーム付きケースです。キラキラインナーシーと付きなので二通りのデザインを楽しめます。ケースにマグネットが内蔵されているのでMagSafe対応アクセサリーが使用できます。 ※iPhone17e／16e対応 サイズ（約）：H150×W76×D13mm 重さ（約）：34g 材質：",
-    "characters": [
-      "chiikawa"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550213591995"
-    ]
-  },
-  {
-    "id": "cm-4550213591902",
-    "name": "IIIIfit Clear iPhone17e/16e対応 ケース（モモンガ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-05-29",
-    "price": "3,278엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550213591902_1_87186943-02ab-4981-91c5-844836cde92a.jpg?v=1779851088",
-    "buyUrl": "https://chiikawamarket.jp/products/4550213591902",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ケース背面は丈夫なPC、側面はやわらかいTPUを使用した耐衝撃に優れたケースです。ケース背面は手に自然に馴染むラウンド形状になっています。デザイン部分以外は透明になっているので、ステッカーなどを挟み込んでカスタマイズすることもできます。 ※iPhone17e／16e対応 サイズ（約）：H153×W79×D11mm 重さ",
-    "characters": [
-      "momonga"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550213591902"
-    ]
-  },
-  {
-    "id": "cm-4550213591919",
-    "name": "IIIIfit プランプフレーム iPhone17e/16e対応 ケース（ジャンプ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-05-29",
-    "price": "2,728엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550213591919_1.jpg?v=1779851120",
-    "buyUrl": "https://chiikawamarket.jp/products/4550213591919",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ぷっくり膨らんだフチが特徴のケースです。ケースのデザイン以外はすりガラス調でおしゃれな見た目になっています。 ※iPhone17e／16e対応 サイズ（約）：H154×W79×D13mm 重さ（約）：42g 材質：PC、TPU 製造地：中国 ※本品はiPhone17e/16e対応ケースです。これ以外のスマートフォンには",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550213591919"
-    ]
-  },
-  {
-    "id": "cm-4550213591957",
-    "name": "Camera Frame iPhone17e/16e対応 ケース（ちいかわ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-05-29",
-    "price": "3,278엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550213591957_1.jpg?v=1779851411",
-    "buyUrl": "https://chiikawamarket.jp/products/4550213591957",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ケース裏面にPC、側面にTPUを用いたカメラフレーム付きケースです。キラキラインナーシーと付きなので二通りのデザインを楽しめます。 ※iPhone17e／16e対応 サイズ（約）：H150×W76×D13mm 重さ（約）：32g 材質：TPU、PC、PET、アルミ 製造地：中国 ※本品はiPhone17e／iPhone",
-    "characters": [
-      "chiikawa"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550213591957"
-    ]
-  },
-  {
-    "id": "cm-4550213591964",
-    "name": "Camera Frame iPhone17e/16e対応 ケース（ハチワレ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-05-29",
-    "price": "3,278엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550213591964_1.jpg?v=1779851453",
-    "buyUrl": "https://chiikawamarket.jp/products/4550213591964",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ケース裏面にPC、側面にTPUを用いたカメラフレーム付きケースです。キラキラインナーシーと付きなので二通りのデザインを楽しめます。 ※iPhone17e／16e対応 サイズ（約）：H150×W76×D13mm 重さ（約）：32g 材質：TPU、PC、PET、アルミ 製造地：中国 ※本品はiPhone17e／iPhone",
-    "characters": [
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550213591964"
-    ]
-  },
-  {
-    "id": "cm-4550213592015",
-    "name": "Camera Frame iPhone17e/16e MagSafe対応 ケース（うさぎ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-05-29",
-    "price": "4,048엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550213592015_1.jpg?v=1779851599",
-    "buyUrl": "https://chiikawamarket.jp/products/4550213592015",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ケース裏面にPC、側面にTPUを用いたカメラフレーム付きケースです。キラキラインナーシーと付きなので二通りのデザインを楽しめます。ケースにマグネットが内蔵されているのでMagSafe対応アクセサリーが使用できます。 ※iPhone17e／16e対応 サイズ（約）：H150×W76×D13mm 重さ（約）：34g 材質：",
-    "characters": [
-      "usagi"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550213592015"
-    ]
-  },
-  {
-    "id": "cm-4550213592008",
-    "name": "Camera Frame iPhone17e/16e MagSafe対応 ケース（ハチワレ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-05-29",
-    "price": "4,048엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550213592008_1.jpg?v=1779851574",
-    "buyUrl": "https://chiikawamarket.jp/products/4550213592008",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ケース裏面にPC、側面にTPUを用いたカメラフレーム付きケースです。キラキラインナーシーと付きなので二通りのデザインを楽しめます。ケースにマグネットが内蔵されているのでMagSafe対応アクセサリーが使用できます。 ※iPhone17e／16e対応 サイズ（約）：H150×W76×D13mm 重さ（約）：34g 材質：",
-    "characters": [
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550213592008"
-    ]
-  },
-  {
-    "id": "cm-4550213591971",
-    "name": "Camera Frame iPhone17e/16e対応 ケース（うさぎ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-05-29",
-    "price": "3,278엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550213591971_1.jpg?v=1779851483",
-    "buyUrl": "https://chiikawamarket.jp/products/4550213591971",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ケース裏面にPC、側面にTPUを用いたカメラフレーム付きケースです。キラキラインナーシーと付きなので二通りのデザインを楽しめます。 ※iPhone17e／16e対応 サイズ（約）：H150×W76×D13mm 重さ（約）：32g 材質：TPU、PC、PET、アルミ 製造地：中国 ※本品はiPhone17e／iPhone",
-    "characters": [
-      "usagi"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550213591971"
-    ]
-  },
-  {
-    "id": "cm-4550213591988",
-    "name": "Camera Frame iPhone17e/16e対応 ケース（モモンガ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-05-29",
-    "price": "3,278엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550213591988_1.jpg?v=1779851512",
-    "buyUrl": "https://chiikawamarket.jp/products/4550213591988",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ケース裏面にPC、側面にTPUを用いたカメラフレーム付きケースです。キラキラインナーシーと付きなので二通りのデザインを楽しめます。 ※iPhone17e／16e対応 サイズ（約）：H150×W76×D13mm 重さ（約）：32g 材質：TPU、PC、PET、アルミ 製造地：中国 ※本品はiPhone17e／iPhone",
-    "characters": [
-      "momonga"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550213591988"
     ]
   }
 ]
