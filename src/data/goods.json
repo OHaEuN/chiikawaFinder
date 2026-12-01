@@ -3945,7 +3945,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4571609409311"
     ]
@@ -5999,7 +5999,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4550432329256"
     ]
@@ -6143,7 +6143,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4550432329294"
     ]
@@ -6562,7 +6562,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-09-10",
       "2026-10-29",
@@ -6669,7 +6669,7 @@
       "kurimanju",
       "shisa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-09-10",
       "2026-10-01",
@@ -6782,7 +6782,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-07-10",
       "2026-11-26"
@@ -7727,7 +7727,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-26"
     ],
@@ -8250,7 +8250,7 @@
     "characters": [
       "kurimanju"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-26"
     ],
@@ -8553,7 +8553,7 @@
       "momonga",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-26"
     ],
@@ -10780,7 +10780,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-08-27",
       "2026-09-17",
@@ -12940,7 +12940,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-12"
     ],
@@ -16535,7 +16535,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-09-17",
       "2026-10-29"
