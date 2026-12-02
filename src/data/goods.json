@@ -5708,7 +5708,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4550432328884"
     ]
@@ -6041,7 +6041,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4550432329263"
     ]
@@ -6081,7 +6081,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4550432329249"
     ]
@@ -8505,7 +8505,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-26"
     ],
@@ -16065,94 +16065,6 @@
     ]
   },
   {
-    "id": "cm-4582769946929",
-    "name": "アニメ『ちいかわ』 ペットボトルカバー（ピンク）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-10-30",
-    "price": "1,430엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4582769946929_01.jpg?v=1793157429",
-    "buyUrl": "https://chiikawamarket.jp/products/4582769946929",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ペットボトル680mlまでが入る、ボトルカバーです。内側アルミで、かわいく温度ガード♪ ※洗濯不可 サイズ（約）：H195×W80×D80mm 重さ（約）：37g 材質： 外側生地：ポリエステル 内側生地：アルミ 中芯：ポリウレタンフォーム ひも：ポリプロピレン 製造地：中国 ※ボトルの形状によっては入らない物もありま",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4582769946929"
-    ]
-  },
-  {
-    "id": "cm-4582770026030",
-    "name": "アニメ『ちいかわ』 保冷おにぎりケース 2個用（ブルー）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-10-30",
-    "price": "1,760엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4582770026030_01.jpg?v=1793157531",
-    "buyUrl": "https://chiikawamarket.jp/products/4582770026030",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "おにぎりが潰れにくい！ コンビニサイズのおにぎりが2個入るケースです。 内側アルミで、かわいく温度ガード♪ ※洗濯不可 サイズ（約）：H100×W105×D85mm 重さ（約）：46g 材質： 外側生地：ポリエステル 内側生地：アルミ ファスナー：ナイロン ファスナー持ち手：亜鉛合金 製造地：中国 ※持ち手を持って振り",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4582770026030"
-    ]
-  },
-  {
-    "id": "cm-4582770026023",
-    "name": "アニメ『ちいかわ』 ペットボトルカバー（ブルー）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-10-30",
-    "price": "1,430엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4582770026023_01.jpg?v=1793157447",
-    "buyUrl": "https://chiikawamarket.jp/products/4582770026023",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ペットボトル680mlまでが入る、ボトルカバーです。内側アルミで、かわいく温度ガード♪ ※洗濯不可 サイズ（約）：H195×W80×D80mm 重さ（約）：37g 材質： 外側生地：ポリエステル 内側生地：アルミ 中芯：ポリウレタンフォーム ひも：ポリプロピレン 製造地：中国 ※ボトルの形状によっては入らない物もありま",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4582770026023"
-    ]
-  },
-  {
-    "id": "cm-4582769946912",
-    "name": "アニメ『ちいかわ』 保冷おにぎりケース 2個用（ピンク）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-10-30",
-    "price": "1,760엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4582769946912_01.jpg?v=1793157499",
-    "buyUrl": "https://chiikawamarket.jp/products/4582769946912",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "おにぎりが潰れにくい！ コンビニサイズのおにぎりが2個入るケースです。 内側アルミで、かわいく温度ガード♪ ※洗濯不可 サイズ（約）：H100×W105×D85mm 重さ（約）：46g 材質： 外側生地：ポリエステル 内側生地：アルミ ファスナー：ナイロン ファスナー持ち手：亜鉛合金 製造地：中国 ※持ち手を持って振り",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4582769946912"
-    ]
-  },
-  {
     "id": "cm-4977444265127",
     "name": "ニードルフェルトでつくるちいかわ（ちいかわ）",
     "brand": "치이카와 마켓",
@@ -17540,7 +17452,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-05-14",
       "2026-06-25",
@@ -19817,30 +19729,6 @@
     ]
   },
   {
-    "id": "cm-4548598445576",
-    "name": "ダイカットクッション（モモンガ うにうに）",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-07-10",
-    "price": "3,300엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4548598445576_1.jpg?v=1783407716",
-    "buyUrl": "https://chiikawamarket.jp/products/4548598445576",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "うにうにしているちいかわたちがとっても愛らしいダイカットクッション♪もちもちした感触がやみつきに。お部屋に飾れば存在感抜群！ サイズ（約）：H260×W380mm 重さ（約）：250g 材質：ポリエステル、ポリウレタン、ウレタンフォーム 製造地：中国",
-    "characters": [
-      "momonga"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-09-03",
-      "2026-10-22"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4548598445576"
-    ]
-  },
-  {
     "id": "cm-4571609404811",
     "name": "映画ちいかわ 大きめステッカー（守ろうッこの島をッ・・・！！）",
     "brand": "치이카와 마켓",
@@ -19874,52 +19762,6 @@
     ]
   },
   {
-    "id": "cm-4548598445569",
-    "name": "ダイカットクッション（うさぎ うにうに）",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-07-10",
-    "price": "3,300엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4548598445569_1.jpg?v=1783407707",
-    "buyUrl": "https://chiikawamarket.jp/products/4548598445569",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "うにうにしているちいかわたちがとっても愛らしいダイカットクッション♪もちもちした感触がやみつきに。お部屋に飾れば存在感抜群！ サイズ（約）：H250×W390mm 重さ（約）：250g 材質：ポリエステル、ポリウレタン 製造地：中国",
-    "characters": [
-      "usagi"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-10-22"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4548598445569"
-    ]
-  },
-  {
-    "id": "cm-4548598445552",
-    "name": "ダイカットクッション（ハチワレ うにうに）",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-07-10",
-    "price": "3,300엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4548598445552_1.jpg?v=1783407699",
-    "buyUrl": "https://chiikawamarket.jp/products/4548598445552",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "うにうにしているちいかわたちがとっても愛らしいダイカットクッション♪もちもちした感触がやみつきに。お部屋に飾れば存在感抜群！ サイズ（約）：H280×W380mm 重さ（約）：250g 材質：ポリエステル、ポリウレタン 製造地：中国",
-    "characters": [
-      "hachiware"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-10-22"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4548598445552"
-    ]
-  },
-  {
     "id": "cm-4548598445637",
     "name": "クッションカバー（ハチワレ フラワー）",
     "brand": "치이카와 마켓",
@@ -19943,29 +19785,6 @@
     ]
   },
   {
-    "id": "cm-4548598445545",
-    "name": "ダイカットクッション（ちいかわ うにうに）",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-07-10",
-    "price": "3,300엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4548598445545_1.jpg?v=1783407685",
-    "buyUrl": "https://chiikawamarket.jp/products/4548598445545",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "うにうにしているちいかわたちがとっても愛らしいダイカットクッション♪もちもちした感触がやみつきに。お部屋に飾れば存在感抜群！ サイズ（約）：H260×W420mm 重さ（約）：250g 材質：ポリエステル、ポリウレタン 製造地：中国",
-    "characters": [
-      "chiikawa"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-10-22"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4548598445545"
-    ]
-  },
-  {
     "id": "cm-4548598445620",
     "name": "クッションカバー（ちいかわ フラワー）",
     "brand": "치이카와 마켓",
@@ -19986,124 +19805,6 @@
     ],
     "sources": [
       "https://chiikawamarket.jp/products/4548598445620"
-    ]
-  },
-  {
-    "id": "cm-4548598445613",
-    "name": "リラックスピロー（モモンガ ボーダー）",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-07-10",
-    "price": "3,300엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4548598445613_1.jpg?v=1783407755",
-    "buyUrl": "https://chiikawamarket.jp/products/4548598445613",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "大人気のちいかわキャラクターを大胆にデザインしたリラックスピロー♪ぐーっと沈み込む低反発が気持ちいい。お部屋で車で仕事場で、大活躍間違いなし！ サイズ（約）：H200×W400mm 重さ（約）：350g 材質：ポリエステル、ポリウレタン、ウレタンフォーム 製造地：中国",
-    "characters": [
-      "momonga"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-10-22"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4548598445613"
-    ]
-  },
-  {
-    "id": "cm-4548598445606",
-    "name": "リラックスピロー（うさぎ ボーダー）",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-07-10",
-    "price": "3,300엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4548598445606_1.jpg?v=1783407746",
-    "buyUrl": "https://chiikawamarket.jp/products/4548598445606",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "大人気のちいかわキャラクターを大胆にデザインしたリラックスピロー♪ぐーっと沈み込む低反発が気持ちいい。お部屋で車で仕事場で、大活躍間違いなし！ サイズ（約）：H200×W400mm 重さ（約）：350g 材質：ポリエステル、ポリウレタン、ウレタンフォーム 製造地：中国",
-    "characters": [
-      "usagi"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-10-22"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4548598445606"
-    ]
-  },
-  {
-    "id": "cm-4548598445644",
-    "name": "クッションカバー（うさぎ フラワー）",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-07-10",
-    "price": "1,320엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4548598445644_1.jpg?v=1783407786",
-    "buyUrl": "https://chiikawamarket.jp/products/4548598445644",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "フラワーをあしらったクッションカバー♪表裏のデザインが違うので気分で楽しめちゃう！今回は可愛らしい6柄から選べます。プレゼントにもぴったりです！ サイズ（約）：H450×W450mm 重さ（約）：100g 材質：ポリエステル 製造地：中国",
-    "characters": [
-      "usagi"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-10-22"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4548598445644"
-    ]
-  },
-  {
-    "id": "cm-4548598445675",
-    "name": "クッションカバー（くりまんじゅう フラワー）",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-07-10",
-    "price": "1,320엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4548598445675_1.jpg?v=1783407813",
-    "buyUrl": "https://chiikawamarket.jp/products/4548598445675",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "フラワーをあしらったクッションカバー♪表裏のデザインが違うので気分で楽しめちゃう！今回は可愛らしい6柄から選べます。プレゼントにもぴったりです！ サイズ（約）：H450×W450mm 重さ（約）：100g 材質：ポリエステル 製造地：中国",
-    "characters": [
-      "kurimanju"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-08-05",
-      "2026-10-01",
-      "2026-10-22"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4548598445675"
-    ]
-  },
-  {
-    "id": "cm-4548598445668",
-    "name": "クッションカバー（シーサー フラワー）",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-07-10",
-    "price": "1,320엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4548598445668_1.jpg?v=1783407804",
-    "buyUrl": "https://chiikawamarket.jp/products/4548598445668",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "フラワーをあしらったクッションカバー♪表裏のデザインが違うので気分で楽しめちゃう！今回は可愛らしい6柄から選べます。プレゼントにもぴったりです！ サイズ（約）：H450×W450mm 重さ（約）：100g 材質：ポリエステル 製造地：中国",
-    "characters": [
-      "shisa"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-09-03",
-      "2026-10-22"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4548598445668"
     ]
   },
   {
@@ -20588,7 +20289,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4570189212519"
     ]
@@ -23561,32 +23262,6 @@
     ],
     "sources": [
       "https://chiikawamarket.jp/products/4979432079105"
-    ]
-  },
-  {
-    "id": "cm-4536117051520",
-    "name": "やわらかタッチ体温計（うさぎ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2025-11-28",
-    "price": "2,178엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4536117051520_3.jpg?v=1764066880",
-    "buyUrl": "https://chiikawamarket.jp/products/4536117051520",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ちいかわたちの体温計が登場！先端がまがるのでやさしくわきにフィット。 予測検温約15秒で測定結果が手軽にわかります。 検温結果は37.8℃以上の場合、ブザーのリズムを変えてお知らせします。 ちいかわロゴ入りの保管に便利な収納ケース付き！ サイズ（約）：H140×W22×D12mm 重さ（約）：13g 材質：ABS樹脂、",
-    "characters": [
-      "usagi"
-    ],
-    "available": false,
-    "restocks": [
-      "2025-12-19",
-      "2026-01-08",
-      "2026-02-20",
-      "2026-10-08"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4536117051520"
     ]
   },
   {
@@ -30545,33 +30220,6 @@
     ]
   },
   {
-    "id": "cm-4549660263326",
-    "name": "ニコニコピック",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2025-02-14",
-    "price": "660엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4549660263326_1.jpg?v=1739257345",
-    "buyUrl": "https://chiikawamarket.jp/products/4549660263326",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ちいかわの3種類各2本のピックです。このピックがあれば、忙しい朝でもお手軽に、すぐに、可愛くて楽しいお弁当が簡単にできちゃいます♪ ※冷蔵庫・冷凍庫・電子レンジ・オーブン・食器洗浄機・食器乾燥機 使用不可 ※ピックは機能上とがっていますので危険です。使用目的以外には絶対に使用しないでください。 サイズ（約）： ちいかわ",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "restocks": [
-      "2025-04-24",
-      "2025-06-05",
-      "2026-09-17"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4549660263326"
-    ]
-  },
-  {
     "id": "cm-4570118212689",
     "name": "抱きつきおべんとうカップ",
     "brand": "치이카와 마켓",
@@ -31794,31 +31442,6 @@
     ]
   },
   {
-    "id": "cm-4582769946882",
-    "name": "おにぎりラップ2",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-07-03",
-    "price": "330엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4582769946882_1.jpg?v=1782791867",
-    "buyUrl": "https://chiikawamarket.jp/products/4582769946882",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ちいかわの3柄各4枚のおにぎりラップです。このおにぎりがあれば、忙しい朝でもお手軽に、すぐに、可愛くて楽しいお弁当が簡単にできちゃいます♪ ※冷蔵庫・冷凍庫・電子レンジ・オーブン・食器洗浄機・食器乾燥機 使用不可 サイズ（約）：H180×W180mm 重さ（約）：26g 材質：ポリプロピレン 製造地：日本 耐熱温度：8",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-09-17"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4582769946882"
-    ]
-  },
-  {
     "id": "cm-4902773019844",
     "name": "映画ちいかわ しるこサンド",
     "brand": "치이카와 마켓",
@@ -31848,34 +31471,6 @@
     ]
   },
   {
-    "id": "cm-4582769946905",
-    "name": "ピックス2",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-07-03",
-    "price": "330엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4582769946905_1.jpg?v=1782791846",
-    "buyUrl": "https://chiikawamarket.jp/products/4582769946905",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ちいかわの3種類各4本のピックです。このピックがあれば、忙しい朝でもお手軽に、すぐに、可愛くて楽しいお弁当が簡単にできちゃいます♪ ※冷蔵庫・冷凍庫・電子レンジ・オーブン・食器洗浄機・食器乾燥機 使用不可 ※ピックは機能上とがっていますので危険です。使用目的以外には絶対に使用しないでください。 サイズ（約）：H67×W",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "hachiware",
-      "momonga",
-      "rakko"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-09-17"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4582769946905"
-    ]
-  },
-  {
     "id": "cm-4570189206907",
     "name": "ワイドノースリーブ FOCUSED ON FOOD スミ",
     "brand": "치이카와 마켓",
@@ -31898,31 +31493,6 @@
     ],
     "sources": [
       "https://chiikawamarket.jp/products/4570189206907"
-    ]
-  },
-  {
-    "id": "cm-4582769946899",
-    "name": "お弁当カップ2",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-07-03",
-    "price": "330엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4582769946899_1.jpg?v=1782791860",
-    "buyUrl": "https://chiikawamarket.jp/products/4582769946899",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ちいかわの1柄30枚入のお弁当カップです。このお弁当カップがあれば、忙しい朝でもお手軽に、すぐに、可愛くて楽しいお弁当が簡単にできちゃいます♪ ※電子レンジOK ※直火・オーブン・オーブントースター 使用不可 サイズ（約）：直径63×H25mm（底：直径38mm） 重さ（約）：18g 材質：PET樹脂フィルム、紙 製造",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-09-17"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4582769946899"
     ]
   },
   {
@@ -32198,31 +31768,6 @@
     ],
     "sources": [
       "https://chiikawamarket.jp/products/4570189210515"
-    ]
-  },
-  {
-    "id": "cm-4582769946936",
-    "name": "アニメ『ちいかわ』 プリントポリ袋",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-08-21",
-    "price": "440엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4582769946936_01.jpg?v=1787118655",
-    "buyUrl": "https://chiikawamarket.jp/products/4582769946936",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ちいかわのプリント付きポリ袋です。毎日のお弁当に、おやつや食品の保存に。楽しくなんでもラッピング！ ※電子レンジ使用不可 ※幼児や子供にとって窒息の危険が伴う恐れがありますので、幼児の手の届くところには置かないでください。 サイズ（約）：H300×W130×D105mm 内容：3柄×各10枚＝計30枚 耐熱温度：70℃",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-09-17"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4582769946936"
     ]
   },
   {
@@ -32850,41 +32395,6 @@
     ]
   },
   {
-    "id": "cm-4550432140646",
-    "name": "ボリュームアップレター（もぐもぐ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2023-06-30",
-    "price": "550엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550432140646.jpg?v=1687937570",
-    "buyUrl": "https://chiikawamarket.jp/products/4550432140646",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ちいかわたちのレターセット！ サイズ：約H190×W155×D12mm 内容： 便箋：4柄×各7枚＝計28枚 封筒：2柄×各7枚＝計14枚 重さ：約120g 材質：紙 製造地：日本",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "hachiware",
-      "momonga",
-      "furuhonya"
-    ],
-    "available": false,
-    "restocks": [
-      "2023-11-30",
-      "2024-05-23",
-      "2024-08-29",
-      "2025-01-09",
-      "2025-05-29",
-      "2025-10-30",
-      "2026-04-30",
-      "2026-09-10"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4550432140646"
-    ]
-  },
-  {
     "id": "cm-4550432140639",
     "name": "ボリュームアップレター（レッツパーティー！）",
     "brand": "치이카와 마켓",
@@ -33325,84 +32835,6 @@
     ],
     "sources": [
       "https://chiikawamarket.jp/products/4550432186385"
-    ]
-  },
-  {
-    "id": "cm-4571639942185",
-    "name": "キャラぴた マルチプリントシート①ミニ4",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2025-02-28",
-    "price": "385엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571639942185_1.jpg?v=1740466712",
-    "buyUrl": "https://chiikawamarket.jp/products/4571639942185",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "お気に入りのアイテムを簡単にカスタマイズ！うにうにしているちいかわのマルチプリントシートです。 サイズ（約）：H65×W65mm（シートサイズ） 重さ（約）：2g 材質：UVプリント 製造地：日本 ※耐水性あり",
-    "characters": [
-      "chiikawa"
-    ],
-    "available": false,
-    "restocks": [
-      "2025-06-05",
-      "2026-09-10"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4571639942185"
-    ]
-  },
-  {
-    "id": "cm-4571639942178",
-    "name": "キャラぴた マルチプリントシート①ミニ3",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2025-02-28",
-    "price": "385엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571639942178_1.jpg?v=1740466737",
-    "buyUrl": "https://chiikawamarket.jp/products/4571639942178",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "お気に入りのアイテムを簡単にカスタマイズ！楽しそうなあのこのマルチプリントシートです。 サイズ（約）：H65×W65mm（シートサイズ） 重さ（約）：2g 材質：UVプリント 製造地：日本 ※耐水性あり",
-    "characters": [
-      "anoko"
-    ],
-    "available": false,
-    "restocks": [
-      "2025-06-05",
-      "2025-10-16",
-      "2026-01-15",
-      "2026-07-09",
-      "2026-09-10"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4571639942178"
-    ]
-  },
-  {
-    "id": "cm-4571639942246",
-    "name": "キャラぴた マルチプリントシート①ミニ10",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2025-02-28",
-    "price": "385엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571639942246_1.jpg?v=1740466384",
-    "buyUrl": "https://chiikawamarket.jp/products/4571639942246",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "お気に入りのアイテムを簡単にカスタマイズ！禁酒になっちゃったくりまんじゅうのマルチプリントシートです。 サイズ（約）：H65×W65mm（シートサイズ） 重さ（約）：2g 材質：UVプリント 製造地：日本 ※耐水性あり",
-    "characters": [
-      "kurimanju"
-    ],
-    "available": false,
-    "restocks": [
-      "2025-04-24",
-      "2025-06-26",
-      "2025-09-18",
-      "2026-04-30",
-      "2026-09-10"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4571639942246"
     ]
   },
   {
@@ -36565,31 +35997,6 @@
     ]
   },
   {
-    "id": "cm-4550432209428",
-    "name": "メルティシュシュシール（ちいかわ）",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2024-09-13",
-    "price": "462엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550432209428_1.jpg?v=1725867133",
-    "buyUrl": "https://chiikawamarket.jp/products/4550432209428",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "シーリングスタンプ風の透明な可愛いシール！ ゴールドの箔押しが立体的です。 封筒やデコレーションにオススメです！ サイズ（約）： 本体：H200×W90×D3mm パッケージ：H205×W90×D3mm 重さ（約）：14g 材質：PVC、紙 製造地：中国",
-    "characters": [
-      "chiikawa"
-    ],
-    "available": false,
-    "restocks": [
-      "2025-01-09",
-      "2026-03-18",
-      "2026-08-27"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4550432209428"
-    ]
-  },
-  {
     "id": "cm-4582662958531",
     "name": "切ない顔のモモンガぬいぐるみ",
     "brand": "치이카와 마켓",
@@ -36613,57 +36020,6 @@
     ],
     "sources": [
       "https://chiikawamarket.jp/products/4582662958531"
-    ]
-  },
-  {
-    "id": "cm-4550432209435",
-    "name": "メルティシュシュシール（ハチワレ）",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2024-09-13",
-    "price": "462엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550432209435_1.jpg?v=1725867146",
-    "buyUrl": "https://chiikawamarket.jp/products/4550432209435",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "シーリングスタンプ風の透明な可愛いシール！ ゴールドの箔押しが立体的です。 封筒やデコレーションにオススメです！ サイズ（約）： 本体：H200×W90×D3mm パッケージ：H205×W90×D3mm 重さ（約）：14g 材質：PVC、紙 製造地：中国",
-    "characters": [
-      "hachiware"
-    ],
-    "available": false,
-    "restocks": [
-      "2025-01-09",
-      "2026-03-18",
-      "2026-08-27"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4550432209435"
-    ]
-  },
-  {
-    "id": "cm-4550432209442",
-    "name": "メルティシュシュシール（うさぎ）",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2024-09-13",
-    "price": "462엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550432209442_1.jpg?v=1725866911",
-    "buyUrl": "https://chiikawamarket.jp/products/4550432209442",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "シーリングスタンプ風の透明な可愛いシール！ ゴールドの箔押しが立体的です。 封筒やデコレーションにオススメです！ サイズ（約）： 本体：H200×W90×D3mm パッケージ：H205×W90×D3mm 重さ（約）：14g 材質：PVC、紙 製造地：中国",
-    "characters": [
-      "usagi"
-    ],
-    "available": false,
-    "restocks": [
-      "2025-01-09",
-      "2025-06-26",
-      "2026-03-18",
-      "2026-08-27"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4550432209442"
     ]
   },
   {
@@ -44397,27 +43753,6 @@
     ]
   },
   {
-    "id": "cm-4571609410089",
-    "name": "シーサーのおみやげやさん ジョッキグラス（カンパ～イ）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-07-28",
-    "price": "2,420엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609410089_1.jpg?v=1784600736",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609410089",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：直径75×H158mm 材質：ガラス 製造地：日本",
-    "characters": [
-      "kurimanju",
-      "shisa"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609410089"
-    ]
-  },
-  {
     "id": "cm-4570189208048",
     "name": "シーサーのおみやげやさん Tシャツ ネオン ブラック",
     "brand": "치이카와 마켓",
@@ -45011,29 +44346,6 @@
     ]
   },
   {
-    "id": "cm-4550432322387",
-    "name": "アニメ『ちいかわ』 デイジー付き折りブラシ＆コーム（集合）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-07-24",
-    "price": "858엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/232238_1.jpg?v=1784709049",
-    "buyUrl": "https://chiikawamarket.jp/products/4550432322387",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ブラシとコームの2WAY仕様！ 折りたたんで収納できるので、持ち運びにも便利です。 サイズ（約）：H180×W25×D17mm 重さ（約）：35g 材質：PS 亜鉛合金 PP 製造地：日本",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware",
-      "momonga"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550432322387"
-    ]
-  },
-  {
     "id": "cm-4550432322356",
     "name": "アニメ『ちいかわ』 デイジー付き折りブラシ＆コーム（ちいかわ）",
     "brand": "치이카와 마켓",
@@ -45111,29 +44423,6 @@
     "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4550432322325"
-    ]
-  },
-  {
-    "id": "cm-4550432322349",
-    "name": "アニメ『ちいかわ』 デイジー付きカードミラーS（集合）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-07-24",
-    "price": "803엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/232234_1.jpg?v=1784708504",
-    "buyUrl": "https://chiikawamarket.jp/products/4550432322349",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "キャラクターが可愛いミニミラー！ シンプルで持ち運びしやすいです。 サイズ（約）：H83×W57×D5mm 重さ（約）：37g 材質：PS ガラス 亜鉛合金 製造地：日本",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware",
-      "momonga"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550432322349"
     ]
   },
   {
@@ -48804,30 +48093,6 @@
     ]
   },
   {
-    "id": "cm-4571639942208",
-    "name": "キャラぴた マルチプリントシート①ミニ6",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2025-02-28",
-    "price": "385엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571639942208_1.jpg?v=1740466677",
-    "buyUrl": "https://chiikawamarket.jp/products/4571639942208",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "お気に入りのアイテムを簡単にカスタマイズ！窓からひょっこり！ハチワレのマルチプリントシートです。 サイズ（約）：H65×W65mm（シートサイズ） 重さ（約）：2g 材質：UVプリント 製造地：日本 ※耐水性あり",
-    "characters": [
-      "hachiware"
-    ],
-    "available": false,
-    "restocks": [
-      "2025-04-24",
-      "2026-07-09"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4571639942208"
-    ]
-  },
-  {
     "id": "cm-4991863515045",
     "name": "コメットボールペン（ちいかわ）",
     "brand": "치이카와 마켓",
@@ -49175,86 +48440,6 @@
     ],
     "sources": [
       "https://chiikawamarket.jp/products/1221160619317"
-    ]
-  },
-  {
-    "id": "cm-4550432309111",
-    "name": "B7ステーショナリーマルチケース（モモンガ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-07-03",
-    "price": "935엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550432309111_1_0f83f07b-9a3e-4ec9-9240-6f4cc7ddc04d.jpg?v=1782791430",
-    "buyUrl": "https://chiikawamarket.jp/products/4550432309111",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "大切なノートやパスポートを汚れや傷から守ってくれるB7ステーショナリーマルチケース 表紙のキャラクター部分はポケットになっています 中にもポケットたっぷりで使いやすい サイズ（約）：H136×W95×D10mm 重さ（約）：40g 材質：PVC 製造地：中国",
-    "characters": [
-      "momonga"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550432309111"
-    ]
-  },
-  {
-    "id": "cm-4550432309081",
-    "name": "B7ステーショナリーマルチケース（ちいかわ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-07-03",
-    "price": "935엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550432309081_1_67d814d7-1af8-4d49-ada9-1aa18456da0d.jpg?v=1782791364",
-    "buyUrl": "https://chiikawamarket.jp/products/4550432309081",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "大切なノートやパスポートを汚れや傷から守ってくれるB7ステーショナリーマルチケース 表紙のキャラクター部分はポケットになっています 中にもポケットたっぷりで使いやすい サイズ（約）：H136×W95×D10mm 重さ（約）：40g 材質：PVC 製造地：中国",
-    "characters": [
-      "chiikawa"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550432309081"
-    ]
-  },
-  {
-    "id": "cm-4550432309104",
-    "name": "B7ステーショナリーマルチケース（うさぎ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-07-03",
-    "price": "935엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550432309104_1_c3b888c4-132b-41fc-9151-3ae8ef7425f8.jpg?v=1782791411",
-    "buyUrl": "https://chiikawamarket.jp/products/4550432309104",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "大切なノートやパスポートを汚れや傷から守ってくれるB7ステーショナリーマルチケース 表紙のキャラクター部分はポケットになっています 中にもポケットたっぷりで使いやすい サイズ（約）：H136×W95×D10mm 重さ（約）：40g 材質：PVC 製造地：中国",
-    "characters": [
-      "usagi"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550432309104"
-    ]
-  },
-  {
-    "id": "cm-4550432309098",
-    "name": "B7ステーショナリーマルチケース（ハチワレ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-07-03",
-    "price": "935엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550432309098_1_83b4f930-3f98-48c9-b65d-dc29d6082de7.jpg?v=1782791388",
-    "buyUrl": "https://chiikawamarket.jp/products/4550432309098",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "大切なノートやパスポートを汚れや傷から守ってくれるB7ステーショナリーマルチケース 表紙のキャラクター部分はポケットになっています 中にもポケットたっぷりで使いやすい サイズ（約）：H136×W95×D10mm 重さ（約）：40g 材質：PVC 製造地：中国",
-    "characters": [
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550432309098"
     ]
   },
   {
