@@ -1,5 +1,245 @@
 [
   {
+    "id": "cm-4571609419976",
+    "name": "ラバーストラップキーホルダー（古本屋）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-18",
+    "price": "770엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609419976_1.jpg?v=1796089034",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609419976",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）： 本体：H170×W70×D8mm内 台紙：H185×W60mm 材質：PVC、鉄、亜鉛合金 製造地：中国",
+    "characters": [
+      "furuhonya"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609419976"
+    ]
+  },
+  {
+    "id": "cm-4571609419990",
+    "name": "ラバーストラップキーホルダー（シーサー）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-18",
+    "price": "770엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609419990_1.jpg?v=1796088977",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609419990",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）： 本体：H170×W70×D8mm内 台紙：H185×W60mm 材質：PVC、鉄、亜鉛合金 製造地：中国",
+    "characters": [
+      "shisa"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609419990"
+    ]
+  },
+  {
+    "id": "cm-4571609420019",
+    "name": "ラバーストラップキーホルダー（ラッコ）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-18",
+    "price": "770엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609420019_1.jpg?v=1796088951",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609420019",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）： 本体：H170×W70×D8mm内 台紙：H185×W60mm 材質：PVC、鉄、亜鉛合金 製造地：中国",
+    "characters": [
+      "rakko"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609420019"
+    ]
+  },
+  {
+    "id": "cm-4571609419938",
+    "name": "ラバーストラップキーホルダー（くりまんじゅう）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-18",
+    "price": "770엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609419938_1.jpg?v=1796088920",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609419938",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）： 本体：H170×W70×D8mm内 台紙：H185×W60mm 材質：PVC、鉄、亜鉛合金 製造地：中国",
+    "characters": [
+      "kurimanju"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609419938"
+    ]
+  },
+  {
+    "id": "cm-4571609419945",
+    "name": "ラバーストラップキーホルダー（モモンガ）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-18",
+    "price": "770엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609419945_1.jpg?v=1796088887",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609419945",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）： 本体：H170×W70×D8mm内 台紙：H185×W60mm 材質：PVC、鉄、亜鉛合金 製造地：中国",
+    "characters": [
+      "momonga"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609419945"
+    ]
+  },
+  {
+    "id": "cm-4571609419983",
+    "name": "ラバーストラップキーホルダー（うさぎ）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-18",
+    "price": "770엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609419983_1.jpg?v=1796088343",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609419983",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）： 本体：H170×W70×D8mm内 台紙：H185×W60mm 材質：PVC、鉄、亜鉛合金 製造地：中国",
+    "characters": [
+      "usagi"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609419983"
+    ]
+  },
+  {
+    "id": "cm-4571609419969",
+    "name": "ラバーストラップキーホルダー（ハチワレ）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-18",
+    "price": "770엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609419969_1.jpg?v=1796088239",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609419969",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）： 本体：H170×W70×D8mm内 台紙：H185×W60mm 材質：PVC、鉄、亜鉛合金 製造地：中国",
+    "characters": [
+      "hachiware"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609419969"
+    ]
+  },
+  {
+    "id": "cm-4571609419914",
+    "name": "ラバーストラップキーホルダー（ちいかわ）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-18",
+    "price": "770엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609419914_2_34b9c487-3321-4f8d-b943-6f006cf2d82e.jpg?v=1796088313",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609419914",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）： 本体：H170×W70×D8mm内 台紙：H185×W60mm 材質：PVC、鉄、亜鉛合金 製造地：中国",
+    "characters": [
+      "chiikawa"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609419914"
+    ]
+  },
+  {
+    "id": "cm-4571609413806",
+    "name": "マスコットセット（福の神なくりまんじゅう・おかめ）",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-12-18",
+    "price": "3,080엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609413806_0.jpg?v=1796088092",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609413806",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）： くりまんじゅう：H105×W80×D60mm おかめ：H105×W80×D65mm 材質： 本体：ポリエステル、ポリウレタン、ABS、ナイロン ボールチェーン：鉄 製造地：中国",
+    "characters": [
+      "kurimanju"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609413806"
+    ]
+  },
+  {
+    "id": "cm-4571609413790",
+    "name": "優しくなったうさぎとお守りセット",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-12-18",
+    "price": "2,750엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609413790_0.jpg?v=1796189648",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609413790",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）： うさぎ：H140×W80×D50mm お守り：H90×W60×D15mm 材質： 本体：ポリエステル、ポリウレタン、ナイロン ボールチェーン：鉄 お守り：ポリエステル、ナイロン 製造地：中国",
+    "characters": [
+      "usagi"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609413790"
+    ]
+  },
+  {
+    "id": "cm-4571609412274",
+    "name": "ちいプラ ハチワレと自転車【2026年12月18日先行予約・2026年12月25日発売】",
+    "brand": "치이카와 마켓",
+    "category": "피규어/프라이즈",
+    "releaseDate": "2026-12-18",
+    "price": "1,980엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412274_1_31863408-3fce-4e7f-98a4-6f4a2f6047b8.jpg?v=1796367888",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609412274",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※ちいプラ ちいかわと自転車・ハチワレと自転車は、12月25日以降順次お届けになります。 「ちいプラ」は、『ちいかわ』に登場する印象的な物語の一場面をご自身で組み立てて楽しめるプラキットシリーズです。あのシーンを自分でつくって再現しよう！ サイズ（約）： 組み立て時（ハチワレ＋自転車）：H84×W53×D62mm 組み",
+    "characters": [
+      "hachiware"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609412274"
+    ]
+  },
+  {
+    "id": "cm-4571609412267",
+    "name": "ちいプラ ちいかわと自転車【2026年12月18日先行予約・2026年12月25日発売】",
+    "brand": "치이카와 마켓",
+    "category": "피규어/프라이즈",
+    "releaseDate": "2026-12-18",
+    "price": "1,650엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412267_1_ce91625e-d35a-4ad4-84da-5599c9c97fbe.jpg?v=1796367797",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609412267",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※ちいプラ ちいかわと自転車・ハチワレと自転車は、12月25日以降順次お届けになります。 「ちいプラ」は、『ちいかわ』に登場する印象的な物語の一場面をご自身で組み立てて楽しめるプラキットシリーズです。あのシーンを自分でつくって再現しよう！ サイズ（約）： 組み立て時（ちいかわ＋自転車）：H80×W53×D62mm ラン",
+    "characters": [
+      "chiikawa"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609412267"
+    ]
+  },
+  {
     "id": "cm-4570189213677",
     "name": "ちいかわクリニック 血行促進リラクシングウェア もしかして・・・食べ過ぎ？ グレー",
     "brand": "치이카와 마켓",
@@ -3086,7 +3326,7 @@
     "characters": [
       "anoko"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-06-05",
       "2025-10-16",
@@ -3983,7 +4223,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-10-22",
       "2026-12-03"
@@ -9179,7 +9419,7 @@
       "hachiware",
       "rakko"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-26"
     ],
@@ -9986,7 +10226,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-05-14",
       "2026-07-02",
@@ -13634,7 +13874,7 @@
       "rakko",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-10-01",
       "2026-11-19"
@@ -21399,7 +21639,7 @@
       "usagi",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4995502124902"
     ]
@@ -57785,494 +58025,6 @@
     "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4547855345505"
-    ]
-  },
-  {
-    "id": "cm-4970825144547",
-    "name": "シール容器2Pセット（討伐成功お祝い）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2024-02-09",
-    "price": "1,100엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4970825144547.jpg?v=1707291286",
-    "buyUrl": "https://chiikawamarket.jp/products/4970825144547",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "入子式でコンパクトにまとめられるシールフタの容器！ 本体に抗菌剤入りの2個セットです。 ※食器洗浄機・食器乾燥機使用不可 ※フタを外して本体のみ電子レンジOK ※抗菌仕様 サイズ： 大：約H120×W120×D58mm 小：約H105×W105×D51mm 容量： 大：550ml 小：360ml 重さ：約151g 材質",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "restocks": [
-      "2024-04-18",
-      "2026-06-04"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4970825144547"
-    ]
-  },
-  {
-    "id": "cm-4522327978450",
-    "name": "MagSafe対応 カードウォレット（うさぎ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2024-08-30",
-    "price": "4,400엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4522327978450_1.jpg?v=1724731232",
-    "buyUrl": "https://chiikawamarket.jp/products/4522327978450",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "iFace MagSynq（マグシンク） カードウォレットに、「ちいかわ」たちのデザインが登場！ 「ちいかわ」好きにはたまらないMagSynq（マグシンク） カードウォレットです。 ひょっこり顔を出してこちらを見つめている、とっても可愛いデザイン。 ちいかわ・ハチワレ・うさぎ・モモンガ・ラッコ・くりまんじゅう・シーサー",
-    "characters": [
-      "usagi"
-    ],
-    "available": false,
-    "restocks": [
-      "2024-10-03",
-      "2025-01-23",
-      "2025-03-27",
-      "2026-06-04"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4522327978450"
-    ]
-  },
-  {
-    "id": "cm-4970825148255",
-    "name": "巾着弁当袋（ダンス）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2025-04-04",
-    "price": "1,100엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4970825148255_1.jpg?v=1743509102",
-    "buyUrl": "https://chiikawamarket.jp/products/4970825148255",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ちいかわのお弁当箱用の巾着袋です！ サイズ（約）：H160×W270×D120mm 重さ（約）：37g 材質：綿 製造地：日本",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-06-04"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4970825148255"
-    ]
-  },
-  {
-    "id": "cm-4970825148316",
-    "name": "ランチボックス（おかお）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2025-03-14",
-    "price": "1,760엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4970825148316.jpg?v=1741670759",
-    "buyUrl": "https://chiikawamarket.jp/products/4970825148316",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ちいかわたちのランチボックス。本体はレンジOKです。また、食洗機・乾燥機にも対応！ ※食器洗浄機・食器乾燥機使用可能 ※本体のみ電子レンジ使用可能 サイズ（約）：H63×W187×D119mm 材質：PP、ABS、AS、シリコーンゴム 製造地：日本",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-06-04"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4970825148316"
-    ]
-  },
-  {
-    "id": "cm-4970825148019",
-    "name": "コップ3個セット（ピース）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2025-01-10",
-    "price": "660엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4970825148019_2.jpg?v=1736319761",
-    "buyUrl": "https://chiikawamarket.jp/products/4970825148019",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ちいかわ、ハチワレ、うさぎのコップ3個セットです！ ※電子レンジ・食器洗浄機・食器乾燥機OK サイズ（約）：H62×W103×D80mm 重さ（約）：114g 材質：PP 製造地：日本",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "restocks": [
-      "2025-02-20",
-      "2025-05-22",
-      "2025-11-20",
-      "2026-06-04"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4970825148019"
-    ]
-  },
-  {
-    "id": "cm-4573653180239",
-    "name": "iPhone対応 うねうねケース（うさぎ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2025-06-20",
-    "price": "2,200엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4573653180239_1.jpg?v=1750075195",
-    "buyUrl": "https://chiikawamarket.jp/products/4573653180239",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "2WAYで使える！なみなみフォルムのスマホケース トレンドのうねうねケースに「ちいかわ」デザインが登場。 ちいかわ・ハチワレ・うさぎ・モモンガ・ラッコ・くりまんじゅうと、幅広いラインナップです。 ウェーブ型のパステルカラーのフレームを取り外せば、クリアケースに早変わり！ お好みに合わせてお使いいただけます。 ・なみなみ",
-    "characters": [
-      "usagi"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-02-12",
-      "2026-04-09",
-      "2026-06-04"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4573653180239"
-    ]
-  },
-  {
-    "id": "cm-4573653180246",
-    "name": "iPhone対応 うねうねケース（モモンガ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2025-06-20",
-    "price": "2,200엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4573653180246_1.jpg?v=1750075206",
-    "buyUrl": "https://chiikawamarket.jp/products/4573653180246",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "2WAYで使える！なみなみフォルムのスマホケース トレンドのうねうねケースに「ちいかわ」デザインが登場。 ちいかわ・ハチワレ・うさぎ・モモンガ・ラッコ・くりまんじゅうと、幅広いラインナップです。 ウェーブ型のパステルカラーのフレームを取り外せば、クリアケースに早変わり！ お好みに合わせてお使いいただけます。 ・なみなみ",
-    "characters": [
-      "momonga"
-    ],
-    "available": false,
-    "restocks": [
-      "2025-07-24",
-      "2025-09-04",
-      "2025-10-30",
-      "2026-02-12",
-      "2026-04-09",
-      "2026-06-04"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4573653180246"
-    ]
-  },
-  {
-    "id": "cm-4970825148354",
-    "name": "がま口ランチバッグ（おかお）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2025-04-18",
-    "price": "2,200엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4970825148354_1.jpg?v=1744783700",
-    "buyUrl": "https://chiikawamarket.jp/products/4970825148354",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ちいかわたちのがま口タイプランチバッグ。 内側はアルミフィルムです！ サイズ（約）：H170×W230×D130mm 材質：綿、ポリエチレン、アルミフィルム 製造地：中国",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya"
-    ],
-    "available": false,
-    "restocks": [
-      "2025-05-29",
-      "2025-09-18",
-      "2026-06-04"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4970825148354"
-    ]
-  },
-  {
-    "id": "cm-4970825148347",
-    "name": "ランチバッグ（おかお）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2025-04-18",
-    "price": "2,200엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4970825148347_1.jpg?v=1744783728",
-    "buyUrl": "https://chiikawamarket.jp/products/4970825148347",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ちいかわたちのランチバッグ。 内側はアルミフィルムです！ サイズ（約）：H190×W310×D105mm 材質：綿、ポリエチレン、アルミフィルム 製造地：中国",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya"
-    ],
-    "available": false,
-    "restocks": [
-      "2025-05-29",
-      "2025-09-18",
-      "2026-06-04"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4970825148347"
-    ]
-  },
-  {
-    "id": "cm-4573653181809",
-    "name": "DIVAID フローティング防水ケース ショルダーストラップ付き（うさぎ・フェイス）",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2025-07-04",
-    "price": "2,970엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4573653181809_1.jpg?v=1751424046",
-    "buyUrl": "https://chiikawamarket.jp/products/4573653181809",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "海水浴、プール、お風呂、アウトドア、音楽フェス、釣り、スキー、スノボ、雨の日など様々なシーンで大活躍！ 小銭やカードが収納できるポケット付きのスマートフォン用防水ケースです♪ ・約縦17×横8.5×厚1.2cm以下、重量約350gまでのスマホの収納OK ・「IP68相当」の高い防水・防塵性能 ・小銭やカードが収納できる",
-    "characters": [
-      "usagi"
-    ],
-    "available": false,
-    "restocks": [
-      "2025-09-04",
-      "2025-10-30",
-      "2026-04-09",
-      "2026-06-04"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4573653181809"
-    ]
-  },
-  {
-    "id": "cm-4573653181793",
-    "name": "DIVAID フローティング防水ケース ショルダーストラップ付き（ハチワレ・フェイス）",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2025-07-04",
-    "price": "2,970엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4573653181793_1.jpg?v=1751424102",
-    "buyUrl": "https://chiikawamarket.jp/products/4573653181793",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "海水浴、プール、お風呂、アウトドア、音楽フェス、釣り、スキー、スノボ、雨の日など様々なシーンで大活躍！ 小銭やカードが収納できるポケット付きのスマートフォン用防水ケースです♪ ・約縦17×横8.5×厚1.2cm以下、重量約350gまでのスマホの収納OK ・「IP68相当」の高い防水・防塵性能 ・小銭やカードが収納できる",
-    "characters": [
-      "hachiware"
-    ],
-    "available": false,
-    "restocks": [
-      "2025-07-24",
-      "2025-10-30",
-      "2026-06-04"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4573653181793"
-    ]
-  },
-  {
-    "id": "cm-4573653181816",
-    "name": "DIVAID フローティング防水ケース ショルダーストラップ付き（モモンガ・フェイス）",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2025-07-04",
-    "price": "2,970엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4573653181816_1.jpg?v=1751423969",
-    "buyUrl": "https://chiikawamarket.jp/products/4573653181816",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "海水浴、プール、お風呂、アウトドア、音楽フェス、釣り、スキー、スノボ、雨の日など様々なシーンで大活躍！ 小銭やカードが収納できるポケット付きのスマートフォン用防水ケースです♪ ・約縦17×横8.5×厚1.2cm以下、重量約350gまでのスマホの収納OK ・「IP68相当」の高い防水・防塵性能 ・小銭やカードが収納できる",
-    "characters": [
-      "momonga"
-    ],
-    "available": false,
-    "restocks": [
-      "2025-07-24",
-      "2025-10-30",
-      "2026-06-04"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4573653181816"
-    ]
-  },
-  {
-    "id": "cm-4573653181823",
-    "name": "DIVAID フローティング防水ケース ショルダーストラップ付き（集合・フェイス）",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2025-07-04",
-    "price": "2,970엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4573653181823_1.jpg?v=1751423689",
-    "buyUrl": "https://chiikawamarket.jp/products/4573653181823",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "海水浴、プール、お風呂、アウトドア、音楽フェス、釣り、スキー、スノボ、雨の日など様々なシーンで大活躍！ 小銭やカードが収納できるポケット付きのスマートフォン用防水ケースです♪ ・約縦17×横8.5×厚1.2cm以下、重量約350gまでのスマホの収納OK ・「IP68相当」の高い防水・防塵性能 ・小銭やカードが収納できる",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware",
-      "momonga"
-    ],
-    "available": false,
-    "restocks": [
-      "2025-07-24",
-      "2025-10-30",
-      "2026-06-04"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4573653181823"
-    ]
-  },
-  {
-    "id": "cm-4970825150012",
-    "name": "ペットボトル用コップセット（ピンク）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2025-07-11",
-    "price": "660엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4970825150012_1.jpg?v=1751952710",
-    "buyUrl": "https://chiikawamarket.jp/products/4970825150012",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ペットボトルのフタ代わりになる、取り付け簡単なコップの2個セットです。 ペットボトルに直接口を付けないので衛生的です！ サイズ（約）：H44×W68×D68mm 重さ（約）：43g 材質：PP、シリコーンゴム 製造地：日本 耐熱温度：100度",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": true,
-    "restocks": [
-      "2026-06-04"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4970825150012"
-    ]
-  },
-  {
-    "id": "cm-4970825150005",
-    "name": "ペットボトル用コップセット（ブルー）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2025-07-11",
-    "price": "660엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4970825150005_1.jpg?v=1751952732",
-    "buyUrl": "https://chiikawamarket.jp/products/4970825150005",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ペットボトルのフタ代わりになる、取り付け簡単なコップの2個セットです。 ペットボトルに直接口を付けないので衛生的です！ サイズ（約）：H44×W68×D68mm 重さ（約）：43g 材質：PP、シリコーンゴム 製造地：日本 耐熱温度：100度",
-    "characters": [
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": true,
-    "restocks": [
-      "2025-12-19",
-      "2026-06-04"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4970825150005"
-    ]
-  },
-  {
-    "id": "cm-4571609380047",
-    "name": "シーサーのおみやげやさん ちんすこう（しお）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2025-12-19",
-    "price": "1,620엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609380047_1.jpg?v=1765940693",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609380047",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）： パッケージ：H45×W190×D130mm ステッカー：直径55mm 内容：ちんすこう×12個、シール×1枚（ランダム5種のうち1種） 原材料：小麦粉(国内製造)、砂糖、ラード(豚脂、牛脂、パーム油)、食塩／膨張剤 製造地：日本 賞味期限：2026年7月23日",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "shisa",
-      "hachiware"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-06-04"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609380047"
-    ]
-  },
-  {
-    "id": "cm-4571609380030",
-    "name": "シーサーのおみやげやさん ちんすこう（プレーン）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2025-12-19",
-    "price": "1,620엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609380030_1.jpg?v=1765940627",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609380030",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）： パッケージ：H45×W190×D130mm ステッカー：直径55mm 内容：ちんすこう×12個、シール×1枚（ランダム5種のうち1種） 原材料：小麦粉(国内製造)、砂糖、ラード(豚脂、牛脂、パーム油)、鶏卵／膨張剤 製造地：日本 賞味期限：2026年7月16日",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "shisa",
-      "hachiware"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-06-04"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609380030"
-    ]
-  },
-  {
-    "id": "cm-4570189203791",
-    "name": "Go！IKEBUKURO トートバッグ ちいかわおかおポケット シルバー",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-04-03",
-    "price": "4,950엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189203791_1.jpg?v=1775029861",
-    "buyUrl": "https://chiikawamarket.jp/products/4570189203791",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "中央にはちいかわのフェイス型クリアポケット付きで、マスコットも入れられて自分だけのアレンジが楽しめます♡ 両サイドや内側、さらに裏面にもポケットが付いているので、収納力も抜群！小物やグッズをすっきり整理できて、お出かけにぴったりのトートバッグです。 サイズ（約）：H400×W470mm（持ち手：30cm） 材質： 本体",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-06-04"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4570189203791"
     ]
   }
 ]
