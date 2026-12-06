@@ -2631,7 +2631,7 @@
     "characters": [
       "rakko"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4966279045851"
     ]
@@ -2910,7 +2910,7 @@
       "momonga",
       "rakko"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-05-23",
       "2026-12-03"
@@ -3578,7 +3578,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-04-24",
       "2025-06-05",
@@ -9953,7 +9953,7 @@
       "momonga",
       "rakko"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-26"
     ],
@@ -10097,7 +10097,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-08-27",
       "2026-10-15",
@@ -12494,7 +12494,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-11-13",
       "2026-04-15",
@@ -14913,7 +14913,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-05-22",
       "2025-09-18",
@@ -16753,7 +16753,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-06"
     ],
@@ -17730,7 +17730,7 @@
       "hachiware",
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4901770755434"
     ]
@@ -57551,480 +57551,6 @@
     ],
     "sources": [
       "https://chiikawamarket.jp/products/4570189204026"
-    ]
-  },
-  {
-    "id": "cm-4570189204569",
-    "name": "ちいかわパーク キッズTシャツ ビッグキャラクター むちゃうマン サックス",
-    "brand": "치이카와 마켓",
-    "category": "의류",
-    "releaseDate": "2026-06-05",
-    "price": "3,300엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189204576_1.jpg?v=1780490826",
-    "buyUrl": "https://chiikawamarket.jp/products/4570189204569",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）： 110サイズ：着丈45×身幅33×袖丈13×肩幅30cm 130サイズ：着丈52×身幅37×袖丈15×肩幅33cm ※キッズモデル 身長：130cm 着用サイズ：130サイズ 材質：綿100% 製造地：中国",
-    "characters": [],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4570189204569"
-    ]
-  },
-  {
-    "id": "cm-4570189208413",
-    "name": "ちいかわベーカリー Tシャツ 実写パンなみんな ベージュ",
-    "brand": "치이카와 마켓",
-    "category": "의류",
-    "releaseDate": "2026-06-05",
-    "price": "3,630엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189208413_1_5d70c76a-1371-4ecf-b1b8-9567e432e8ea.jpg?v=1780492638",
-    "buyUrl": "https://chiikawamarket.jp/products/4570189208413",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ちいかわベーカリーで販売しているちいかわパンをグラフィックに使用した、ユニークなTシャツ。 実際のパンを撮影した実写画像をプリントでリアルかつポップに仕上げました。思わず二度見してしまうユーモアあふれるデザインは、ちいかわファンへの贈り物にも最適。サンドベージュのほんわかカラーとの相性も抜群です。 サイズ（約）： Mサ",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4570189208413"
-    ]
-  },
-  {
-    "id": "cm-4549660929796",
-    "name": "アニメ『ちいかわ』 不織布マスク 3枚入（キッズサイズ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-06-05",
-    "price": "110엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4549660929796_1.jpg?v=1773107211",
-    "buyUrl": "https://chiikawamarket.jp/products/4549660929796",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "マスクの上下にちいかわたちのエンボスデザインが入った不織布マスクです。 カラーはパステルパープル、3枚入りの便利な使い切りタイプです。 不織布の３層式フィルターで、PM2.5、ウイルス飛まつ、バクテリア飛まつ、花粉をガードします。 サイズ（約）：H175×W110×D5mm 内容：マスク3枚 重さ（約）：8g 材質： ",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko"
-    ],
-    "available": true,
-    "sources": [
-      "https://chiikawamarket.jp/products/4549660929796"
-    ]
-  },
-  {
-    "id": "cm-4570198433486",
-    "name": "ジャンプビニール傘 58cm（ハチワレ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-06-05",
-    "price": "1,430엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570198433486_1.jpg?v=1780489929",
-    "buyUrl": "https://chiikawamarket.jp/products/4570198433486",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ちいかわのビニール傘が新登場！ハチワレが可愛らしいブルーのデザインのビニール傘です！ ※骨にグラスファイバーを使用 サイズ（約）：H860×W90×D50mm 重さ（約）：335g 材質：ポリエチレン 製造地：中国 ※グラスファイバー部分に素手で触らないでください。",
-    "characters": [
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4570198433486"
-    ]
-  },
-  {
-    "id": "cm-4570198433493",
-    "name": "ジャンプビニール傘 58cm（うさぎ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-06-05",
-    "price": "1,430엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570198433493_1.jpg?v=1780489943",
-    "buyUrl": "https://chiikawamarket.jp/products/4570198433493",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ちいかわのビニール傘が新登場！うさぎが可愛らしいイエローのデザインのビニール傘です！ ※骨にグラスファイバーを使用 サイズ（約）：H860×W90×D50mm 重さ（約）：335g 材質：ポリエチレン 製造地：中国 ※グラスファイバー部分に素手で触らないでください。",
-    "characters": [
-      "usagi"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4570198433493"
-    ]
-  },
-  {
-    "id": "cm-4570198433479",
-    "name": "ジャンプビニール傘 58cm（ちいかわ）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-06-05",
-    "price": "1,430엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570198433479_1.jpg?v=1780489914",
-    "buyUrl": "https://chiikawamarket.jp/products/4570198433479",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ちいかわのビニール傘が新登場！ちいかわが可愛らしいピンクのデザインのビニール傘です！ ※骨にグラスファイバーを使用 サイズ（約）：H860×W90×D50mm 重さ（約）：335g 材質：ポリエチレン 製造地：中国 ※グラスファイバー部分に素手で触らないでください。",
-    "characters": [
-      "chiikawa"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4570198433479"
-    ]
-  },
-  {
-    "id": "cm-4550432324947",
-    "name": "A5ブックカバー（モモンガ）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-06-05",
-    "price": "1,870엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550432324947_1.jpg?v=1780490377",
-    "buyUrl": "https://chiikawamarket.jp/products/4550432324947",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "キャラクターのワンポイントが可愛いブックカバー！ サイズ（約）：H225×W160×D10mm 重さ（約）：40g 材質：合成皮革 製造地：中国",
-    "characters": [
-      "momonga"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550432324947"
-    ]
-  },
-  {
-    "id": "cm-4550432324923",
-    "name": "A5ブックカバー（ハチワレ）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-06-05",
-    "price": "1,870엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550432324923_1.jpg?v=1780490349",
-    "buyUrl": "https://chiikawamarket.jp/products/4550432324923",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "キャラクターのワンポイントが可愛いブックカバー！ サイズ（約）：H225×W160×D10mm 重さ（約）：40g 材質：合成皮革 製造地：中国",
-    "characters": [
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550432324923"
-    ]
-  },
-  {
-    "id": "cm-4550432324930",
-    "name": "A5ブックカバー（うさぎ）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-06-05",
-    "price": "1,870엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550432324930_1.jpg?v=1780490359",
-    "buyUrl": "https://chiikawamarket.jp/products/4550432324930",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "キャラクターのワンポイントが可愛いブックカバー！ サイズ（約）：H225×W160×D10mm 重さ（約）：40g 材質：合成皮革 製造地：中国",
-    "characters": [
-      "usagi"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550432324930"
-    ]
-  },
-  {
-    "id": "cm-4550213590288",
-    "name": "コネクタ付きミニクールファン USB Type-C（くりまんじゅう）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-06-05",
-    "price": "1,980엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550213590288_1.jpg?v=1780490209",
-    "buyUrl": "https://chiikawamarket.jp/products/4550213590288",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "USBType-Cコネクタを持つスマートフォン、タブレット、充電器に接続するだけで使用できる小型ファンです。 ※対象年齢 15歳以上 サイズ（約）：H87×W16×D46mm 消費電力：約0.3W 重さ（約）：17g 材質：TPE、鉄、亜鉛合金、ステンレス、PVC 製造地：中国 ※本品はUSBType-Cコネクタを持つ",
-    "characters": [
-      "kurimanju"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550213590288"
-    ]
-  },
-  {
-    "id": "cm-4550432324916",
-    "name": "A5ブックカバー（ちいかわ）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-06-05",
-    "price": "1,870엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550432324916_1.jpg?v=1780490340",
-    "buyUrl": "https://chiikawamarket.jp/products/4550432324916",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "キャラクターのワンポイントが可愛いブックカバー！ サイズ（約）：H225×W160×D10mm 重さ（約）：40g 材質：合成皮革 製造地：中国",
-    "characters": [
-      "chiikawa"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550432324916"
-    ]
-  },
-  {
-    "id": "cm-4550213590295",
-    "name": "コネクタ付きミニクールファン USB Type-C（古本屋）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-06-05",
-    "price": "1,980엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550213590295_1.jpg?v=1780490220",
-    "buyUrl": "https://chiikawamarket.jp/products/4550213590295",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "USBType-Cコネクタを持つスマートフォン、タブレット、充電器に接続するだけで使用できる小型ファンです。 ※対象年齢 15歳以上 サイズ（約）：H87×W16×D46mm 消費電力：約0.3W 重さ（約）：17g 材質：TPE、鉄、亜鉛合金、ステンレス、PVC 製造地：中国 ※本品はUSBType-Cコネクタを持つ",
-    "characters": [
-      "furuhonya"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550213590295"
-    ]
-  },
-  {
-    "id": "cm-4550213590271",
-    "name": "コネクタ付きミニクールファン Lightning（古本屋）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-06-05",
-    "price": "1,980엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550213590271_1.jpg?v=1780490192",
-    "buyUrl": "https://chiikawamarket.jp/products/4550213590271",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "Lightningコネクタを持つiPhone、iPadに接続するだけで使用できる小型ファンです。 ※対象年齢 15歳以上 サイズ（約）：H87×W16×D46mm 消費電力：約0.2W 重さ（約）：17g 材質：TPE、鉄、亜鉛合金、ステンレス、PVC 製造地：中国 ※本品はLightningコネクタを持つiPhone",
-    "characters": [
-      "furuhonya"
-    ],
-    "available": true,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550213590271"
-    ]
-  },
-  {
-    "id": "cm-4550213590264",
-    "name": "コネクタ付きミニクールファン Lightning（くりまんじゅう）",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-06-05",
-    "price": "1,980엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550213590264_1.jpg?v=1780490108",
-    "buyUrl": "https://chiikawamarket.jp/products/4550213590264",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "Lightningコネクタを持つiPhone、iPadに接続するだけで使用できる小型ファンです。 ※対象年齢 15歳以上 サイズ（約）：H87×W16×D46mm 消費電力：約0.2W 重さ（約）：17g 材質：TPE、鉄、亜鉛合金、ステンレス、PVC 製造地：中国 ※本品はLightningコネクタを持つiPhone",
-    "characters": [
-      "kurimanju"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4550213590264"
-    ]
-  },
-  {
-    "id": "cm-4512029325676",
-    "name": "アニメ『ちいかわ』 ししゅうワッペン（タイトルWPうさぎ）",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2026-06-05",
-    "price": "792엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4512029325676_1.jpg?v=1780490029",
-    "buyUrl": "https://chiikawamarket.jp/products/4512029325676",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "アイロン接着・シール両用タイプです。 布製品にはアイロン接着がおすすめですが、文房具やスマホケースなどへシールとしてもお使いいただけます。 サイズ（約）：H105×W80mm（パッケージ） 重さ（約）：7g 材質：レーヨン・ポリエステル／裏面：ポリエステル・EVA樹脂 製造地：中国 〈布製品にアイロン接着する場合〉 ①",
-    "characters": [
-      "usagi"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4512029325676"
-    ]
-  },
-  {
-    "id": "cm-4512029325683",
-    "name": "アニメ『ちいかわ』 ししゅうワッペン（タイトルWPモモンガ）",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2026-06-05",
-    "price": "792엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4512029325683_1.jpg?v=1780490038",
-    "buyUrl": "https://chiikawamarket.jp/products/4512029325683",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "アイロン接着・シール両用タイプです。 布製品にはアイロン接着がおすすめですが、文房具やスマホケースなどへシールとしてもお使いいただけます。 サイズ（約）：H105×W80mm（パッケージ） 重さ（約）：7g 材質：レーヨン・ポリエステル／裏面：ポリエステル・EVA樹脂 製造地：中国 〈布製品にアイロン接着する場合〉 ①",
-    "characters": [
-      "momonga",
-      "yoroi-san"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4512029325683"
-    ]
-  },
-  {
-    "id": "cm-4512029325652",
-    "name": "アニメ『ちいかわ』 ししゅうワッペン（タイトルWPちいかわ）",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2026-06-05",
-    "price": "792엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4512029325652_1.jpg?v=1780490010",
-    "buyUrl": "https://chiikawamarket.jp/products/4512029325652",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "アイロン接着・シール両用タイプです。 布製品にはアイロン接着がおすすめですが、文房具やスマホケースなどへシールとしてもお使いいただけます。 サイズ（約）：H105×W80mm（パッケージ） 重さ（約）：7g 材質：レーヨン・ポリエステル／裏面：ポリエステル・EVA樹脂 製造地：中国 〈布製品にアイロン接着する場合〉 ①",
-    "characters": [],
-    "available": true,
-    "sources": [
-      "https://chiikawamarket.jp/products/4512029325652"
-    ]
-  },
-  {
-    "id": "cm-4512029325669",
-    "name": "アニメ『ちいかわ』 ししゅうワッペン（タイトルWPハチワレ）",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2026-06-05",
-    "price": "792엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4512029325669_1.jpg?v=1780490020",
-    "buyUrl": "https://chiikawamarket.jp/products/4512029325669",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "アイロン接着・シール両用タイプです。 布製品にはアイロン接着がおすすめですが、文房具やスマホケースなどへシールとしてもお使いいただけます。 サイズ（約）：H105×W80mm（パッケージ） 重さ（約）：7g 材質：レーヨン・ポリエステル／裏面：ポリエステル・EVA樹脂 製造地：中国 〈布製品にアイロン接着する場合〉 ①",
-    "characters": [
-      "hachiware"
-    ],
-    "available": true,
-    "sources": [
-      "https://chiikawamarket.jp/products/4512029325669"
-    ]
-  },
-  {
-    "id": "cm-4570189204323",
-    "name": "ちいかわパーク キッズTシャツ ビッグキャラクター ちいかわ ピンク",
-    "brand": "치이카와 마켓",
-    "category": "의류",
-    "releaseDate": "2026-06-05",
-    "price": "3,300엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189204323_1.jpg?v=1780490533",
-    "buyUrl": "https://chiikawamarket.jp/products/4570189204323",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）： 110サイズ：着丈45×身幅33×袖丈13×肩幅30cm 130サイズ：着丈52×身幅37×袖丈15×肩幅33cm ※キッズモデル 身長：130cm 着用サイズ：130サイズ 材質：綿100% 製造地：中国",
-    "characters": [
-      "chiikawa"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4570189204323"
-    ]
-  },
-  {
-    "id": "cm-4512029325706",
-    "name": "アニメ『ちいかわ』 ししゅうワッペン（タイトルWPろうや）",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2026-06-05",
-    "price": "792엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4512029325706_1.jpg?v=1780490054",
-    "buyUrl": "https://chiikawamarket.jp/products/4512029325706",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "アイロン接着・シール両用タイプです。 布製品にはアイロン接着がおすすめですが、文房具やスマホケースなどへシールとしてもお使いいただけます。 サイズ（約）：H105×W80mm（パッケージ） 重さ（約）：7g 材質：レーヨン・ポリエステル／裏面：ポリエステル・EVA樹脂 製造地：中国 〈布製品にアイロン接着する場合〉 ①",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4512029325706"
-    ]
-  },
-  {
-    "id": "cm-4570189204736",
-    "name": "ちいかわパーク ショルダーバッグ オデ ライトグリーン",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-06-05",
-    "price": "3,850엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189204736_1.jpg?v=1780491115",
-    "buyUrl": "https://chiikawamarket.jp/products/4570189204736",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H310×W370×D80mm（持ち手135cm） 材質：綿100% 製造地：中国",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4570189204736"
-    ]
-  },
-  {
-    "id": "cm-4547855345529",
-    "name": "ちいかわパーク 手ぬぐいタオル（お宝探しの旅）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-06-05",
-    "price": "1,650엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4547855345529.jpg?v=1782183357",
-    "buyUrl": "https://chiikawamarket.jp/products/4547855345529",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "お宝探しの旅に出たけど…「もうおかねないよッ」なちいかわたち。薄手の生地ですぐに乾く♪安心の日本製。 サイズ（約）：H900×W340mm 重さ（約）：64g 材質：綿100％ 製造地：日本",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware",
-      "momonga",
-      "furuhonya"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4547855345529"
-    ]
-  },
-  {
-    "id": "cm-4547855345505",
-    "name": "ちいかわパーク 手ぬぐいタオル（悪夢）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-06-05",
-    "price": "1,650엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4547855345505.jpg?v=1782183323",
-    "buyUrl": "https://chiikawamarket.jp/products/4547855345505",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "悪夢ゥ〜に襲われ、寝不足続きのちいかわ。そんな悪夢にうさぎが勇ましく立ち向かう…！薄手の生地ですぐに乾く♪安心の日本製。 サイズ（約）：H900×W340mm 重さ（約）：64g 材質：綿100％ 製造地：日本",
-    "characters": [
-      "usagi",
-      "chiikawa"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4547855345505"
     ]
   }
 ]
