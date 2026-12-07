@@ -4394,7 +4394,7 @@
     "characters": [
       "shisa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-09-03",
       "2026-10-22",
@@ -9845,7 +9845,7 @@
     "characters": [
       "rakko"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-08-07",
       "2026-01-29",
@@ -10199,7 +10199,7 @@
       "hachiware",
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-07-09",
       "2026-11-26"
@@ -12884,7 +12884,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-10-09",
       "2025-12-04",
@@ -14656,7 +14656,7 @@
       "momonga",
       "yoroi-san"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-06-06",
       "2024-07-04",
@@ -14939,7 +14939,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-05-22",
       "2025-09-18",
@@ -17592,7 +17592,7 @@
       "hachiware",
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4901770755298"
     ]
@@ -17684,7 +17684,7 @@
       "hachiware",
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4901770755359"
     ]
