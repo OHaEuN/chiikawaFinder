@@ -49,7 +49,6 @@ await writeFile(OUT, JSON.stringify(merged, null, 2) + '\n');
 const themes = JSON.parse(await readFile(THEMES, 'utf8'));
 const archive = mapped
   .filter((g) => latestActivity(g) < cutoff && inTheme(g, themes))
-  .map(({ description, sources, ...g }) => g)
   .sort((a, b) => b.releaseDate.localeCompare(a.releaseDate));
 await writeFile(THEME_ARCHIVE, JSON.stringify(archive, null, 2) + '\n');
 

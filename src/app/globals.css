@@ -457,8 +457,6 @@ a.tag { padding: 8px 12px; }
 .customs p { font-size: 0.88rem; margin: 0; line-height: 1.65; }
 
 /* 품절 상품은 구매 링크로 안내하면 안 된다. 카드에서 바로 구분되게 한다. */
-.card-media.soldout img { opacity: 0.45; }
-.card-media.soldout .ph { opacity: 0.5; }
 .stock-mark { position: absolute; right: 9px; bottom: 9px; font-size: 0.72rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; }
 .stock-soldout { background: rgba(87, 82, 77, 0.88); color: #fff; }
 .stock-upcoming { background: var(--yellow); color: var(--ink); }

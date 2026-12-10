@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { HISTORY, THEMES } from '@/lib/data';
 import { SafeImage } from '@/components/SafeImage';
 import { stockState } from '@/lib/stock';
+import { themeCover } from '@/lib/themes';
 
 export const metadata: Metadata = {
   title: '테마별 굿즈',
@@ -21,7 +22,7 @@ export default function ThemesPage() {
       <div className="grid">
         {THEMES.map(({ theme, goods }) => {
           const onSale = goods.filter((g) => stockState(g) === 'available').length;
-          const cover = goods.find((g) => g.image);
+          const cover = themeCover(theme, goods);
           return (
             <Link key={theme.slug} href={`/themes/${theme.slug}`} className="card">
               <div className="card-media contain">

@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { CHARACTERS, GOODS, HISTORY, PLACES, THEMES } from '@/lib/data';
+import { ALL_GOODS, CHARACTERS, HISTORY, PLACES, THEMES } from '@/lib/data';
 
 /**
  * 굿즈 상세만 2천 장이 넘는다. 검색엔진이 알아서 찾아 들어오기를 기다리면
@@ -36,7 +36,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...THEMES.map(({ theme }) => ({ url: url(`themes/${theme.slug}/`), lastModified: DATA_UPDATED, changeFrequency: 'daily' as const, priority: 0.7 })),
     ...CHARACTERS.map((c) => ({ url: url(`characters/${c.slug}/`), changeFrequency: 'monthly' as const, priority: 0.5 })),
     ...PLACES.map((p) => ({ url: url(`offline/${p.id}/`), changeFrequency: 'weekly' as const, priority: 0.5 })),
-    ...GOODS.map((g) => ({
+    ...ALL_GOODS.map((g) => ({
       url: url(`goods/${g.id}/`),
       lastModified: DATA_UPDATED,
       changeFrequency: 'weekly' as const,
