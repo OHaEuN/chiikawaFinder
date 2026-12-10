@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { CHARACTERS, HISTORY, goodsSummaries } from '@/lib/data';
 import { GoodsExplorer } from './GoodsExplorer';
+import { GoodsTabs } from '@/components/GoodsTabs';
 
 export const metadata: Metadata = {
   title: '굿즈 신상',
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
 export default function GoodsPage() {
   return (
     <>
+      <GoodsTabs current="new" />
       <div className="page-head">
         <h1>굿즈 신상</h1>
         <p>
