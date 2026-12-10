@@ -3,7 +3,7 @@
 import { useMemo, useState } from 'react';
 import type { Place, PlaceType } from '@/types/place';
 import { PLACE_TYPE_LABEL } from '@/lib/labels';
-import { isOngoing } from '@/lib/data';
+import { isOngoing } from '@/lib/place';
 import { FilterChips } from '@/components/FilterChips';
 import { PlaceCard } from '@/components/PlaceCard';
 import { PlacesMap } from '@/components/PlacesMap';

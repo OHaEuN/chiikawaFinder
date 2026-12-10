@@ -3,7 +3,7 @@ import type { Place } from '@/types/place';
 import { SafeImage } from './SafeImage';
 import { Tag } from './Tag';
 import { COUNTRY_LABEL, PLACE_EMOJI, PLACE_TYPE_LABEL } from '@/lib/labels';
-import { isOngoing } from '@/lib/data';
+import { isOngoing } from '@/lib/place';
 
 interface PlaceCardProps { place: Place }
 
