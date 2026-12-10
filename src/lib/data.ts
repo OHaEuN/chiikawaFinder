@@ -5,12 +5,16 @@ import goods from '@/data/goods.json';
 import groupbuyChannels from '@/data/groupbuy-channels.json';
 import fx from '@/data/fx.json';
 import history from '@/data/history.json';
+import themes from '@/data/themes.json';
+import themeArchive from '@/data/theme-archive.json';
 import type { Character } from '@/types/character';
 import type { OnlineContent } from '@/types/online';
 import type { Place } from '@/types/place';
 import type { Goods, GoodsSummary } from '@/types/goods';
 import type { GroupBuyChannel } from '@/types/groupbuy';
 import type { History } from '@/types/history';
+import type { Theme, ThemeGoods } from '@/types/theme';
+import { themeGoods } from './themes';
 
 export const CHARACTERS = characters as Character[];
 export const ONLINE = online as OnlineContent[];
@@ -52,3 +56,17 @@ export const characterName = (slug: string) => findCharacter(slug)?.name ?? slug
 
 export const isOngoing = (place: Place, today = new Date().toISOString().slice(0, 10)) =>
   !place.period || !place.period.end || place.period.end >= today;
+
+/** 최근 6개월 굿즈에 기간 밖 테마 상품(수집기가 따로 모은 것)을 더한 것. */
+const THEME_ARCHIVE = themeArchive as Omit<Goods, 'description' | 'sources'>[];
+const THEME_POOL: ThemeGoods[] = [
+  ...GOODS.map((g) => ({ ...goodsSummaries([g])[0], buyUrl: g.buyUrl, archived: false })),
+  ...THEME_ARCHIVE.map((g) => ({ ...goodsSummaries([g as Goods])[0], buyUrl: g.buyUrl, archived: true })),
+];
+
+/** 상품이 하나도 없는 테마는 빈 화면이 되니 뺀다. */
+export const THEMES = (themes as Theme[])
+  .map((theme) => ({ theme, goods: themeGoods(theme, THEME_POOL) }))
+  .filter((t) => t.goods.length > 0);
+
+export const findTheme = (slug: string) => THEMES.find((t) => t.theme.slug === slug);

@@ -140,6 +140,9 @@ export const latestActivity = (goods) => {
   return restocked && restocked > goods.releaseDate ? restocked : goods.releaseDate;
 };
 
+/** 상품명에 테마 시리즈명이 들어 있는지. 테마 상품은 기간과 상관없이 전부 모은다. */
+export const inTheme = (goods, themes) => themes.some((t) => t.keywords.some((k) => goods.name.includes(k)));
+
 /** 수동 큐레이션 항목은 유지, 스크랩 항목은 교체, 기간 지난 것은 제거, 최신순 정렬 */
 export const mergeGoods = (existing, scraped, cutoff) =>
   [...existing.filter((g) => !g.id.startsWith(SCRAPED_PREFIX)), ...scraped]
