@@ -14,7 +14,6 @@ export const NAV_ITEMS: NavItem[] = [
   { href: '/offline', label: '오프라인', icon: 'offline' },
   { href: '/calendar', label: '캘린더', icon: 'calendar' },
   { href: '/goods', label: '굿즈', icon: 'goods' },
-  { href: '/themes', label: '테마', icon: 'theme' },
   { href: '/calculator', label: '계산기', icon: 'calculator' },
 ];
 

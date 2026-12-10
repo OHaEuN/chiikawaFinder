@@ -30,7 +30,7 @@ export default async function ThemePage({ params }: PageProps) {
   return (
     <>
       <div className="page-head">
-        <p><Link href="/themes">← 테마별 굿즈</Link></p>
+        <p><Link href="/goods/themes">← 인기 테마</Link></p>
         <h1>{theme.name}</h1>
         <p>
           공식몰 상품 {goods.length.toLocaleString('ko-KR')}개
