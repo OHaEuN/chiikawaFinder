@@ -13,7 +13,7 @@ import type { Place } from '@/types/place';
 import type { Goods, GoodsSummary } from '@/types/goods';
 import type { GroupBuyChannel } from '@/types/groupbuy';
 import type { History } from '@/types/history';
-import type { Theme, ThemeGoods } from '@/types/theme';
+import type { Theme } from '@/types/theme';
 import { themeGoods } from './themes';
 
 export const CHARACTERS = characters as Character[];
@@ -50,22 +50,28 @@ export const parsePrice = (price: string): { amount: number; currency: 'JPY' | '
 
 export const findCharacter = (slug: string) => CHARACTERS.find((c) => c.slug === slug);
 export const findPlace = (id: string) => PLACES.find((p) => p.id === id);
-export const findGoods = (id: string) => GOODS.find((g) => g.id === id);
+export const findGoods = (id: string) => ALL_GOODS.find((g) => g.id === id);
 
 export const characterName = (slug: string) => findCharacter(slug)?.name ?? slug;
 
 export { isOngoing } from './place';
 
-/** 최근 6개월 굿즈에 기간 밖 테마 상품(수집기가 따로 모은 것)을 더한 것. */
-const THEME_ARCHIVE = themeArchive as Omit<Goods, 'description' | 'sources'>[];
-const THEME_POOL: ThemeGoods[] = [
-  ...GOODS.map((g) => ({ ...goodsSummaries([g])[0], buyUrl: g.buyUrl, archived: false })),
-  ...THEME_ARCHIVE.map((g) => ({ ...goodsSummaries([g as Goods])[0], buyUrl: g.buyUrl, archived: true })),
-];
+/**
+ * 기간 밖 테마 상품. 수집기가 굿즈 목록과 따로 모은다. 상세 페이지는 만들지만 굿즈 목록·변화 기록에는 넣지 않는다.
+ * 예전 수집분에는 소개문이 없어 비워 둔다.
+ */
+const THEME_ARCHIVE: Goods[] = (themeArchive as Partial<Goods>[]).map((g) => ({
+  ...(g as Goods),
+  description: g.description ?? '',
+  sources: g.sources ?? [g.buyUrl!],
+}));
+
+/** 상세 페이지가 있는 모든 굿즈. */
+export const ALL_GOODS = [...GOODS, ...THEME_ARCHIVE];
 
 /** 상품이 하나도 없는 테마는 빈 화면이 되니 뺀다. */
 export const THEMES = (themes as Theme[])
-  .map((theme) => ({ theme, goods: themeGoods(theme, THEME_POOL) }))
+  .map((theme) => ({ theme, goods: themeGoods(theme, goodsSummaries(ALL_GOODS)) }))
   .filter((t) => t.goods.length > 0);
 
 export const findTheme = (slug: string) => THEMES.find((t) => t.theme.slug === slug);

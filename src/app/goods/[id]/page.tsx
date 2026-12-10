@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { GOODS, HISTORY, characterName, findGoods, parsePrice, yenPrice } from '@/lib/data';
+import { ALL_GOODS, HISTORY, characterName, findGoods, parsePrice, yenPrice } from '@/lib/data';
 import { COUNTRY_LABEL } from '@/lib/labels';
 import { SafeImage } from '@/components/SafeImage';
 import { Tag } from '@/components/Tag';
@@ -16,7 +16,7 @@ import type { Goods } from '@/types/goods';
 
 interface PageProps { params: Promise<{ id: string }> }
 
-export const generateStaticParams = () => GOODS.map((g) => ({ id: g.id }));
+export const generateStaticParams = () => ALL_GOODS.map((g) => ({ id: g.id }));
 
 const STOCK_SENTENCE: Record<ReturnType<typeof stockState>, string> = {
   available: '지금 살 수 있습니다.',

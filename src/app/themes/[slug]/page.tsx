@@ -50,7 +50,7 @@ export default async function ThemePage({ params }: PageProps) {
           <section key={state} style={{ marginBottom: 32 }}>
             <h2>{SECTION_TITLE[state]} <span className="muted">{list.length}</span></h2>
             <div className="grid">
-              {list.map((g) => <GoodsCard key={g.id} goods={g} externalHref={g.archived ? g.buyUrl : undefined} />)}
+              {list.map((g) => <GoodsCard key={g.id} goods={g} />)}
             </div>
           </section>
         );
