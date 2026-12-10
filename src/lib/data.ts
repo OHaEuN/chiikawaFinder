@@ -54,8 +54,7 @@ export const findGoods = (id: string) => GOODS.find((g) => g.id === id);
 
 export const characterName = (slug: string) => findCharacter(slug)?.name ?? slug;
 
-export const isOngoing = (place: Place, today = new Date().toISOString().slice(0, 10)) =>
-  !place.period || !place.period.end || place.period.end >= today;
+export { isOngoing } from './place';
 
 /** 최근 6개월 굿즈에 기간 밖 테마 상품(수집기가 따로 모은 것)을 더한 것. */
 const THEME_ARCHIVE = themeArchive as Omit<Goods, 'description' | 'sources'>[];
