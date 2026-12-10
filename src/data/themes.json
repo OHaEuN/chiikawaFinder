@@ -1,0 +1,16 @@
+[
+  { "slug": "magical", "name": "마지카루 치이카와", "keywords": ["まじかるちいかわ", "マジカルちいかわ"] },
+  { "slug": "clinic", "name": "치이카와 클리닉", "keywords": ["ちいかわクリニック"] },
+  { "slug": "gal", "name": "갸루", "keywords": ["ギャル"] },
+  { "slug": "restaurant", "name": "치이카와 레스토랑", "keywords": ["ちいかわレストラン"] },
+  { "slug": "bakery", "name": "치이카와 베이커리", "keywords": ["ちいかわベーカリー"] },
+  { "slug": "park", "name": "치이카와 파크", "keywords": ["ちいかわパーク"] },
+  { "slug": "land", "name": "치이카와 랜드", "keywords": ["ちいかわらんど"] },
+  { "slug": "movie", "name": "영화 치이카와", "keywords": ["映画ちいかわ"] },
+  { "slug": "sushi", "name": "치이카와 스시", "keywords": ["ちいかわ寿司"] },
+  { "slug": "ramen", "name": "치이카와 라멘 부타", "keywords": ["ちいかわラーメン豚"] },
+  { "slug": "aquarium", "name": "치이카와 수족관", "keywords": ["ちいかわ水族館"] },
+  { "slug": "skytree", "name": "별 내리는 스카이트리", "keywords": ["星ふるスカイツリー"] },
+  { "slug": "shisa-souvenir", "name": "시사의 기념품 가게", "keywords": ["シーサーのおみやげやさん"] },
+  { "slug": "sanrio", "name": "산리오 캐릭터즈 콜라보", "keywords": ["サンリオキャラクターズ"] }
+]

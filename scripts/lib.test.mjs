@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { charactersOf, cleanTitle, cutoffDate, isAvailable, latestActivity, mapProduct, mergeGoods, releaseDateOf, restocksOf } from './lib.mjs';
+import { charactersOf, inTheme, cleanTitle, cutoffDate, isAvailable, latestActivity, mapProduct, mergeGoods, releaseDateOf, restocksOf } from './lib.mjs';
 
 const product = {
   handle: '4571609401234',
@@ -86,4 +86,10 @@ test('상품명에서 중복되는 ちいかわ 접두사를 뗀다', () => {
 
 test('cutoffDate는 6개월 전이다', () => {
   assert.equal(cutoffDate(new Date('2026-09-16T00:00:00Z')), '2026-03-16');
+});
+
+test('테마 시리즈명이 상품명에 들어 있으면 테마 상품으로 모은다', () => {
+  const themes = [{ slug: 'clinic', name: '치이카와 클리닉', keywords: ['ちいかわクリニック'] }];
+  assert.equal(inTheme({ name: 'ちいかわクリニック マスコット' }, themes), true);
+  assert.equal(inTheme({ name: 'ちいかわパーク ポーチ' }, themes), false);
 });
