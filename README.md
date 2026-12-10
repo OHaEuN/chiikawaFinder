@@ -42,6 +42,7 @@
 - `/today` 어제와 비교한 신상 · 품절 · 재입고
 - `/goods` 굿즈 2,289건. 한국어 검색 + 캐릭터 · 분류 · 브랜드 · 나라 필터
 - `/goods/[id]` 재입고 타임라인과 평균 주기, 원화 추이
+- `/themes` 마지카루 치이카와 · 클리닉 같은 인기 테마의 공식몰 전 상품. 판매 중 · 발매 예정 · 품절로 나눠 가격과 함께
 - `/calendar` 앞으로 나올 것과 최근 다시 들어온 것
 
 **고정 정보 쪽** — 흩어져 있던 것을 한 번 모아 둡니다.
@@ -89,7 +90,7 @@
 pnpm install
 pnpm dev      # 개발 서버
 pnpm build    # out/ 에 정적 사이트 생성
-pnpm check    # 테스트 108개 (node --test)
+pnpm check    # 테스트 112개 (node --test)
 pnpm scrape   # 굿즈 수집
 pnpm fx       # 환율 갱신
 ```
@@ -105,6 +106,8 @@ Node 24 이상이 필요합니다. 테스트가 TypeScript 를 그대로 실행�
 | 경로 | 내용 | 규모 |
 |---|---|---|
 | `src/data/goods.json` | 최근 6개월 굿즈. `cm-` 은 수집기, 나머지는 수동 | 2,289건 |
+| `src/data/themes.json` | 테마와 상품명에서 찾을 시리즈명 | 14개 |
+| `src/data/theme-archive.json` | 6개월 밖의 테마 상품. 굿즈 목록 · 변화 기록과 섞지 않는다 | |
 | `src/data/history.json` | 날짜별 신상 · 품절 · 재입고 id 와 그날 환율 | 46일 |
 | `src/data/characters.json` | 인물 프로필과 등장 에피소드 | 45명 |
 | `src/data/places.json` | 한국 · 일본 팝업 · 매장 (위경도 포함) | 81곳 |
