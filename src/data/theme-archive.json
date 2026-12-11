@@ -715,7 +715,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4571609389200"
     ]
@@ -1162,7 +1162,7 @@
       "hachiware",
       "rakko"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4571609370604"
     ]
@@ -1398,7 +1398,7 @@
       "momonga",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4571609367833"
     ]
@@ -4500,7 +4500,7 @@
       "hachiware",
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4571609385059"
     ]
@@ -6239,7 +6239,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4930972617769"
     ]
@@ -7774,7 +7774,7 @@
     "characters": [
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4571609386711"
     ]
@@ -8896,7 +8896,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4571697945265"
     ]
@@ -10179,7 +10179,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4547855368870"
     ]
