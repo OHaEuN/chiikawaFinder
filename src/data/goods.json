@@ -166,7 +166,7 @@
     "category": "인형/마스코트",
     "releaseDate": "2026-12-18",
     "price": "3,080엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609413806_0.jpg?v=1796088092",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609413806_1.png?v=1796958420",
     "buyUrl": "https://chiikawamarket.jp/products/4571609413806",
     "buyAt": "치이카와 마켓 온라인",
     "country": "JP",
@@ -240,27 +240,1213 @@
     ]
   },
   {
-    "id": "cm-4570189213677",
-    "name": "ちいかわクリニック 血行促進リラクシングウェア もしかして・・・食べ過ぎ？ グレー",
+    "id": "cm-4571609412830",
+    "name": "ちいかわクリニック ないぞういろいろチャームマーカー（ハチワレ/モモンガ/古本屋）",
     "brand": "치이카와 마켓",
-    "category": "의류",
+    "category": "키링/참",
     "releaseDate": "2026-12-11",
-    "price": "8,800엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189213677_1.jpg?v=1795571619",
-    "buyUrl": "https://chiikawamarket.jp/products/4570189213677",
+    "price": "1,100엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412830_1_db5bf8f1-321c-472f-81a6-e71643310df9.jpg?v=1795488678",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609412830",
     "buyAt": "치이카와 마켓 온라인",
     "country": "JP",
-    "description": "食べすぎてしまったちいかわたちの姿が可愛い長袖シャツとパンツの上下セット♪ パンツにはシーサーからの思わずドキッとするひと言がデザインされているのもポイント！ 血行促進テープを配置し、肌なじみの良い着心地で、パジャマやルームウェアとしてリラックスタイムにぴったりのアイテムです。 ※本製品は医療機器ではありません／医療的",
+    "description": "サイズ（約）： 本体：H25×W25×D25mm パッケージ：H120×90mm 材質： フィギュア：PVC 部品：鉄・シリコン 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "hachiware",
+      "momonga",
+      "furuhonya"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609412830"
+    ]
+  },
+  {
+    "id": "cm-4571609412823",
+    "name": "ちいかわクリニック ないぞういろいろチャームマーカー（ちいかわ/ラッコ/カブトムシ）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "1,100엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412823_1_ef55b231-8936-45e7-82c9-d0091df501aa.jpg?v=1795488596",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609412823",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）： 本体：H25×W25×D25mm パッケージ：H120×90mm 材質： フィギュア：PVC 部品：鉄・シリコン 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "chiikawa",
+      "kabutomushi",
+      "rakko"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609412823"
+    ]
+  },
+  {
+    "id": "cm-4571609408598",
+    "name": "ちいかわクリニック 歯なみんなのマスコット（ちいかわ）",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-12-11",
+    "price": "1,540엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408598_1_da4ce8a9-67a9-4fec-a522-5ec6a654fa5a.jpg?v=1795489039",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609408598",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H75×W70×D65mm 材質： 本体：ポリエステル、ナイロン ボールチェーン・パーツ：鉄、アクリル 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "chiikawa"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609408598"
+    ]
+  },
+  {
+    "id": "cm-4571609412847",
+    "name": "ちいかわクリニック ないぞういろいろチャームマーカー（うさぎ/くりまんじゅう/シーサー）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "1,100엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412847_1.jpg?v=1795488779",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609412847",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）： 本体：H25×W25×D25mm パッケージ：H120×90mm 材質： フィギュア：PVC 部品：鉄・シリコン 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "shisa"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609412847"
+    ]
+  },
+  {
+    "id": "cm-4571609408628",
+    "name": "ちいかわクリニック 歯なみんなのマスコット（モモンガ）",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-12-11",
+    "price": "1,540엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408628_1_9926d4fc-8760-4308-98c8-75a9bc786e0b.jpg?v=1795489214",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609408628",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H80×W75×D65mm 材質： 本体：ポリエステル、ナイロン ボールチェーン・パーツ：鉄、アクリル 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "momonga"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609408628"
+    ]
+  },
+  {
+    "id": "cm-4571609408604",
+    "name": "ちいかわクリニック 歯なみんなのマスコット（ハチワレ）",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-12-11",
+    "price": "1,540엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408604_1_2b528014-a552-4f5d-b224-f47488926529.jpg?v=1795489145",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609408604",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H75×W70×D65mm 材質： 本体：ポリエステル、ナイロン ボールチェーン・パーツ：鉄、アクリル 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "hachiware"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609408604"
+    ]
+  },
+  {
+    "id": "cm-4571609408642",
+    "name": "ちいかわクリニック 歯なみんなのマスコット（シーサー）",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-12-11",
+    "price": "1,540엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408642_1_d76f77a2-aa36-4dd4-8c54-009e6fb1a706.jpg?v=1795489271",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609408642",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H75×W85×D65mm 材質： 本体：ポリエステル、ナイロン ボールチェーン・パーツ：鉄、アクリル 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "shisa"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609408642"
+    ]
+  },
+  {
+    "id": "cm-4571609408611",
+    "name": "ちいかわクリニック 歯なみんなのマスコット（うさぎ）",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-12-11",
+    "price": "1,540엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408611_1_9c3d940e-72ed-4213-825f-773d028391ac.jpg?v=1795489182",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609408611",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H80×W70×D65mm 材質： 本体：ポリエステル、ナイロン ボールチェーン・パーツ：鉄、アクリル 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "usagi"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609408611"
+    ]
+  },
+  {
+    "id": "cm-4571609408659",
+    "name": "ちいかわクリニック 歯なみんなのマスコット（ラッコ）",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-12-11",
+    "price": "1,540엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408659_1_1eef70b0-4028-4bd5-b88e-3347c7674a8a.jpg?v=1795489302",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609408659",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H65×W70×D65mm 材質： 本体：ポリウレタン、ナイロン ボールチェーン・パーツ：鉄、アクリル 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "rakko"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609408659"
+    ]
+  },
+  {
+    "id": "cm-4571609408635",
+    "name": "ちいかわクリニック 歯なみんなのマスコット（くりまんじゅう）",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-12-11",
+    "price": "1,540엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408635_1_d354a036-be3c-4fd5-b628-dc29a69a45e4.jpg?v=1795489245",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609408635",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H65×W70×D65mm 材質： 本体：ポリエステル、ナイロン ボールチェーン・パーツ：鉄、アクリル 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "kurimanju"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609408635"
+    ]
+  },
+  {
+    "id": "cm-4571609412854",
+    "name": "ちいかわクリニック GPSBOX ナースになっちゃった・・・！お助けフィギュアコレクションvol.1（全4種）",
+    "brand": "치이카와 마켓",
+    "category": "피규어/프라이즈",
+    "releaseDate": "2026-12-11",
+    "price": "1,650엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412854_0_cc62dcab-1c23-48f9-91dc-b1b6d7b9258f.jpg?v=1795489401",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609412854",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）： 本体：H70×W70×D59mm 台座：H11×W74×D40mm 個箱：H120×W74×D74mm 4個入りBOX：H125×W156×D155mm 材質： 本体：PVC・ABS 台座・支柱：ABS 製造地：中国 ※単品はランダム仕様となっており、種類はお選びいただけません。 ※単品はランダム封入の",
+    "characters": [
+      "kurimanju",
+      "chiikawa",
+      "shisa",
+      "hachiware"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609412854"
+    ]
+  },
+  {
+    "id": "cm-4571609408673",
+    "name": "ちいかわクリニック 歯なみんなのマスコット（ポシェットの鎧さん）",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-12-11",
+    "price": "1,540엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408673_1_4dfe3077-b26a-4ec0-998d-6bee374646b6.jpg?v=1795489353",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609408673",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H65×W70×D65mm 材質： 本体：ポリウレタン、ナイロン ボールチェーン・パーツ：鉄、アクリル 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "yoroi-san"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609408673"
+    ]
+  },
+  {
+    "id": "cm-4571609408666",
+    "name": "ちいかわクリニック 歯なみんなのマスコット（古本屋）",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-12-11",
+    "price": "1,540엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408666_1_e9f54ab0-448d-417a-8281-d9593440115a.jpg?v=1795489329",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609408666",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H80×W70×D65mm 材質： 本体：ポリエステル、ナイロン ボールチェーン・パーツ：鉄、アクリル 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "furuhonya"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609408666"
+    ]
+  },
+  {
+    "id": "cm-4571609413578",
+    "name": "ちいかわクリニック レントゲンだもん！ 光る3Dマグネット（ハチワレ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "1,650엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609413578_1_97910ffe-7468-4379-9e14-fe9b0c4f1585.jpg?v=1795489508",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609413578",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日（水）訂正※ 当初【通常納品】／【予約（数量限定）】2種の同時販売を予定しておりましたが、諸般の事情により 【通常納品】での販売のみ とさせていただくこととなりました。 あらかじめご了承くださいますようお願い申し上げます。 サイズ（約）：H70×W85×D30mm以内 材質：PVC、ABS、磁石、",
+    "characters": [
+      "hachiware"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609413578"
+    ]
+  },
+  {
+    "id": "cm-4571609413561",
+    "name": "ちいかわクリニック レントゲンだもん！ 光る3Dマグネット（ちいかわ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "1,650엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609413561_1.jpg?v=1795489465",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609413561",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日（水）訂正※ 当初【通常納品】／【予約（数量限定）】2種の同時販売を予定しておりましたが、諸般の事情により 【通常納品】での販売のみ とさせていただくこととなりました。 あらかじめご了承くださいますようお願い申し上げます。 サイズ（約）：H70×W85×D30mm以内 材質：PVC、ABS、磁石、",
+    "characters": [
+      "chiikawa"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609413561"
+    ]
+  },
+  {
+    "id": "cm-4571609412878",
+    "name": "ちいかわクリニック みんなでみがこう 歯なみんなのマルチスタンド（ちいかわ）",
+    "brand": "치이카와 마켓",
+    "category": "문구",
+    "releaseDate": "2026-12-11",
+    "price": "1,430엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412878_1_e4b3e103-d41d-4e5a-b2a4-c7100c528d50.jpg?v=1795489607",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609412878",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）： 本体：H48×W45×D45mm 個箱：H72×W59×D59mm 材質：磁器 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "chiikawa"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609412878"
+    ]
+  },
+  {
+    "id": "cm-4571609413585",
+    "name": "ちいかわクリニック レントゲンだもん！ 光る3Dマグネット（うさぎ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "1,650엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609413585_1_9a296652-f2b5-4a6d-b6b8-1394ff1e3df3.jpg?v=1795489552",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609413585",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日（水）訂正※ 当初【通常納品】／【予約（数量限定）】2種の同時販売を予定しておりましたが、諸般の事情により 【通常納品】での販売のみ とさせていただくこととなりました。 あらかじめご了承くださいますようお願い申し上げます。 サイズ（約）：H70×W85×D30mm以内 材質：PVC、ABS、磁石、",
+    "characters": [
+      "usagi"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609413585"
+    ]
+  },
+  {
+    "id": "cm-4571609416173",
+    "name": "ちいかわクリニック トレーディングスライダーポーチ（全6種）",
+    "brand": "치이카와 마켓",
+    "category": "피규어/프라이즈",
+    "releaseDate": "2026-12-11",
+    "price": "660엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416173_0.jpg?v=1795489744",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416173",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H88×W115mm 材質：PVC 製造地：中国 ※単品はランダム仕様となっており、種類はお選びいただけません。 ※単品は複数ご購入の場合、同じ種類が出たり、ご希望の種類が出ない場合もございます。 ※BOXをご購入いただいても、全種そろわない場合もございます。ご了承ください。",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "chiikawa",
+      "shisa",
+      "hachiware",
+      "momonga",
+      "rakko",
+      "furuhonya"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416173"
+    ]
+  },
+  {
+    "id": "cm-4571609412892",
+    "name": "ちいかわクリニック みんなでみがこう 歯なみんなのマルチスタンド（うさぎ）",
+    "brand": "치이카와 마켓",
+    "category": "문구",
+    "releaseDate": "2026-12-11",
+    "price": "1,430엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412892_1_93dea433-d971-45a9-9bd0-fd9049b119e2.jpg?v=1795489648",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609412892",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）： 本体：H48×W45×D45mm 個箱：H72×W59×D59mm 材質：磁器 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "usagi"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609412892"
+    ]
+  },
+  {
+    "id": "cm-4571609416197",
+    "name": "ちいかわクリニック トレーディングこそっとひとことコメントミニキーホルダー（全11種）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "550엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416197_0.jpg?v=1795489682",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416197",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H44×W66mm以内 材質：アクリル、鉄 製造地：中国 ※単品はランダム仕様となっており、種類はお選びいただけません。 ※単品は複数ご購入の場合、同じ種類が出たり、ご希望の種類が出ない場合もございます。 ※BOXをご購入いただいても、全種そろわない場合もございます。ご了承ください。",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "chiikawa",
+      "shisa",
+      "hachiware",
+      "momonga",
+      "rakko",
+      "furuhonya",
+      "yoroi-san"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416197"
+    ]
+  },
+  {
+    "id": "cm-4571609412885",
+    "name": "ちいかわクリニック みんなでみがこう 歯なみんなのマルチスタンド（ハチワレ）",
+    "brand": "치이카와 마켓",
+    "category": "문구",
+    "releaseDate": "2026-12-11",
+    "price": "1,430엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412885_1.jpg?v=1795489625",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609412885",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）： 本体：H48×W45×D45mm 個箱：H72×W59×D59mm 材質：磁器 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "hachiware"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609412885"
+    ]
+  },
+  {
+    "id": "cm-4571609416319",
+    "name": "ちいかわクリニック リール付きキーケース（ナースなみんな）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "1,980엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416319_1_e9bfe92c-b603-4b9b-abc4-f482b3dd689f.jpg?v=1795490031",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416319",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H130×W80mm 材質： 本体：合成皮革、磁石 内生地：ポリエステル100% リール：ABS樹脂、ナイロン、鉄 取付金具：亜鉛合金、鉄 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "usagi",
+      "chiikawa",
+      "hachiware"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416319"
+    ]
+  },
+  {
+    "id": "cm-4571609414964",
+    "name": "ちいかわクリニック ボンボンドロップシール（からだのいろいろ）",
+    "brand": "치이카와 마켓",
+    "category": "문구",
+    "releaseDate": "2026-12-11",
+    "price": "550엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609414964_1.jpg?v=1795489952",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609414964",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）： 各シール：H23×W33×D5mm以内 台紙：H200×W95×D7mm 材質：PVC 製造地：中国",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "chiikawa",
+      "kabutomushi",
+      "shisa",
+      "hachiware",
+      "momonga",
+      "rakko",
+      "furuhonya",
+      "yoroi-san"
+    ],
+    "available": true,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609414964"
+    ]
+  },
+  {
+    "id": "cm-4571609416302",
+    "name": "ちいかわクリニック ペン＆歯ブラシポーチ（歯をみがこう）",
+    "brand": "치이카와 마켓",
+    "category": "문구",
+    "releaseDate": "2026-12-11",
+    "price": "1,650엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416302_1_953f1f7a-7487-4192-bd37-421690076a47.jpg?v=1795489983",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416302",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H60×W210×D25mm 材質： 本体：ポリ塩化ビニル メッシュ：ナイロン100% ファスナー：ナイロン、亜鉛合金 チャーム：アクリル樹脂、亜鉛合金 製造地：中国",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "chiikawa",
+      "shisa",
+      "hachiware",
+      "momonga",
+      "rakko",
+      "furuhonya"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416302"
+    ]
+  },
+  {
+    "id": "cm-4571609414957",
+    "name": "ちいかわクリニック ボンボンドロップシール（ナースなみんな）",
+    "brand": "치이카와 마켓",
+    "category": "문구",
+    "releaseDate": "2026-12-11",
+    "price": "550엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609414957_1.jpg?v=1795489917",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609414957",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）： 各シール：H23×W25×D5mm以内 台紙：H200×W95×D7mm 材質：PVC 製造地：中国",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "chiikawa",
+      "kabutomushi",
+      "shisa",
+      "hachiware",
+      "momonga",
+      "rakko",
+      "furuhonya"
+    ],
+    "available": true,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609414957"
+    ]
+  },
+  {
+    "id": "cm-4571609416258",
+    "name": "ちいかわクリニック ポケッタブルエコバッグ（ないぞういろいろ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "1,650엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416258_1.jpg?v=1795490116",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416258",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）： 使用時：H530×W330×D110mm 収納時：H180×W160mm 材質：ポリエステル100% 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "chiikawa",
+      "kabutomushi",
+      "shisa",
+      "hachiware",
+      "momonga",
+      "rakko",
+      "furuhonya"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416258"
+    ]
+  },
+  {
+    "id": "cm-4571609416241",
+    "name": "ちいかわクリニック ポケッタブルエコバッグ（ナースなみんな）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "1,650엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416241_1.jpg?v=1795490089",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416241",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）： 使用時：H530×W330×D110mm 収納時：H180×W160mm 材質：ポリエステル100% 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "chiikawa",
+      "kabutomushi",
+      "shisa",
+      "hachiware",
+      "momonga",
+      "rakko",
+      "furuhonya"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416241"
+    ]
+  },
+  {
+    "id": "cm-4571609416326",
+    "name": "ちいかわクリニック リール付きキーケース（おくすり袋）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "1,980엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416326_1_f47a9172-6d2c-4c12-acc7-af847acef3ea.jpg?v=1795490050",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416326",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H130×W80mm 材質： 本体：合成皮革、磁石 内生地：ポリエステル100% リール：ABS樹脂、ナイロン、鉄 取付金具：亜鉛合金、鉄 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "usagi",
+      "rakko"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416326"
+    ]
+  },
+  {
+    "id": "cm-4571609416425",
+    "name": "ちいかわクリニック 3枚セットタオル（ドクターうさぎ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "1,210엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416425_0_dc00f9a9-8cae-486b-aecf-79155f136821.jpg?v=1795490301",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416425",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H110×W210mm 材質：綿100% 製造地：中国",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "chiikawa",
+      "hachiware"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416425"
+    ]
+  },
+  {
+    "id": "cm-4571609416463",
+    "name": "ちいかわクリニック 食べるのが楽しいお茶碗とレンゲセット",
+    "brand": "치이카와 마켓",
+    "category": "기타",
+    "releaseDate": "2026-12-11",
+    "price": "2,420엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416463_1_7f849f94-3f51-4414-b335-97e43262d6a1.jpg?v=1795490418",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416463",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）： お茶碗：直径125×H60mm レンゲ：H135×W45×D50mm 材質：陶磁器 製造地：日本 ※電子レンジ、食器洗浄機、食器乾燥機：使用可 ※直火、オーブン：使用不可 ※耐熱温度：150℃ ※急熱・急冷は破損の原因となります ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "usagi",
+      "chiikawa",
+      "hachiware"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416463"
+    ]
+  },
+  {
+    "id": "cm-4571609416876",
+    "name": "ちいかわクリニック ダイカットマスキングテープ（歯なみんな）",
+    "brand": "치이카와 마켓",
+    "category": "문구",
+    "releaseDate": "2026-12-11",
+    "price": "605엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416876_1.jpg?v=1795490388",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416876",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：幅32mm×3m巻き 材質： 基材：紙 粘着剤：アクリル剤 製造地：中国",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "chiikawa",
+      "shisa",
+      "hachiware",
+      "momonga",
+      "rakko",
+      "furuhonya",
+      "yoroi-san"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416876"
+    ]
+  },
+  {
+    "id": "cm-4571609416869",
+    "name": "ちいかわクリニック ダイカットマスキングテープ（ナースなみんな）",
+    "brand": "치이카와 마켓",
+    "category": "문구",
+    "releaseDate": "2026-12-11",
+    "price": "605엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416869_1.jpg?v=1795490363",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416869",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：幅32mm×3m巻き 材質： 基材：紙 粘着剤：アクリル剤 製造地：中国",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "chiikawa",
+      "kabutomushi",
+      "shisa",
+      "hachiware",
+      "momonga",
+      "rakko",
+      "furuhonya"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416869"
+    ]
+  },
+  {
+    "id": "cm-4571609416456",
+    "name": "ちいかわクリニック ほどよく飲酒する時のステンレスタンブラー",
+    "brand": "치이카와 마켓",
+    "category": "기타",
+    "releaseDate": "2026-12-11",
+    "price": "2,750엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416456_1_0e164a81-e6f8-4600-8393-b08e3d12f6e0.jpg?v=1795490450",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416456",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：直径75×H160mm 材質：ステンレス鋼 製造地：中国 ※電子レンジ：使用不可 ※保温効力：56度以上(1時間) ※保冷効力：6度以下(1時間) ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "kurimanju",
+      "shisa"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416456"
+    ]
+  },
+  {
+    "id": "cm-4571609416432",
+    "name": "ちいかわクリニック 3枚セットタオル（ナースなみんな）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "1,210엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416432_0.jpg?v=1795490332",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416432",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H110×W210mm 材質：綿100% 製造地：中国",
     "characters": [
       "usagi",
       "chiikawa",
       "shisa",
       "hachiware",
+      "momonga",
       "rakko"
     ],
     "available": false,
     "sources": [
-      "https://chiikawamarket.jp/products/4570189213677"
+      "https://chiikawamarket.jp/products/4571609416432"
+    ]
+  },
+  {
+    "id": "cm-4571609416555",
+    "name": "ちいかわクリニック レントゲンなレンチキュラーキーホルダー（ハチワレ）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "880엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416555_1.jpg?v=1795490552",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416555",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H53×W40mm 材質：アクリル、PET、亜鉛合金、鉄 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "hachiware"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416555"
+    ]
+  },
+  {
+    "id": "cm-4571609416449",
+    "name": "ちいかわクリニック 紙コップみたいなメラミンカップ（歯なみんな）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "1,100엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416449_1.jpg?v=1795490478",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416449",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：直径84×H100mm 材質：メラミン樹脂 製造地：中国 ※食器洗浄機、食器乾燥機、電子レンジ、オーブン、冷凍庫：使用不可 ※耐熱温度：90℃ ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "chiikawa",
+      "shisa",
+      "hachiware",
+      "momonga",
+      "rakko",
+      "furuhonya"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416449"
+    ]
+  },
+  {
+    "id": "cm-4571609416524",
+    "name": "ちいかわクリニック アクリルチャームセット（歯なみんな）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "2,090엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416524.jpg?v=1795490599",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416524",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：（各）H38×W33mm以内 材質：アクリル、亜鉛合金、鉄 製造地：中国",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "chiikawa",
+      "shisa",
+      "hachiware",
+      "momonga",
+      "rakko",
+      "furuhonya"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416524"
+    ]
+  },
+  {
+    "id": "cm-4571609416548",
+    "name": "ちいかわクリニック レントゲンなレンチキュラーキーホルダー（ちいかわ）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "880엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416548_1.jpg?v=1795490534",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416548",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H53×W40mm 材質：アクリル、PET、亜鉛合金、鉄 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "chiikawa"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416548"
+    ]
+  },
+  {
+    "id": "cm-4571609416531",
+    "name": "ちいかわクリニック アクリルチャームセット（ないぞうなみんな）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "2,090엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416531.jpg?v=1795490612",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416531",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：（各）H40×W36mm以内 材質：アクリル、亜鉛合金、鉄 製造地：中国",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "chiikawa",
+      "kabutomushi",
+      "shisa",
+      "hachiware",
+      "momonga",
+      "rakko",
+      "furuhonya"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416531"
+    ]
+  },
+  {
+    "id": "cm-4571609416562",
+    "name": "ちいかわクリニック レントゲンなレンチキュラーキーホルダー（うさぎ）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "880엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416562_1_b34a1c56-ebcd-4b8d-b705-d2309975cb85.jpg?v=1795490573",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416562",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H66×W40mm 材質：アクリル、PET、亜鉛合金、鉄 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "characters": [
+      "usagi"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416562"
+    ]
+  },
+  {
+    "id": "cm-4571609416654",
+    "name": "ちいかわクリニック ぷっくりアクリルマグネット（ハチワレ）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "770엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416654_1_7e6253c5-0405-46d1-a0bc-e71867999559.jpg?v=1795490665",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416654",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H53×W53mm 材質：アクリル、エポキシ樹脂、マグネット 製造地：中国",
+    "characters": [
+      "hachiware"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416654"
+    ]
+  },
+  {
+    "id": "cm-4571609416647",
+    "name": "ちいかわクリニック ぷっくりアクリルマグネット（ちいかわ）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "770엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416647_1_8956f72f-02af-4495-aa2e-f8e813b34bbe.jpg?v=1795490643",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416647",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H54×W41mm 材質：アクリル、エポキシ樹脂、マグネット 製造地：中国",
+    "characters": [
+      "chiikawa"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416647"
+    ]
+  },
+  {
+    "id": "cm-4571609416678",
+    "name": "ちいかわクリニック ぷっくりアクリルマグネット（モモンガ）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "770엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416678_1_faeed355-af42-4ff2-8be3-757022541f81.jpg?v=1795490702",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416678",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H56×W63mm 材質：アクリル、エポキシ樹脂、マグネット 製造地：中国",
+    "characters": [
+      "momonga"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416678"
+    ]
+  },
+  {
+    "id": "cm-4571609416661",
+    "name": "ちいかわクリニック ぷっくりアクリルマグネット（うさぎ）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "770엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416661_1_30fa3160-c927-4f05-b85b-0d91ab69ba7f.jpg?v=1795490684",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416661",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H56×W57mm 材質：アクリル、エポキシ樹脂、マグネット 製造地：中国",
+    "characters": [
+      "usagi"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416661"
+    ]
+  },
+  {
+    "id": "cm-4571609416715",
+    "name": "ちいかわクリニック ぷっくりアクリルマグネット（古本屋）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "770엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416715_1_4c8454ed-3c1d-45e9-927a-020a01c724e2.jpg?v=1795490803",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416715",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H55×W53mm 材質：アクリル、エポキシ樹脂、マグネット 製造地：中国",
+    "characters": [
+      "furuhonya"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416715"
+    ]
+  },
+  {
+    "id": "cm-4571609416685",
+    "name": "ちいかわクリニック ぷっくりアクリルマグネット（くりまんじゅう）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "770엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416685_1_4c8d74be-9ef0-4947-b1c0-8cb9c87c847e.jpg?v=1795490721",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416685",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H56×W53mm 材質：アクリル、エポキシ樹脂、マグネット 製造地：中国",
+    "characters": [
+      "kurimanju"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416685"
+    ]
+  },
+  {
+    "id": "cm-4571609416722",
+    "name": "ちいかわクリニック ぷっくりアクリルマグネット（カブトムシ）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "550엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416722_1_df93d6f3-d200-4b06-aa7b-ee78d495202d.jpg?v=1795490823",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416722",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H37×W40mm 材質：アクリル、エポキシ樹脂、マグネット 製造地：中国",
+    "characters": [
+      "kabutomushi"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416722"
+    ]
+  },
+  {
+    "id": "cm-4571609416708",
+    "name": "ちいかわクリニック ぷっくりアクリルマグネット（ラッコ）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "770엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416708_1_2c5ef403-c6d4-49ae-9eba-3a050f0a618c.jpg?v=1795490781",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416708",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H56×W54mm 材質：アクリル、エポキシ樹脂、マグネット 製造地：中国",
+    "characters": [
+      "rakko"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416708"
+    ]
+  },
+  {
+    "id": "cm-4571609416692",
+    "name": "ちいかわクリニック ぷっくりアクリルマグネット（シーサー）",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "770엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416692_1_94c1bdd5-fb10-41c8-bab3-6d0ce0626037.jpg?v=1795490755",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416692",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H54×W56mm 材質：アクリル、エポキシ樹脂、マグネット 製造地：中国",
+    "characters": [
+      "shisa"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416692"
+    ]
+  },
+  {
+    "id": "cm-4570189213714",
+    "name": "ちいかわクリニック マルチケース ドクターズインタビュー ホワイト",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "3,520엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189213714_1.jpg?v=1795571707",
+    "buyUrl": "https://chiikawamarket.jp/products/4570189213714",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "クリニックの診察券をイメージしたデザインのマルチケース♪ カードや小物などをまとめて収納でき、持ち運びにも便利！ 遊び心のあるデザインで、毎日のお出かけを楽しくしてくれるアイテムです。 サイズ（約）：H240×W330×D15mm 材質： 裏地：ポリエステル 芯材：ポリエチレン(付属装飾部分を除く) 製造地：中国",
+    "characters": [
+      "usagi",
+      "chiikawa"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4570189213714"
+    ]
+  },
+  {
+    "id": "cm-4570189213691",
+    "name": "ちいかわクリニック レンチキュラートートバッグ レントゲン グレー",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "5,500엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189213691_1.jpg?v=1795571651",
+    "buyUrl": "https://chiikawamarket.jp/products/4570189213691",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "レントゲンを撮ったちいかわたちの、角度によって骨がくっきり見えるレンチキュラー仕様トートバッグ。 ポケット付きで実用性も◎ 裏面にはクリニックロゴの織りネームが♡ サイズ（約）：H390×W320mm（持ち手：約66cm） 材質： 本体：綿100％ 裏地：ポリエステル100％(付属装飾部分を除く) 製造地：中国",
+    "characters": [
+      "usagi",
+      "chiikawa",
+      "hachiware"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4570189213691"
+    ]
+  },
+  {
+    "id": "cm-4570189213707",
+    "name": "ちいかわクリニック マルチケース 視力検査 クリーム",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "3,520엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189213707_1.jpg?v=1795571684",
+    "buyUrl": "https://chiikawamarket.jp/products/4570189213707",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "視力検査をイメージしたユニークなデザインのマルチケース！ カードや小物などをまとめて収納でき、持ち運びにも便利！ 遊び心のあるデザインで、毎日のお出かけを楽しくしてくれるアイテムです。 サイズ（約）：H240×W330×D15mm 材質： 裏地：ポリエステル 芯材：ポリエチレン(付属装飾部分を除く) 製造地：中国",
+    "characters": [
+      "usagi",
+      "chiikawa",
+      "hachiware",
+      "rakko"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4570189213707"
+    ]
+  },
+  {
+    "id": "cm-4570189213639",
+    "name": "ちいかわクリニック 長袖Tシャツ 歯なちいかわたち ブラック",
+    "brand": "치이카와 마켓",
+    "category": "의류",
+    "releaseDate": "2026-12-11",
+    "price": "4,950엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189213639_1.jpg?v=1795571524",
+    "buyUrl": "https://chiikawamarket.jp/products/4570189213639",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "両袖には歯になったちいかわたちをデザイン♪ ラッコさんの歯だけ金歯で輝いているのがポイント！ 左胸には歯の姿になった鎧さんが描かれており、普段使いしやすいカラーでキャラクターを楽しめる長袖Tシャツです。 サイズ（約）：着丈64cm×身幅54cm×肩幅46cm×袖丈60cm 材質：綿100％ 製造地：中国",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "chiikawa",
+      "shisa",
+      "hachiware",
+      "momonga",
+      "rakko",
+      "furuhonya",
+      "yoroi-san"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4570189213639"
+    ]
+  },
+  {
+    "id": "cm-4571609408598-01",
+    "name": "【予約・数量限定】ちいかわ ちいかわクリニック 歯なみんなのマスコット（ちいかわ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-12-11",
+    "price": "1,540엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408598_1_19c15a7a-9bd1-46e0-9f5f-acd406e62123.jpg?v=1795573265",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609408598-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "characters": [
+      "chiikawa"
+    ],
+    "available": true,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609408598-01"
     ]
   },
   {
@@ -291,6 +1477,458 @@
     ]
   },
   {
+    "id": "cm-4571609408604-01",
+    "name": "【予約・数量限定】ちいかわ ちいかわクリニック 歯なみんなのマスコット（ハチワレ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-12-11",
+    "price": "1,540엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408604_1_82af0325-9e8a-4121-9beb-9c77f14b67e9.jpg?v=1795573295",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609408604-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "characters": [
+      "hachiware"
+    ],
+    "available": true,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609408604-01"
+    ]
+  },
+  {
+    "id": "cm-4570189213677",
+    "name": "ちいかわクリニック 血行促進リラクシングウェア もしかして・・・食べ過ぎ？ グレー",
+    "brand": "치이카와 마켓",
+    "category": "의류",
+    "releaseDate": "2026-12-11",
+    "price": "8,800엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189213677_1.jpg?v=1795571619",
+    "buyUrl": "https://chiikawamarket.jp/products/4570189213677",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "食べすぎてしまったちいかわたちの姿が可愛い長袖シャツとパンツの上下セット♪ パンツにはシーサーからの思わずドキッとするひと言がデザインされているのもポイント！ 血行促進テープを配置し、肌なじみの良い着心地で、パジャマやルームウェアとしてリラックスタイムにぴったりのアイテムです。 ※本製品は医療機器ではありません／医療的",
+    "characters": [
+      "usagi",
+      "chiikawa",
+      "shisa",
+      "hachiware",
+      "rakko"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4570189213677"
+    ]
+  },
+  {
+    "id": "cm-4571609408642-01",
+    "name": "【予約・数量限定】ちいかわ ちいかわクリニック 歯なみんなのマスコット（シーサー）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-12-11",
+    "price": "1,540엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408642_1_c5ccaa7b-4a53-4a72-9e9b-af44d00da3b7.jpg?v=1795573634",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609408642-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "characters": [
+      "shisa"
+    ],
+    "available": true,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609408642-01"
+    ]
+  },
+  {
+    "id": "cm-4571609408611-01",
+    "name": "【予約・数量限定】ちいかわ ちいかわクリニック 歯なみんなのマスコット（うさぎ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-12-11",
+    "price": "1,540엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408611_1_979913eb-7e53-4480-a6f6-822c9356a073.jpg?v=1795573314",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609408611-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "characters": [
+      "usagi"
+    ],
+    "available": true,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609408611-01"
+    ]
+  },
+  {
+    "id": "cm-4571609408666-01",
+    "name": "【予約・数量限定】ちいかわ ちいかわクリニック 歯なみんなのマスコット（古本屋）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-12-11",
+    "price": "1,540엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408666_1_c63bb60f-5a6f-46e0-8551-42e0fc95bcef.jpg?v=1795573667",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609408666-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "characters": [
+      "furuhonya"
+    ],
+    "available": true,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609408666-01"
+    ]
+  },
+  {
+    "id": "cm-4571609408635-01",
+    "name": "【予約・数量限定】ちいかわ ちいかわクリニック 歯なみんなのマスコット（くりまんじゅう）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-12-11",
+    "price": "1,540엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408635_1_f4a17bff-5118-4d58-b512-5cf8aa7dc833.jpg?v=1795573618",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609408635-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "characters": [
+      "kurimanju"
+    ],
+    "available": true,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609408635-01"
+    ]
+  },
+  {
+    "id": "cm-4571609408628-01",
+    "name": "【予約・数量限定】ちいかわ ちいかわクリニック 歯なみんなのマスコット（モモンガ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-12-11",
+    "price": "1,540엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408628_1_39643af8-c734-438b-a9ec-2b3b14bc374b.jpg?v=1795573326",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609408628-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "characters": [
+      "momonga"
+    ],
+    "available": true,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609408628-01"
+    ]
+  },
+  {
+    "id": "cm-4571609408673-01",
+    "name": "【予約・数量限定】ちいかわ ちいかわクリニック 歯なみんなのマスコット（ポシェットの鎧さん）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-12-11",
+    "price": "1,540엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408673_1_6ad93d90-5a69-46da-8a54-3c9c5962a335.jpg?v=1795573684",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609408673-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "characters": [
+      "yoroi-san"
+    ],
+    "available": true,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609408673-01"
+    ]
+  },
+  {
+    "id": "cm-4571609408659-01",
+    "name": "【予約・数量限定】ちいかわ ちいかわクリニック 歯なみんなのマスコット（ラッコ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-12-11",
+    "price": "1,540엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408659_1_e782d45c-1659-4530-8d80-1d3d4abdcfb2.jpg?v=1795573649",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609408659-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "characters": [
+      "rakko"
+    ],
+    "available": true,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609408659-01"
+    ]
+  },
+  {
+    "id": "cm-4571609416548-01",
+    "name": "【予約・数量限定】ちいかわ ちいかわクリニック レントゲンなレンチキュラーキーホルダー（ちいかわ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "880엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416548_1_41c4fd80-482c-481b-8304-1ce9ea71cc87.jpg?v=1795573752",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416548-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "characters": [
+      "chiikawa"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416548-01"
+    ]
+  },
+  {
+    "id": "cm-4571609412878-01",
+    "name": "【予約・数量限定】ちいかわ ちいかわクリニック みんなでみがこう 歯なみんなのマルチスタンド（ちいかわ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "brand": "치이카와 마켓",
+    "category": "문구",
+    "releaseDate": "2026-12-11",
+    "price": "1,430엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412878_1_c754ca3c-e66d-4af2-96f6-9bfed6beda5f.jpg?v=1795573706",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609412878-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "characters": [
+      "chiikawa"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609412878-01"
+    ]
+  },
+  {
+    "id": "cm-4571609416555-01",
+    "name": "【予約・数量限定】ちいかわ ちいかわクリニック レントゲンなレンチキュラーキーホルダー（ハチワレ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "880엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416555_1_77716cdc-a631-4b9c-a25e-50b288e94dc8.jpg?v=1795573765",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416555-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "characters": [
+      "hachiware"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416555-01"
+    ]
+  },
+  {
+    "id": "cm-4571609412885-01",
+    "name": "【予約・数量限定】ちいかわ ちいかわクリニック みんなでみがこう 歯なみんなのマルチスタンド（ハチワレ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "brand": "치이카와 마켓",
+    "category": "문구",
+    "releaseDate": "2026-12-11",
+    "price": "1,430엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412885_1_0e60dba7-657d-42b2-ad89-eab1ff6ae283.jpg?v=1795573722",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609412885-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "characters": [
+      "hachiware"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609412885-01"
+    ]
+  },
+  {
+    "id": "cm-4571609416463-01",
+    "name": "【予約・数量限定】ちいかわ ちいかわクリニック 食べるのが楽しいお茶碗とレンゲセット【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "brand": "치이카와 마켓",
+    "category": "기타",
+    "releaseDate": "2026-12-11",
+    "price": "2,420엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416463_1_f0e3a69f-979e-4548-b1e7-f81235ce8b59.jpg?v=1795573794",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416463-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "characters": [
+      "usagi",
+      "chiikawa",
+      "hachiware"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416463-01"
+    ]
+  },
+  {
+    "id": "cm-4571609412892-01",
+    "name": "【予約・数量限定】ちいかわ ちいかわクリニック みんなでみがこう 歯なみんなのマルチスタンド（うさぎ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "brand": "치이카와 마켓",
+    "category": "문구",
+    "releaseDate": "2026-12-11",
+    "price": "1,430엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412892_1_959551a7-3c08-48b7-aeaf-c62a9dc3eb2d.jpg?v=1795573736",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609412892-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "characters": [
+      "usagi"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609412892-01"
+    ]
+  },
+  {
+    "id": "cm-4571609416449-01",
+    "name": "【予約・数量限定】ちいかわ ちいかわクリニック 紙コップみたいなメラミンカップ（歯なみんな）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "1,100엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416449_1_877652ea-cff4-4a50-9199-6060a5af991c.jpg?v=1795573859",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416449-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "chiikawa",
+      "shisa",
+      "hachiware",
+      "momonga",
+      "rakko",
+      "furuhonya"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416449-01"
+    ]
+  },
+  {
+    "id": "cm-4571609416562-01",
+    "name": "【予約・数量限定】ちいかわ ちいかわクリニック レントゲンなレンチキュラーキーホルダー（うさぎ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "880엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416562_1_dec31ebe-c22d-42fa-8bc1-f4d3eaed5c3a.jpg?v=1795573778",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416562-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "characters": [
+      "usagi"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416562-01"
+    ]
+  },
+  {
+    "id": "cm-4571609416319-01",
+    "name": "【予約・数量限定】ちいかわ ちいかわクリニック リール付きキーケース（ナースなみんな）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "1,980엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416319_1_46783851-65b8-4f44-9698-2442cd22014d.jpg?v=1795573874",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416319-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "characters": [
+      "usagi",
+      "chiikawa",
+      "hachiware"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416319-01"
+    ]
+  },
+  {
+    "id": "cm-4571609416456-01",
+    "name": "【予約・数量限定】ちいかわ ちいかわクリニック ほどよく飲酒する時のステンレスタンブラー【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "brand": "치이카와 마켓",
+    "category": "기타",
+    "releaseDate": "2026-12-11",
+    "price": "2,750엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416456_1_b09e4ba2-5349-4132-b5f2-22b5b9fd49b4.jpg?v=1795573840",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416456-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "characters": [
+      "kurimanju",
+      "shisa"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416456-01"
+    ]
+  },
+  {
+    "id": "cm-4571609416258-01",
+    "name": "【予約・数量限定】ちいかわ ちいかわクリニック ポケッタブルエコバッグ（ないぞういろいろ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "1,650엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416258_1_3f4acca1-9515-48c6-9506-c1db97b490fe.jpg?v=1795573916",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416258-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "chiikawa",
+      "kabutomushi",
+      "shisa",
+      "hachiware",
+      "momonga",
+      "rakko",
+      "furuhonya"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416258-01"
+    ]
+  },
+  {
+    "id": "cm-4571609416241-01",
+    "name": "【予約・数量限定】ちいかわ ちいかわクリニック ポケッタブルエコバッグ（ナースなみんな）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "1,650엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416241_1_28279ee1-30ae-4397-8220-b1f1f2f78948.jpg?v=1795573901",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416241-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "chiikawa",
+      "kabutomushi",
+      "shisa",
+      "hachiware",
+      "momonga",
+      "rakko",
+      "furuhonya"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416241-01"
+    ]
+  },
+  {
     "id": "cm-4571609412830-01",
     "name": "【予約・数量限定】ちいかわ ちいかわクリニック ないぞういろいろチャームマーカー（ハチワレ/モモンガ/古本屋）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
     "brand": "치이카와 마켓",
@@ -310,6 +1948,27 @@
     "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4571609412830-01"
+    ]
+  },
+  {
+    "id": "cm-4571609416326-01",
+    "name": "【予約・数量限定】ちいかわ ちいかわクリニック リール付きキーケース（おくすり袋）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "brand": "치이카와 마켓",
+    "category": "키링/참",
+    "releaseDate": "2026-12-11",
+    "price": "1,980엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416326_1_4f90790c-ede5-4c11-9c66-20ea31a65d8c.jpg?v=1795573887",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609416326-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "characters": [
+      "usagi",
+      "rakko"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609416326-01"
     ]
   },
   {
@@ -380,877 +2039,355 @@
     ]
   },
   {
-    "id": "cm-4571609416241-01",
-    "name": "【予約・数量限定】ちいかわ ちいかわクリニック ポケッタブルエコバッグ（ナースなみんな）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "id": "cm-4550726020906",
+    "name": "巾着ポーチ（ちいかわ）",
     "brand": "치이카와 마켓",
     "category": "잡화",
     "releaseDate": "2026-12-11",
-    "price": "1,650엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416241_1_28279ee1-30ae-4397-8220-b1f1f2f78948.jpg?v=1795573901",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416241-01",
+    "price": "2,640엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550726020906_1.jpg?v=1796179636",
+    "buyUrl": "https://chiikawamarket.jp/products/4550726020906",
     "buyAt": "치이카와 마켓 온라인",
     "country": "JP",
-    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "kabutomushi",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416241-01"
-    ]
-  },
-  {
-    "id": "cm-4571609416258-01",
-    "name": "【予約・数量限定】ちいかわ ちいかわクリニック ポケッタブルエコバッグ（ないぞういろいろ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-12-11",
-    "price": "1,650엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416258_1_3f4acca1-9515-48c6-9506-c1db97b490fe.jpg?v=1795573916",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416258-01",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "kabutomushi",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416258-01"
-    ]
-  },
-  {
-    "id": "cm-4571609416326-01",
-    "name": "【予約・数量限定】ちいかわ ちいかわクリニック リール付きキーケース（おくすり袋）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "1,980엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416326_1_4f90790c-ede5-4c11-9c66-20ea31a65d8c.jpg?v=1795573887",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416326-01",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
-    "characters": [
-      "usagi",
-      "rakko"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416326-01"
-    ]
-  },
-  {
-    "id": "cm-4571609416449-01",
-    "name": "【予約・数量限定】ちいかわ ちいかわクリニック 紙コップみたいなメラミンカップ（歯なみんな）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-12-11",
-    "price": "1,100엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416449_1_877652ea-cff4-4a50-9199-6060a5af991c.jpg?v=1795573859",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416449-01",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416449-01"
-    ]
-  },
-  {
-    "id": "cm-4571609416456-01",
-    "name": "【予約・数量限定】ちいかわ ちいかわクリニック ほどよく飲酒する時のステンレスタンブラー【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-12-11",
-    "price": "2,750엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416456_1_b09e4ba2-5349-4132-b5f2-22b5b9fd49b4.jpg?v=1795573840",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416456-01",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
-    "characters": [
-      "kurimanju",
-      "shisa"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416456-01"
-    ]
-  },
-  {
-    "id": "cm-4571609416319-01",
-    "name": "【予約・数量限定】ちいかわ ちいかわクリニック リール付きキーケース（ナースなみんな）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "1,980엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416319_1_46783851-65b8-4f44-9698-2442cd22014d.jpg?v=1795573874",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416319-01",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416319-01"
-    ]
-  },
-  {
-    "id": "cm-4571609416463-01",
-    "name": "【予約・数量限定】ちいかわ ちいかわクリニック 食べるのが楽しいお茶碗とレンゲセット【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-12-11",
-    "price": "2,420엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416463_1_f0e3a69f-979e-4548-b1e7-f81235ce8b59.jpg?v=1795573794",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416463-01",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416463-01"
-    ]
-  },
-  {
-    "id": "cm-4571609416562-01",
-    "name": "【予約・数量限定】ちいかわ ちいかわクリニック レントゲンなレンチキュラーキーホルダー（うさぎ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "880엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416562_1_dec31ebe-c22d-42fa-8bc1-f4d3eaed5c3a.jpg?v=1795573778",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416562-01",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
-    "characters": [
-      "usagi"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416562-01"
-    ]
-  },
-  {
-    "id": "cm-4571609416555-01",
-    "name": "【予約・数量限定】ちいかわ ちいかわクリニック レントゲンなレンチキュラーキーホルダー（ハチワレ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "880엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416555_1_77716cdc-a631-4b9c-a25e-50b288e94dc8.jpg?v=1795573765",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416555-01",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
-    "characters": [
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416555-01"
-    ]
-  },
-  {
-    "id": "cm-4571609416548-01",
-    "name": "【予約・数量限定】ちいかわ ちいかわクリニック レントゲンなレンチキュラーキーホルダー（ちいかわ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "880엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416548_1_41c4fd80-482c-481b-8304-1ce9ea71cc87.jpg?v=1795573752",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416548-01",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "description": "ふんわり柔らかいファー素材の巾着です。表の刺繍がとってもかわいい♪化粧小物や携帯小物などを入れるのに使い勝手の良いサイズです。 サイズ（約）：H190×W150mm 材質：ポリエステル 製造地：中国",
     "characters": [
       "chiikawa"
     ],
     "available": false,
     "sources": [
-      "https://chiikawamarket.jp/products/4571609416548-01"
+      "https://chiikawamarket.jp/products/4550726020906"
     ]
   },
   {
-    "id": "cm-4571609412885-01",
-    "name": "【予約・数量限定】ちいかわ ちいかわクリニック みんなでみがこう 歯なみんなのマルチスタンド（ハチワレ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "id": "cm-4550726020937",
+    "name": "巾着ポーチ（モモンガ）",
     "brand": "치이카와 마켓",
-    "category": "문구",
+    "category": "잡화",
     "releaseDate": "2026-12-11",
-    "price": "1,430엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412885_1_0e60dba7-657d-42b2-ad89-eab1ff6ae283.jpg?v=1795573722",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609412885-01",
+    "price": "2,640엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550726020937_1.jpg?v=1796179893",
+    "buyUrl": "https://chiikawamarket.jp/products/4550726020937",
     "buyAt": "치이카와 마켓 온라인",
     "country": "JP",
-    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
-    "characters": [
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609412885-01"
-    ]
-  },
-  {
-    "id": "cm-4571609412892-01",
-    "name": "【予約・数量限定】ちいかわ ちいかわクリニック みんなでみがこう 歯なみんなのマルチスタンド（うさぎ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2026-12-11",
-    "price": "1,430엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412892_1_959551a7-3c08-48b7-aeaf-c62a9dc3eb2d.jpg?v=1795573736",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609412892-01",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
-    "characters": [
-      "usagi"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609412892-01"
-    ]
-  },
-  {
-    "id": "cm-4571609412878-01",
-    "name": "【予約・数量限定】ちいかわ ちいかわクリニック みんなでみがこう 歯なみんなのマルチスタンド（ちいかわ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2026-12-11",
-    "price": "1,430엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412878_1_c754ca3c-e66d-4af2-96f6-9bfed6beda5f.jpg?v=1795573706",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609412878-01",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
-    "characters": [
-      "chiikawa"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609412878-01"
-    ]
-  },
-  {
-    "id": "cm-4571609408673-01",
-    "name": "【予約・数量限定】ちいかわ ちいかわクリニック 歯なみんなのマスコット（ポシェットの鎧さん）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-12-11",
-    "price": "1,540엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408673_1_6ad93d90-5a69-46da-8a54-3c9c5962a335.jpg?v=1795573684",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609408673-01",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
-    "characters": [
-      "yoroi-san"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609408673-01"
-    ]
-  },
-  {
-    "id": "cm-4571609408659-01",
-    "name": "【予約・数量限定】ちいかわ ちいかわクリニック 歯なみんなのマスコット（ラッコ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-12-11",
-    "price": "1,540엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408659_1_e782d45c-1659-4530-8d80-1d3d4abdcfb2.jpg?v=1795573649",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609408659-01",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
-    "characters": [
-      "rakko"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609408659-01"
-    ]
-  },
-  {
-    "id": "cm-4571609408642-01",
-    "name": "【予約・数量限定】ちいかわ ちいかわクリニック 歯なみんなのマスコット（シーサー）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-12-11",
-    "price": "1,540엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408642_1_c5ccaa7b-4a53-4a72-9e9b-af44d00da3b7.jpg?v=1795573634",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609408642-01",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
-    "characters": [
-      "shisa"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609408642-01"
-    ]
-  },
-  {
-    "id": "cm-4571609408666-01",
-    "name": "【予約・数量限定】ちいかわ ちいかわクリニック 歯なみんなのマスコット（古本屋）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-12-11",
-    "price": "1,540엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408666_1_c63bb60f-5a6f-46e0-8551-42e0fc95bcef.jpg?v=1795573667",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609408666-01",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
-    "characters": [
-      "furuhonya"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609408666-01"
-    ]
-  },
-  {
-    "id": "cm-4571609408635-01",
-    "name": "【予約・数量限定】ちいかわ ちいかわクリニック 歯なみんなのマスコット（くりまんじゅう）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-12-11",
-    "price": "1,540엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408635_1_f4a17bff-5118-4d58-b512-5cf8aa7dc833.jpg?v=1795573618",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609408635-01",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
-    "characters": [
-      "kurimanju"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609408635-01"
-    ]
-  },
-  {
-    "id": "cm-4571609408628-01",
-    "name": "【予約・数量限定】ちいかわ ちいかわクリニック 歯なみんなのマスコット（モモンガ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-12-11",
-    "price": "1,540엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408628_1_39643af8-c734-438b-a9ec-2b3b14bc374b.jpg?v=1795573326",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609408628-01",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "description": "ふんわり柔らかいファー素材の巾着です。表の刺繍がとってもかわいい♪化粧小物や携帯小物などを入れるのに使い勝手の良いサイズです。 サイズ（約）：H190×W150mm 材質：ポリエステル 製造地：中国",
     "characters": [
       "momonga"
     ],
     "available": false,
     "sources": [
-      "https://chiikawamarket.jp/products/4571609408628-01"
+      "https://chiikawamarket.jp/products/4550726020937"
     ]
   },
   {
-    "id": "cm-4571609408604-01",
-    "name": "【予約・数量限定】ちいかわ ちいかわクリニック 歯なみんなのマスコット（ハチワレ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "id": "cm-4550726020920",
+    "name": "巾着ポーチ（うさぎ）",
     "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
+    "category": "잡화",
     "releaseDate": "2026-12-11",
-    "price": "1,540엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408604_1_82af0325-9e8a-4121-9beb-9c77f14b67e9.jpg?v=1795573295",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609408604-01",
+    "price": "2,640엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550726020920_1.jpg?v=1796179861",
+    "buyUrl": "https://chiikawamarket.jp/products/4550726020920",
     "buyAt": "치이카와 마켓 온라인",
     "country": "JP",
-    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
-    "characters": [
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609408604-01"
-    ]
-  },
-  {
-    "id": "cm-4571609408611-01",
-    "name": "【予約・数量限定】ちいかわ ちいかわクリニック 歯なみんなのマスコット（うさぎ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-12-11",
-    "price": "1,540엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408611_1_979913eb-7e53-4480-a6f6-822c9356a073.jpg?v=1795573314",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609408611-01",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
+    "description": "ふんわり柔らかいファー素材の巾着です。表の刺繍がとってもかわいい♪化粧小物や携帯小物などを入れるのに使い勝手の良いサイズです。 サイズ（約）：H190×W150mm 材質：ポリエステル 製造地：中国",
     "characters": [
       "usagi"
     ],
     "available": false,
     "sources": [
-      "https://chiikawamarket.jp/products/4571609408611-01"
+      "https://chiikawamarket.jp/products/4550726020920"
     ]
   },
   {
-    "id": "cm-4571609408598-01",
-    "name": "【予約・数量限定】ちいかわ ちいかわクリニック 歯なみんなのマスコット（ちいかわ）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-12-11",
-    "price": "1,540엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408598_1_19c15a7a-9bd1-46e0-9f5f-acd406e62123.jpg?v=1795573265",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609408598-01",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "※2026年12月9日(水)訂正※ 発送時期が以下の通り早まることとなりましたため、記載を訂正いたしました。 ・変更前：2027年4月中旬以降、入荷次第の順次発送 ・変更後：2027年 3月下旬 以降、入荷次第の順次発送 【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限",
-    "characters": [
-      "chiikawa"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609408598-01"
-    ]
-  },
-  {
-    "id": "cm-4570189213714",
-    "name": "ちいかわクリニック マルチケース ドクターズインタビュー ホワイト",
+    "id": "cm-4550726020951",
+    "name": "ミニポーチ（ハチワレ）",
     "brand": "치이카와 마켓",
     "category": "잡화",
     "releaseDate": "2026-12-11",
-    "price": "3,520엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189213714_1.jpg?v=1795571707",
-    "buyUrl": "https://chiikawamarket.jp/products/4570189213714",
+    "price": "2,530엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550726020951_1.jpg?v=1796179994",
+    "buyUrl": "https://chiikawamarket.jp/products/4550726020951",
     "buyAt": "치이카와 마켓 온라인",
     "country": "JP",
-    "description": "クリニックの診察券をイメージしたデザインのマルチケース♪ カードや小物などをまとめて収納でき、持ち運びにも便利！ 遊び心のあるデザインで、毎日のお出かけを楽しくしてくれるアイテムです。 サイズ（約）：H240×W330×D15mm 材質： 裏地：ポリエステル 芯材：ポリエチレン(付属装飾部分を除く) 製造地：中国",
+    "description": "ふんわり柔らかいファー素材のスクエアポーチです。表の刺繍がとってもかわいい♪化粧小物や携帯小物などを入れるのに使い勝手の良いサイズです。 サイズ（約）：H120×W140×D60mm 材質：ポリエステル 製造地：中国",
     "characters": [
-      "usagi",
-      "chiikawa"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4570189213714"
-    ]
-  },
-  {
-    "id": "cm-4570189213707",
-    "name": "ちいかわクリニック マルチケース 視力検査 クリーム",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-12-11",
-    "price": "3,520엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189213707_1.jpg?v=1795571684",
-    "buyUrl": "https://chiikawamarket.jp/products/4570189213707",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "視力検査をイメージしたユニークなデザインのマルチケース！ カードや小物などをまとめて収納でき、持ち運びにも便利！ 遊び心のあるデザインで、毎日のお出かけを楽しくしてくれるアイテムです。 サイズ（約）：H240×W330×D15mm 材質： 裏地：ポリエステル 芯材：ポリエチレン(付属装飾部分を除く) 製造地：中国",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware",
-      "rakko"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4570189213707"
-    ]
-  },
-  {
-    "id": "cm-4570189213691",
-    "name": "ちいかわクリニック レンチキュラートートバッグ レントゲン グレー",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-12-11",
-    "price": "5,500엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189213691_1.jpg?v=1795571651",
-    "buyUrl": "https://chiikawamarket.jp/products/4570189213691",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "レントゲンを撮ったちいかわたちの、角度によって骨がくっきり見えるレンチキュラー仕様トートバッグ。 ポケット付きで実用性も◎ 裏面にはクリニックロゴの織りネームが♡ サイズ（約）：H390×W320mm（持ち手：約66cm） 材質： 本体：綿100％ 裏地：ポリエステル100％(付属装飾部分を除く) 製造地：中国",
-    "characters": [
-      "usagi",
-      "chiikawa",
       "hachiware"
     ],
     "available": false,
     "sources": [
-      "https://chiikawamarket.jp/products/4570189213691"
+      "https://chiikawamarket.jp/products/4550726020951"
     ]
   },
   {
-    "id": "cm-4570189213639",
-    "name": "ちいかわクリニック 長袖Tシャツ 歯なちいかわたち ブラック",
+    "id": "cm-4550726020944",
+    "name": "ミニポーチ（ちいかわ）",
     "brand": "치이카와 마켓",
-    "category": "의류",
+    "category": "잡화",
     "releaseDate": "2026-12-11",
-    "price": "4,950엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189213639_1.jpg?v=1795571524",
-    "buyUrl": "https://chiikawamarket.jp/products/4570189213639",
+    "price": "2,530엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550726020944_1.jpg?v=1796179922",
+    "buyUrl": "https://chiikawamarket.jp/products/4550726020944",
     "buyAt": "치이카와 마켓 온라인",
     "country": "JP",
-    "description": "両袖には歯になったちいかわたちをデザイン♪ ラッコさんの歯だけ金歯で輝いているのがポイント！ 左胸には歯の姿になった鎧さんが描かれており、普段使いしやすいカラーでキャラクターを楽しめる長袖Tシャツです。 サイズ（約）：着丈64cm×身幅54cm×肩幅46cm×袖丈60cm 材質：綿100％ 製造地：中国",
+    "description": "ふんわり柔らかいファー素材のスクエアポーチです。表の刺繍がとってもかわいい♪化粧小物や携帯小物などを入れるのに使い勝手の良いサイズです。 サイズ（約）：H120×W140×D60mm 材質：ポリエステル 製造地：中国",
     "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya",
-      "yoroi-san"
+      "chiikawa"
     ],
     "available": false,
     "sources": [
-      "https://chiikawamarket.jp/products/4570189213639"
+      "https://chiikawamarket.jp/products/4550726020944"
     ]
   },
   {
-    "id": "cm-4571609416722",
-    "name": "ちいかわクリニック ぷっくりアクリルマグネット（カブトムシ）",
+    "id": "cm-4550726020913",
+    "name": "巾着ポーチ（ハチワレ）",
     "brand": "치이카와 마켓",
-    "category": "키링/참",
+    "category": "잡화",
     "releaseDate": "2026-12-11",
-    "price": "550엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416722_1_df93d6f3-d200-4b06-aa7b-ee78d495202d.jpg?v=1795490823",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416722",
+    "price": "2,640엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550726020913_1.jpg?v=1796179825",
+    "buyUrl": "https://chiikawamarket.jp/products/4550726020913",
     "buyAt": "치이카와 마켓 온라인",
     "country": "JP",
-    "description": "サイズ（約）：H37×W40mm 材質：アクリル、エポキシ樹脂、マグネット 製造地：中国",
+    "description": "ふんわり柔らかいファー素材の巾着です。表の刺繍がとってもかわいい♪化粧小物や携帯小物などを入れるのに使い勝手の良いサイズです。 サイズ（約）：H190×W150mm 材質：ポリエステル 製造地：中国",
     "characters": [
-      "kabutomushi"
+      "hachiware"
     ],
     "available": false,
     "sources": [
-      "https://chiikawamarket.jp/products/4571609416722"
+      "https://chiikawamarket.jp/products/4550726020913"
     ]
   },
   {
-    "id": "cm-4571609416692",
-    "name": "ちいかわクリニック ぷっくりアクリルマグネット（シーサー）",
+    "id": "cm-4550726020975",
+    "name": "ミニポーチ（モモンガ）",
     "brand": "치이카와 마켓",
-    "category": "키링/참",
+    "category": "잡화",
     "releaseDate": "2026-12-11",
-    "price": "770엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416692_1_94c1bdd5-fb10-41c8-bab3-6d0ce0626037.jpg?v=1795490755",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416692",
+    "price": "2,530엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550726020975_1.jpg?v=1796180070",
+    "buyUrl": "https://chiikawamarket.jp/products/4550726020975",
     "buyAt": "치이카와 마켓 온라인",
     "country": "JP",
-    "description": "サイズ（約）：H54×W56mm 材質：アクリル、エポキシ樹脂、マグネット 製造地：中国",
-    "characters": [
-      "shisa"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416692"
-    ]
-  },
-  {
-    "id": "cm-4571609416715",
-    "name": "ちいかわクリニック ぷっくりアクリルマグネット（古本屋）",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "770엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416715_1_4c8454ed-3c1d-45e9-927a-020a01c724e2.jpg?v=1795490803",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416715",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H55×W53mm 材質：アクリル、エポキシ樹脂、マグネット 製造地：中国",
-    "characters": [
-      "furuhonya"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416715"
-    ]
-  },
-  {
-    "id": "cm-4571609416685",
-    "name": "ちいかわクリニック ぷっくりアクリルマグネット（くりまんじゅう）",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "770엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416685_1_4c8d74be-9ef0-4947-b1c0-8cb9c87c847e.jpg?v=1795490721",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416685",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H56×W53mm 材質：アクリル、エポキシ樹脂、マグネット 製造地：中国",
-    "characters": [
-      "kurimanju"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416685"
-    ]
-  },
-  {
-    "id": "cm-4571609416708",
-    "name": "ちいかわクリニック ぷっくりアクリルマグネット（ラッコ）",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "770엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416708_1_2c5ef403-c6d4-49ae-9eba-3a050f0a618c.jpg?v=1795490781",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416708",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H56×W54mm 材質：アクリル、エポキシ樹脂、マグネット 製造地：中国",
-    "characters": [
-      "rakko"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416708"
-    ]
-  },
-  {
-    "id": "cm-4571609416678",
-    "name": "ちいかわクリニック ぷっくりアクリルマグネット（モモンガ）",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "770엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416678_1_faeed355-af42-4ff2-8be3-757022541f81.jpg?v=1795490702",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416678",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H56×W63mm 材質：アクリル、エポキシ樹脂、マグネット 製造地：中国",
+    "description": "ふんわり柔らかいファー素材のスクエアポーチです。表の刺繍がとってもかわいい♪化粧小物や携帯小物などを入れるのに使い勝手の良いサイズです。 サイズ（約）：H120×W140×D60mm 材質：ポリエステル 製造地：中国",
     "characters": [
       "momonga"
     ],
     "available": false,
     "sources": [
-      "https://chiikawamarket.jp/products/4571609416678"
+      "https://chiikawamarket.jp/products/4550726020975"
     ]
   },
   {
-    "id": "cm-4571609416661",
-    "name": "ちいかわクリニック ぷっくりアクリルマグネット（うさぎ）",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "770엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416661_1_30fa3160-c927-4f05-b85b-0d91ab69ba7f.jpg?v=1795490684",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416661",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H56×W57mm 材質：アクリル、エポキシ樹脂、マグネット 製造地：中国",
-    "characters": [
-      "usagi"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416661"
-    ]
-  },
-  {
-    "id": "cm-4571609416654",
-    "name": "ちいかわクリニック ぷっくりアクリルマグネット（ハチワレ）",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "770엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416654_1_7e6253c5-0405-46d1-a0bc-e71867999559.jpg?v=1795490665",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416654",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H53×W53mm 材質：アクリル、エポキシ樹脂、マグネット 製造地：中国",
-    "characters": [
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416654"
-    ]
-  },
-  {
-    "id": "cm-4571609416647",
-    "name": "ちいかわクリニック ぷっくりアクリルマグネット（ちいかわ）",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "770엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416647_1_8956f72f-02af-4495-aa2e-f8e813b34bbe.jpg?v=1795490643",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416647",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H54×W41mm 材質：アクリル、エポキシ樹脂、マグネット 製造地：中国",
-    "characters": [
-      "chiikawa"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416647"
-    ]
-  },
-  {
-    "id": "cm-4571609416531",
-    "name": "ちいかわクリニック アクリルチャームセット（ないぞうなみんな）",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "2,090엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416531.jpg?v=1795490612",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416531",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：（各）H40×W36mm以内 材質：アクリル、亜鉛合金、鉄 製造地：中国",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "kabutomushi",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416531"
-    ]
-  },
-  {
-    "id": "cm-4571609416562",
-    "name": "ちいかわクリニック レントゲンなレンチキュラーキーホルダー（うさぎ）",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "880엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416562_1_b34a1c56-ebcd-4b8d-b705-d2309975cb85.jpg?v=1795490573",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416562",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H66×W40mm 材質：アクリル、PET、亜鉛合金、鉄 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
-    "characters": [
-      "usagi"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416562"
-    ]
-  },
-  {
-    "id": "cm-4571609416555",
-    "name": "ちいかわクリニック レントゲンなレンチキュラーキーホルダー（ハチワレ）",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "880엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416555_1.jpg?v=1795490552",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416555",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H53×W40mm 材質：アクリル、PET、亜鉛合金、鉄 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
-    "characters": [
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416555"
-    ]
-  },
-  {
-    "id": "cm-4571609416524",
-    "name": "ちいかわクリニック アクリルチャームセット（歯なみんな）",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "2,090엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416524.jpg?v=1795490599",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416524",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：（各）H38×W33mm以内 材質：アクリル、亜鉛合金、鉄 製造地：中国",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416524"
-    ]
-  },
-  {
-    "id": "cm-4571609416463",
-    "name": "ちいかわクリニック 食べるのが楽しいお茶碗とレンゲセット",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-12-11",
-    "price": "2,420엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416463_1_7f849f94-3f51-4414-b335-97e43262d6a1.jpg?v=1795490418",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416463",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）： お茶碗：直径125×H60mm レンゲ：H135×W45×D50mm 材質：陶磁器 製造地：日本 ※電子レンジ、食器洗浄機、食器乾燥機：使用可 ※直火、オーブン：使用不可 ※耐熱温度：150℃ ※急熱・急冷は破損の原因となります ≫予約商品（数量限定）の商品ページはこちら",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416463"
-    ]
-  },
-  {
-    "id": "cm-4571609416449",
-    "name": "ちいかわクリニック 紙コップみたいなメラミンカップ（歯なみんな）",
+    "id": "cm-4550726020968",
+    "name": "ミニポーチ（うさぎ）",
     "brand": "치이카와 마켓",
     "category": "잡화",
     "releaseDate": "2026-12-11",
-    "price": "1,100엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416449_1.jpg?v=1795490478",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416449",
+    "price": "2,530엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550726020968_1.jpg?v=1796180028",
+    "buyUrl": "https://chiikawamarket.jp/products/4550726020968",
     "buyAt": "치이카와 마켓 온라인",
     "country": "JP",
-    "description": "サイズ（約）：直径84×H100mm 材質：メラミン樹脂 製造地：中国 ※食器洗浄機、食器乾燥機、電子レンジ、オーブン、冷凍庫：使用不可 ※耐熱温度：90℃ ≫予約商品（数量限定）の商品ページはこちら",
+    "description": "ふんわり柔らかいファー素材のスクエアポーチです。表の刺繍がとってもかわいい♪化粧小物や携帯小物などを入れるのに使い勝手の良いサイズです。 サイズ（約）：H120×W140×D60mm 材質：ポリエステル 製造地：中国",
+    "characters": [
+      "usagi"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4550726020968"
+    ]
+  },
+  {
+    "id": "cm-4550726020999",
+    "name": "コスメポーチ（ハチワレ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "3,850엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550726020999_1.jpg?v=1796180293",
+    "buyUrl": "https://chiikawamarket.jp/products/4550726020999",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "把手がついて持ち運びに便利なトートバック型のポーチです。表の金属パーツがとってもかわいい♪化粧小物や携帯小物などを入れるのに使い勝手の良いサイズです。 サイズ（約）：H300×W180×D80mm 材質：ポリエステル 製造地：中国",
+    "characters": [
+      "hachiware"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4550726020999"
+    ]
+  },
+  {
+    "id": "cm-4550726020982",
+    "name": "コスメポーチ（ちいかわ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "3,850엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550726020982_1.jpg?v=1796180192",
+    "buyUrl": "https://chiikawamarket.jp/products/4550726020982",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "把手がついて持ち運びに便利なトートバック型のポーチです。表の金属パーツがとってもかわいい♪化粧小物や携帯小物などを入れるのに使い勝手の良いサイズです。 サイズ（約）：H300×W180×D80mm 材質：ポリエステル 製造地：中国",
+    "characters": [
+      "chiikawa"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4550726020982"
+    ]
+  },
+  {
+    "id": "cm-4550726021019",
+    "name": "コスメポーチ（モモンガ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "3,850엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550726021019_1.jpg?v=1796180678",
+    "buyUrl": "https://chiikawamarket.jp/products/4550726021019",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "把手がついて持ち運びに便利なトートバック型のポーチです。表の金属パーツがとってもかわいい♪化粧小物や携帯小物などを入れるのに使い勝手の良いサイズです。 サイズ（約）：H300×W180×D80mm 材質：ポリエステル 製造地：中国",
+    "characters": [
+      "momonga"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4550726021019"
+    ]
+  },
+  {
+    "id": "cm-4550726021002",
+    "name": "コスメポーチ（うさぎ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "3,850엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550726021002_1.jpg?v=1796180516",
+    "buyUrl": "https://chiikawamarket.jp/products/4550726021002",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "把手がついて持ち運びに便利なトートバック型のポーチです。表の金属パーツがとってもかわいい♪化粧小物や携帯小物などを入れるのに使い勝手の良いサイズです。 サイズ（約）：H300×W180×D80mm 材質：ポリエステル 製造地：中国",
+    "characters": [
+      "usagi"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4550726021002"
+    ]
+  },
+  {
+    "id": "cm-4550726021057",
+    "name": "ミニトートバッグ（モモンガ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "3,630엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550726021057_1.jpg?v=1796182281",
+    "buyUrl": "https://chiikawamarket.jp/products/4550726021057",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "ふんわり柔らかいファー素材のトートバックです。表の金属パーツがとってもかわいい♪小ぶりで使い勝手の良いサイズです。 サイズ（約）：H207×W235×D100mm 材質：ポリエステル 製造地：中国",
+    "characters": [
+      "momonga"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4550726021057"
+    ]
+  },
+  {
+    "id": "cm-4550726021033",
+    "name": "ミニトートバッグ（ハチワレ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "3,630엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550726021026_1_75bf7bbe-6487-4a70-a59f-4e8c4fab97db.jpg?v=1796182022",
+    "buyUrl": "https://chiikawamarket.jp/products/4550726021033",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "ふんわり柔らかいファー素材のトートバックです。表の金属パーツがとってもかわいい♪小ぶりで使い勝手の良いサイズです。 サイズ（約）：H207×W235×D100mm 材質：ポリエステル 製造地：中国",
+    "characters": [
+      "hachiware"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4550726021033"
+    ]
+  },
+  {
+    "id": "cm-4550726021040",
+    "name": "ミニトートバッグ（うさぎ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "3,630엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550726021040_1.jpg?v=1796182152",
+    "buyUrl": "https://chiikawamarket.jp/products/4550726021040",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "ふんわり柔らかいファー素材のトートバックです。表の金属パーツがとってもかわいい♪小ぶりで使い勝手の良いサイズです。 サイズ（約）：H207×W235×D100mm 材質：ポリエステル 製造地：中国",
+    "characters": [
+      "usagi"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4550726021040"
+    ]
+  },
+  {
+    "id": "cm-4550726021026",
+    "name": "ミニトートバッグ（ちいかわ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "3,630엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550726021026_2_4b8e6ac3-e954-4e9f-9953-55614a2e0945.jpg?v=1796181671",
+    "buyUrl": "https://chiikawamarket.jp/products/4550726021026",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "ふんわり柔らかいファー素材のトートバックです。表の金属パーツがとってもかわいい♪小ぶりで使い勝手の良いサイズです。 サイズ（約）：H207×W235×D100mm 材質：ポリエステル 製造地：中国",
+    "characters": [
+      "chiikawa"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4550726021026"
+    ]
+  },
+  {
+    "id": "cm-4570117930188",
+    "name": "ウエハース エールカードコレクション（全25種）1BOX 20個入",
+    "brand": "치이카와 마켓",
+    "category": "기타",
+    "releaseDate": "2026-12-11",
+    "price": "3,520엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570117930188_1.jpg?v=1796780628",
+    "buyUrl": "https://chiikawamarket.jp/products/4570117930188",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "「ちいかわ」のコレクションカード付ウエハース！ キャラクターの魅力がたっぷり味わえる メタリックに輝くキラキラカード全25種をコレクションしてみよう！ 食べ応えたっぷりのウエハースはイチゴクリーム味です。 ●メタリックプラカード1枚（全25種 うちシークレット1種） ●イチゴクリーム味ウエハース1枚 サイズ（約）：H8",
+    "characters": [],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4570117930188"
+    ]
+  },
+  {
+    "id": "cm-4970381919948",
+    "name": "mitamemo 缶バッジ3（全12種）1BOX 12個入",
+    "brand": "치이카와 마켓",
+    "category": "기타",
+    "releaseDate": "2026-12-11",
+    "price": "6,600엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4970381919948_1.jpg?v=1796780659",
+    "buyUrl": "https://chiikawamarket.jp/products/4970381919948",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "「見た目も」缶な缶バッジに第3弾が登場！ 今回は何が缶になったのかな…！？ ※対象年齢 15歳以上 ※1BOX 12個入 ※1BOXで全種揃わない場合もあります。あらかじめご了承ください。 サイズ（約）： 本体：H77×W46×D6mm パッケージ：H119×W70×D16mm BOX：H123×W145×D104mm",
     "characters": [
       "usagi",
       "kurimanju",
@@ -1263,779 +2400,535 @@
     ],
     "available": false,
     "sources": [
-      "https://chiikawamarket.jp/products/4571609416449"
+      "https://chiikawamarket.jp/products/4970381919948"
     ]
   },
   {
-    "id": "cm-4571609416456",
-    "name": "ちいかわクリニック ほどよく飲酒する時のステンレスタンブラー",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-12-11",
-    "price": "2,750엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416456_1_0e164a81-e6f8-4600-8393-b08e3d12f6e0.jpg?v=1795490450",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416456",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：直径75×H160mm 材質：ステンレス鋼 製造地：中国 ※電子レンジ：使用不可 ※保温効力：56度以上(1時間) ※保冷効力：6度以下(1時間) ≫予約商品（数量限定）の商品ページはこちら",
-    "characters": [
-      "kurimanju",
-      "shisa"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416456"
-    ]
-  },
-  {
-    "id": "cm-4571609416548",
-    "name": "ちいかわクリニック レントゲンなレンチキュラーキーホルダー（ちいかわ）",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "880엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416548_1.jpg?v=1795490534",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416548",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H53×W40mm 材質：アクリル、PET、亜鉛合金、鉄 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
-    "characters": [
-      "chiikawa"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416548"
-    ]
-  },
-  {
-    "id": "cm-4571609416876",
-    "name": "ちいかわクリニック ダイカットマスキングテープ（歯なみんな）",
+    "id": "cm-4518731018363",
+    "name": "フロッキーぷにぷにステッカー（ハチワレ）",
     "brand": "치이카와 마켓",
     "category": "문구",
     "releaseDate": "2026-12-11",
     "price": "605엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416876_1.jpg?v=1795490388",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416876",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4518731018363_1.jpg?v=1796780577",
+    "buyUrl": "https://chiikawamarket.jp/products/4518731018363",
     "buyAt": "치이카와 마켓 온라인",
     "country": "JP",
-    "description": "サイズ（約）：幅32mm×3m巻き 材質： 基材：紙 粘着剤：アクリル剤 製造地：中国",
+    "description": "通常のフロッキーシールの約2倍の厚み！約4mmのぷにぷにもちもち感が楽しめる、立体感たっぷりのステッカーです。デコレーションやコレクションにもおすすめ♪ サイズ（約）：H137×W97×D5mm 重さ（約）：11g 材質：PVC 製造地：中国",
     "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya",
-      "yoroi-san"
+      "hachiware"
     ],
     "available": false,
     "sources": [
-      "https://chiikawamarket.jp/products/4571609416876"
+      "https://chiikawamarket.jp/products/4518731018363"
     ]
   },
   {
-    "id": "cm-4571609416869",
-    "name": "ちいかわクリニック ダイカットマスキングテープ（ナースなみんな）",
+    "id": "cm-4518731018356",
+    "name": "フロッキーぷにぷにステッカー（ちいかわ）",
     "brand": "치이카와 마켓",
     "category": "문구",
     "releaseDate": "2026-12-11",
     "price": "605엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416869_1.jpg?v=1795490363",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416869",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4518731018356_1.jpg?v=1796780563",
+    "buyUrl": "https://chiikawamarket.jp/products/4518731018356",
     "buyAt": "치이카와 마켓 온라인",
     "country": "JP",
-    "description": "サイズ（約）：幅32mm×3m巻き 材質： 基材：紙 粘着剤：アクリル剤 製造地：中国",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "kabutomushi",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416869"
-    ]
-  },
-  {
-    "id": "cm-4571609416432",
-    "name": "ちいかわクリニック 3枚セットタオル（ナースなみんな）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-12-11",
-    "price": "1,210엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416432_0.jpg?v=1795490332",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416432",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H110×W210mm 材質：綿100% 製造地：中国",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416432"
-    ]
-  },
-  {
-    "id": "cm-4571609416425",
-    "name": "ちいかわクリニック 3枚セットタオル（ドクターうさぎ）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-12-11",
-    "price": "1,210엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416425_0_dc00f9a9-8cae-486b-aecf-79155f136821.jpg?v=1795490301",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416425",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H110×W210mm 材質：綿100% 製造地：中国",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416425"
-    ]
-  },
-  {
-    "id": "cm-4571609416241",
-    "name": "ちいかわクリニック ポケッタブルエコバッグ（ナースなみんな）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-12-11",
-    "price": "1,650엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416241_1.jpg?v=1795490089",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416241",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）： 使用時：H530×W330×D110mm 収納時：H180×W160mm 材質：ポリエステル100% 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "kabutomushi",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416241"
-    ]
-  },
-  {
-    "id": "cm-4571609416319",
-    "name": "ちいかわクリニック リール付きキーケース（ナースなみんな）",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "1,980엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416319_1_e9bfe92c-b603-4b9b-abc4-f482b3dd689f.jpg?v=1795490031",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416319",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H130×W80mm 材質： 本体：合成皮革、磁石 内生地：ポリエステル100% リール：ABS樹脂、ナイロン、鉄 取付金具：亜鉛合金、鉄 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416319"
-    ]
-  },
-  {
-    "id": "cm-4571609416258",
-    "name": "ちいかわクリニック ポケッタブルエコバッグ（ないぞういろいろ）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-12-11",
-    "price": "1,650엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416258_1.jpg?v=1795490116",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416258",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）： 使用時：H530×W330×D110mm 収納時：H180×W160mm 材質：ポリエステル100% 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "kabutomushi",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416258"
-    ]
-  },
-  {
-    "id": "cm-4571609416326",
-    "name": "ちいかわクリニック リール付きキーケース（おくすり袋）",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "1,980엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416326_1_f47a9172-6d2c-4c12-acc7-af847acef3ea.jpg?v=1795490050",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416326",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H130×W80mm 材質： 本体：合成皮革、磁石 内生地：ポリエステル100% リール：ABS樹脂、ナイロン、鉄 取付金具：亜鉛合金、鉄 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
-    "characters": [
-      "usagi",
-      "rakko"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416326"
-    ]
-  },
-  {
-    "id": "cm-4571609416302",
-    "name": "ちいかわクリニック ペン＆歯ブラシポーチ（歯をみがこう）",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2026-12-11",
-    "price": "1,650엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416302_1_953f1f7a-7487-4192-bd37-421690076a47.jpg?v=1795489983",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416302",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H60×W210×D25mm 材質： 本体：ポリ塩化ビニル メッシュ：ナイロン100% ファスナー：ナイロン、亜鉛合金 チャーム：アクリル樹脂、亜鉛合金 製造地：中国",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416302"
-    ]
-  },
-  {
-    "id": "cm-4571609414957",
-    "name": "ちいかわクリニック ボンボンドロップシール（ナースなみんな）",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2026-12-11",
-    "price": "550엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609414957_1.jpg?v=1795489917",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609414957",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）： 各シール：H23×W25×D5mm以内 台紙：H200×W95×D7mm 材質：PVC 製造地：中国",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "kabutomushi",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609414957"
-    ]
-  },
-  {
-    "id": "cm-4571609414964",
-    "name": "ちいかわクリニック ボンボンドロップシール（からだのいろいろ）",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2026-12-11",
-    "price": "550엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609414964_1.jpg?v=1795489952",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609414964",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）： 各シール：H23×W33×D5mm以内 台紙：H200×W95×D7mm 材質：PVC 製造地：中国",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "kabutomushi",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya",
-      "yoroi-san"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609414964"
-    ]
-  },
-  {
-    "id": "cm-4571609416173",
-    "name": "ちいかわクリニック トレーディングスライダーポーチ（全6種）",
-    "brand": "치이카와 마켓",
-    "category": "피규어/프라이즈",
-    "releaseDate": "2026-12-11",
-    "price": "660엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416173_0.jpg?v=1795489744",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416173",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H88×W115mm 材質：PVC 製造地：中国 ※単品はランダム仕様となっており、種類はお選びいただけません。 ※単品は複数ご購入の場合、同じ種類が出たり、ご希望の種類が出ない場合もございます。 ※BOXをご購入いただいても、全種そろわない場合もございます。ご了承ください。",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416173"
-    ]
-  },
-  {
-    "id": "cm-4571609416197",
-    "name": "ちいかわクリニック トレーディングこそっとひとことコメントミニキーホルダー（全11種）",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "550엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609416197_0.jpg?v=1795489682",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609416197",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H44×W66mm以内 材質：アクリル、鉄 製造地：中国 ※単品はランダム仕様となっており、種類はお選びいただけません。 ※単品は複数ご購入の場合、同じ種類が出たり、ご希望の種類が出ない場合もございます。 ※BOXをご購入いただいても、全種そろわない場合もございます。ご了承ください。",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya",
-      "yoroi-san"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609416197"
-    ]
-  },
-  {
-    "id": "cm-4571609412878",
-    "name": "ちいかわクリニック みんなでみがこう 歯なみんなのマルチスタンド（ちいかわ）",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2026-12-11",
-    "price": "1,430엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412878_1_e4b3e103-d41d-4e5a-b2a4-c7100c528d50.jpg?v=1795489607",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609412878",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）： 本体：H48×W45×D45mm 個箱：H72×W59×D59mm 材質：磁器 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "description": "通常のフロッキーシールの約2倍の厚み！約4mmのぷにぷにもちもち感が楽しめる、立体感たっぷりのステッカーです。デコレーションやコレクションにもおすすめ♪ サイズ（約）：H137×W97×D5mm 重さ（約）：11g 材質：PVC 製造地：中国",
     "characters": [
       "chiikawa"
     ],
     "available": false,
     "sources": [
-      "https://chiikawamarket.jp/products/4571609412878"
+      "https://chiikawamarket.jp/products/4518731018356"
     ]
   },
   {
-    "id": "cm-4571609412892",
-    "name": "ちいかわクリニック みんなでみがこう 歯なみんなのマルチスタンド（うさぎ）",
+    "id": "cm-4518731018448",
+    "name": "フロッキーケーブルホルダー（ハチワレ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "935엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4518731018448_1.jpg?v=1796780528",
+    "buyUrl": "https://chiikawamarket.jp/products/4518731018448",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "長めの留め具でまとめやすい、金属スナップボタン仕様のケーブルホルダーです。デスク周りや持ち運び用のケーブル整理にぴったり♪ サイズ（約）：H125×W75×D23mm 重さ（約）：20g 材質：PVC 製造地：中国",
+    "characters": [
+      "hachiware"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4518731018448"
+    ]
+  },
+  {
+    "id": "cm-4518731018387",
+    "name": "フロッキーぷにぷにステッカー（モモンガ）",
     "brand": "치이카와 마켓",
     "category": "문구",
     "releaseDate": "2026-12-11",
-    "price": "1,430엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412892_1_93dea433-d971-45a9-9bd0-fd9049b119e2.jpg?v=1795489648",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609412892",
+    "price": "605엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4518731018387_1.jpg?v=1796780599",
+    "buyUrl": "https://chiikawamarket.jp/products/4518731018387",
     "buyAt": "치이카와 마켓 온라인",
     "country": "JP",
-    "description": "サイズ（約）： 本体：H48×W45×D45mm 個箱：H72×W59×D59mm 材質：磁器 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
-    "characters": [
-      "usagi"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609412892"
-    ]
-  },
-  {
-    "id": "cm-4571609412885",
-    "name": "ちいかわクリニック みんなでみがこう 歯なみんなのマルチスタンド（ハチワレ）",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2026-12-11",
-    "price": "1,430엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412885_1.jpg?v=1795489625",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609412885",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）： 本体：H48×W45×D45mm 個箱：H72×W59×D59mm 材質：磁器 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
-    "characters": [
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609412885"
-    ]
-  },
-  {
-    "id": "cm-4571609413585",
-    "name": "ちいかわクリニック レントゲンだもん！ 光る3Dマグネット（うさぎ）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-12-11",
-    "price": "1,650엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609413585_1_9a296652-f2b5-4a6d-b6b8-1394ff1e3df3.jpg?v=1795489552",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609413585",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "※2026年12月9日（水）訂正※ 当初【通常納品】／【予約（数量限定）】2種の同時販売を予定しておりましたが、諸般の事情により 【通常納品】での販売のみ とさせていただくこととなりました。 あらかじめご了承くださいますようお願い申し上げます。 サイズ（約）：H70×W85×D30mm以内 材質：PVC、ABS、磁石、",
-    "characters": [
-      "usagi"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609413585"
-    ]
-  },
-  {
-    "id": "cm-4571609412854",
-    "name": "ちいかわクリニック GPSBOX ナースになっちゃった・・・！お助けフィギュアコレクションvol.1（全4種）",
-    "brand": "치이카와 마켓",
-    "category": "피규어/프라이즈",
-    "releaseDate": "2026-12-11",
-    "price": "1,650엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412854_0_cc62dcab-1c23-48f9-91dc-b1b6d7b9258f.jpg?v=1795489401",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609412854",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）： 本体：H70×W70×D59mm 台座：H11×W74×D40mm 個箱：H120×W74×D74mm 4個入りBOX：H125×W156×D155mm 材質： 本体：PVC・ABS 台座・支柱：ABS 製造地：中国 ※単品はランダム仕様となっており、種類はお選びいただけません。 ※単品はランダム封入の",
-    "characters": [
-      "kurimanju",
-      "chiikawa",
-      "shisa",
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609412854"
-    ]
-  },
-  {
-    "id": "cm-4571609413578",
-    "name": "ちいかわクリニック レントゲンだもん！ 光る3Dマグネット（ハチワレ）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-12-11",
-    "price": "1,650엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609413578_1_97910ffe-7468-4379-9e14-fe9b0c4f1585.jpg?v=1795489508",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609413578",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "※2026年12月9日（水）訂正※ 当初【通常納品】／【予約（数量限定）】2種の同時販売を予定しておりましたが、諸般の事情により 【通常納品】での販売のみ とさせていただくこととなりました。 あらかじめご了承くださいますようお願い申し上げます。 サイズ（約）：H70×W85×D30mm以内 材質：PVC、ABS、磁石、",
-    "characters": [
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609413578"
-    ]
-  },
-  {
-    "id": "cm-4571609413561",
-    "name": "ちいかわクリニック レントゲンだもん！ 光る3Dマグネット（ちいかわ）",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-12-11",
-    "price": "1,650엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609413561_1.jpg?v=1795489465",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609413561",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "※2026年12月9日（水）訂正※ 当初【通常納品】／【予約（数量限定）】2種の同時販売を予定しておりましたが、諸般の事情により 【通常納品】での販売のみ とさせていただくこととなりました。 あらかじめご了承くださいますようお願い申し上げます。 サイズ（約）：H70×W85×D30mm以内 材質：PVC、ABS、磁石、",
-    "characters": [
-      "chiikawa"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609413561"
-    ]
-  },
-  {
-    "id": "cm-4571609408673",
-    "name": "ちいかわクリニック 歯なみんなのマスコット（ポシェットの鎧さん）",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-12-11",
-    "price": "1,540엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408673_1_4dfe3077-b26a-4ec0-998d-6bee374646b6.jpg?v=1795489353",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609408673",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H65×W70×D65mm 材質： 本体：ポリウレタン、ナイロン ボールチェーン・パーツ：鉄、アクリル 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
-    "characters": [
-      "yoroi-san"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609408673"
-    ]
-  },
-  {
-    "id": "cm-4571609408642",
-    "name": "ちいかわクリニック 歯なみんなのマスコット（シーサー）",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-12-11",
-    "price": "1,540엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408642_1_d76f77a2-aa36-4dd4-8c54-009e6fb1a706.jpg?v=1795489271",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609408642",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H75×W85×D65mm 材質： 本体：ポリエステル、ナイロン ボールチェーン・パーツ：鉄、アクリル 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
-    "characters": [
-      "shisa"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609408642"
-    ]
-  },
-  {
-    "id": "cm-4571609408666",
-    "name": "ちいかわクリニック 歯なみんなのマスコット（古本屋）",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-12-11",
-    "price": "1,540엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408666_1_e9f54ab0-448d-417a-8281-d9593440115a.jpg?v=1795489329",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609408666",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H80×W70×D65mm 材質： 本体：ポリエステル、ナイロン ボールチェーン・パーツ：鉄、アクリル 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
-    "characters": [
-      "furuhonya"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609408666"
-    ]
-  },
-  {
-    "id": "cm-4571609408659",
-    "name": "ちいかわクリニック 歯なみんなのマスコット（ラッコ）",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-12-11",
-    "price": "1,540엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408659_1_1eef70b0-4028-4bd5-b88e-3347c7674a8a.jpg?v=1795489302",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609408659",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H65×W70×D65mm 材質： 本体：ポリウレタン、ナイロン ボールチェーン・パーツ：鉄、アクリル 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
-    "characters": [
-      "rakko"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609408659"
-    ]
-  },
-  {
-    "id": "cm-4571609408628",
-    "name": "ちいかわクリニック 歯なみんなのマスコット（モモンガ）",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-12-11",
-    "price": "1,540엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408628_1_9926d4fc-8760-4308-98c8-75a9bc786e0b.jpg?v=1795489214",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609408628",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H80×W75×D65mm 材質： 本体：ポリエステル、ナイロン ボールチェーン・パーツ：鉄、アクリル 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "description": "通常のフロッキーシールの約2倍の厚み！約4mmのぷにぷにもちもち感が楽しめる、立体感たっぷりのステッカーです。デコレーションやコレクションにもおすすめ♪ サイズ（約）：H137×W97×D5mm 重さ（約）：11g 材質：PVC 製造地：中国",
     "characters": [
       "momonga"
     ],
     "available": false,
     "sources": [
-      "https://chiikawamarket.jp/products/4571609408628"
+      "https://chiikawamarket.jp/products/4518731018387"
     ]
   },
   {
-    "id": "cm-4571609408611",
-    "name": "ちいかわクリニック 歯なみんなのマスコット（うさぎ）",
+    "id": "cm-4518731018431",
+    "name": "フロッキーケーブルホルダー（ちいかわ）",
     "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
+    "category": "잡화",
     "releaseDate": "2026-12-11",
-    "price": "1,540엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408611_1_9c3d940e-72ed-4213-825f-773d028391ac.jpg?v=1795489182",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609408611",
+    "price": "935엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4518731018431_1.jpg?v=1796780514",
+    "buyUrl": "https://chiikawamarket.jp/products/4518731018431",
     "buyAt": "치이카와 마켓 온라인",
     "country": "JP",
-    "description": "サイズ（約）：H80×W70×D65mm 材質： 本体：ポリエステル、ナイロン ボールチェーン・パーツ：鉄、アクリル 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
-    "characters": [
-      "usagi"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609408611"
-    ]
-  },
-  {
-    "id": "cm-4571609408604",
-    "name": "ちいかわクリニック 歯なみんなのマスコット（ハチワレ）",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-12-11",
-    "price": "1,540엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408604_1_2b528014-a552-4f5d-b224-f47488926529.jpg?v=1795489145",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609408604",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H75×W70×D65mm 材質： 本体：ポリエステル、ナイロン ボールチェーン・パーツ：鉄、アクリル 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
-    "characters": [
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609408604"
-    ]
-  },
-  {
-    "id": "cm-4571609408635",
-    "name": "ちいかわクリニック 歯なみんなのマスコット（くりまんじゅう）",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-12-11",
-    "price": "1,540엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408635_1_d354a036-be3c-4fd5-b628-dc29a69a45e4.jpg?v=1795489245",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609408635",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H65×W70×D65mm 材質： 本体：ポリエステル、ナイロン ボールチェーン・パーツ：鉄、アクリル 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
-    "characters": [
-      "kurimanju"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609408635"
-    ]
-  },
-  {
-    "id": "cm-4571609412847",
-    "name": "ちいかわクリニック ないぞういろいろチャームマーカー（うさぎ/くりまんじゅう/シーサー）",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "1,100엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412847_1.jpg?v=1795488779",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609412847",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）： 本体：H25×W25×D25mm パッケージ：H120×90mm 材質： フィギュア：PVC 部品：鉄・シリコン 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "shisa"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609412847"
-    ]
-  },
-  {
-    "id": "cm-4571609412830",
-    "name": "ちいかわクリニック ないぞういろいろチャームマーカー（ハチワレ/モモンガ/古本屋）",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "1,100엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412830_1_db5bf8f1-321c-472f-81a6-e71643310df9.jpg?v=1795488678",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609412830",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）： 本体：H25×W25×D25mm パッケージ：H120×90mm 材質： フィギュア：PVC 部品：鉄・シリコン 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
-    "characters": [
-      "hachiware",
-      "momonga",
-      "furuhonya"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609412830"
-    ]
-  },
-  {
-    "id": "cm-4571609412823",
-    "name": "ちいかわクリニック ないぞういろいろチャームマーカー（ちいかわ/ラッコ/カブトムシ）",
-    "brand": "치이카와 마켓",
-    "category": "키링/참",
-    "releaseDate": "2026-12-11",
-    "price": "1,100엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412823_1_ef55b231-8936-45e7-82c9-d0091df501aa.jpg?v=1795488596",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609412823",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）： 本体：H25×W25×D25mm パッケージ：H120×90mm 材質： フィギュア：PVC 部品：鉄・シリコン 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
-    "characters": [
-      "chiikawa",
-      "kabutomushi",
-      "rakko"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4571609412823"
-    ]
-  },
-  {
-    "id": "cm-4571609408598",
-    "name": "ちいかわクリニック 歯なみんなのマスコット（ちいかわ）",
-    "brand": "치이카와 마켓",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-12-11",
-    "price": "1,540엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609408598_1_da4ce8a9-67a9-4fec-a522-5ec6a654fa5a.jpg?v=1795489039",
-    "buyUrl": "https://chiikawamarket.jp/products/4571609408598",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "サイズ（約）：H75×W70×D65mm 材質： 本体：ポリエステル、ナイロン ボールチェーン・パーツ：鉄、アクリル 製造地：中国 ≫予約商品（数量限定）の商品ページはこちら",
+    "description": "長めの留め具でまとめやすい、金属スナップボタン仕様のケーブルホルダーです。デスク周りや持ち運び用のケーブル整理にぴったり♪ サイズ（約）：H125×W75×D23mm 重さ（約）：20g 材質：PVC 製造地：中国",
     "characters": [
       "chiikawa"
     ],
     "available": false,
     "sources": [
-      "https://chiikawamarket.jp/products/4571609408598"
+      "https://chiikawamarket.jp/products/4518731018431"
+    ]
+  },
+  {
+    "id": "cm-4518731018370",
+    "name": "フロッキーぷにぷにステッカー（うさぎ）",
+    "brand": "치이카와 마켓",
+    "category": "문구",
+    "releaseDate": "2026-12-11",
+    "price": "605엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4518731018370_1.jpg?v=1796780589",
+    "buyUrl": "https://chiikawamarket.jp/products/4518731018370",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "通常のフロッキーシールの約2倍の厚み！約4mmのぷにぷにもちもち感が楽しめる、立体感たっぷりのステッカーです。デコレーションやコレクションにもおすすめ♪ サイズ（約）：H137×W97×D5mm 重さ（約）：11g 材質：PVC 製造地：中国",
+    "characters": [
+      "usagi"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4518731018370"
+    ]
+  },
+  {
+    "id": "cm-4994209394212",
+    "name": "サガラプチポーチ（うさぎ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "2,200엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4994209394212_1.jpg?v=1796780369",
+    "buyUrl": "https://chiikawamarket.jp/products/4994209394212",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サガラ刺繍でもこもこ手触り！ 手のひらサイズのプチポーチです！ サイズ（約）：H100×W125×D30mm 材質：ポリエステル 製造地：中国",
+    "characters": [
+      "usagi"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4994209394212"
+    ]
+  },
+  {
+    "id": "cm-4994209394199",
+    "name": "サガラプチポーチ（ちいかわ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "2,200엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4994209394199_1.jpg?v=1796780277",
+    "buyUrl": "https://chiikawamarket.jp/products/4994209394199",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サガラ刺繍でもこもこ手触り！ 手のひらサイズのプチポーチです！ サイズ（約）：H100×W125×D30mm 材質：ポリエステル 製造地：中国",
+    "characters": [
+      "chiikawa"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4994209394199"
+    ]
+  },
+  {
+    "id": "cm-4994209394205",
+    "name": "サガラプチポーチ（ハチワレ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "2,200엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4994209394205_1.jpg?v=1796780315",
+    "buyUrl": "https://chiikawamarket.jp/products/4994209394205",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サガラ刺繍でもこもこ手触り！ 手のひらサイズのプチポーチです！ サイズ（約）：H100×W125×D30mm 材質：ポリエステル 製造地：中国",
+    "characters": [
+      "hachiware"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4994209394205"
+    ]
+  },
+  {
+    "id": "cm-4518731018455",
+    "name": "フロッキーケーブルホルダー（うさぎ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "935엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4518731018455_1.jpg?v=1796780544",
+    "buyUrl": "https://chiikawamarket.jp/products/4518731018455",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "長めの留め具でまとめやすい、金属スナップボタン仕様のケーブルホルダーです。デスク周りや持ち運び用のケーブル整理にぴったり♪ サイズ（約）：H125×W75×D23mm 重さ（約）：20g 材質：PVC 製造地：中国",
+    "characters": [
+      "usagi"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4518731018455"
+    ]
+  },
+  {
+    "id": "cm-4994209394250",
+    "name": "サガラプチポーチ（シーサー）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "2,200엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4994209394250_1.jpg?v=1796780433",
+    "buyUrl": "https://chiikawamarket.jp/products/4994209394250",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サガラ刺繍でもこもこ手触り！ 手のひらサイズのプチポーチです！ サイズ（約）：H100×W125×D30mm 材質：ポリエステル 製造地：中国",
+    "characters": [
+      "shisa"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4994209394250"
+    ]
+  },
+  {
+    "id": "cm-4994209394229",
+    "name": "サガラプチポーチ（モモンガ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "2,200엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4994209394229_1.jpg?v=1796780388",
+    "buyUrl": "https://chiikawamarket.jp/products/4994209394229",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サガラ刺繍でもこもこ手触り！ 手のひらサイズのプチポーチです！ サイズ（約）：H100×W125×D30mm 材質：ポリエステル 製造地：中国",
+    "characters": [
+      "momonga"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4994209394229"
+    ]
+  },
+  {
+    "id": "cm-4994209394243",
+    "name": "サガラプチポーチ（ラッコ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "2,200엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4994209394243_1.jpg?v=1796780418",
+    "buyUrl": "https://chiikawamarket.jp/products/4994209394243",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サガラ刺繍でもこもこ手触り！ 手のひらサイズのプチポーチです！ サイズ（約）：H100×W125×D30mm 材質：ポリエステル 製造地：中国",
+    "characters": [
+      "rakko"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4994209394243"
+    ]
+  },
+  {
+    "id": "cm-4994209394236",
+    "name": "サガラプチポーチ（くりまんじゅう）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "2,200엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4994209394236_1.jpg?v=1796780405",
+    "buyUrl": "https://chiikawamarket.jp/products/4994209394236",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サガラ刺繍でもこもこ手触り！ 手のひらサイズのプチポーチです！ サイズ（約）：H100×W125×D30mm 材質：ポリエステル 製造地：中国",
+    "characters": [
+      "kurimanju"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4994209394236"
+    ]
+  },
+  {
+    "id": "cm-4966279051234",
+    "name": "スタンペンG ノック式（シーサー）Webオーダーパック",
+    "brand": "치이카와 마켓",
+    "category": "문구",
+    "releaseDate": "2026-12-11",
+    "price": "2,860엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4966279051234_1.png?v=1796780166",
+    "buyUrl": "https://chiikawamarket.jp/products/4966279051234",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "9ミリ丸浸透ネーム印付きノック式ボールペンです。印面は商品の中のQRコードから簡単に申し込めます。印面作成代・送料込みです。 サイズ（約）：H173×W57×D17mm 重さ（約）：24g 材質：ABS樹脂・鉄・真鍮 製造地：日本",
+    "characters": [
+      "shisa"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4966279051234"
+    ]
+  },
+  {
+    "id": "cm-4994209394274",
+    "name": "サガラプチポーチ（あのこ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "2,200엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4994209394274_1.jpg?v=1796780468",
+    "buyUrl": "https://chiikawamarket.jp/products/4994209394274",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サガラ刺繍でもこもこ手触り！ 手のひらサイズのプチポーチです！ サイズ（約）：H100×W125×D30mm 材質：ポリエステル 製造地：中国",
+    "characters": [
+      "anoko"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4994209394274"
+    ]
+  },
+  {
+    "id": "cm-4966279051241",
+    "name": "スタンペンG ノック式（古本屋）Webオーダーパック",
+    "brand": "치이카와 마켓",
+    "category": "문구",
+    "releaseDate": "2026-12-11",
+    "price": "2,860엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4966279051241_1.png?v=1796780151",
+    "buyUrl": "https://chiikawamarket.jp/products/4966279051241",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "9ミリ丸浸透ネーム印付きノック式ボールペンです。印面は商品の中のQRコードから簡単に申し込めます。印面作成代・送料込みです。 サイズ（約）：H173×W57×D17mm 重さ（約）：24g 材質：ABS樹脂・鉄・真鍮 製造地：日本",
+    "characters": [
+      "furuhonya"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4966279051241"
+    ]
+  },
+  {
+    "id": "cm-4994209394267",
+    "name": "サガラプチポーチ（古本屋）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "2,200엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4994209394267_1.jpg?v=1796780451",
+    "buyUrl": "https://chiikawamarket.jp/products/4994209394267",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サガラ刺繍でもこもこ手触り！ 手のひらサイズのプチポーチです！ サイズ（約）：H100×W125×D30mm 材質：ポリエステル 製造地：中国",
+    "characters": [
+      "furuhonya"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4994209394267"
+    ]
+  },
+  {
+    "id": "cm-4513576146813",
+    "name": "アニメ『ちいかわ』 ランドセルカバー",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "1,969엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4513576146813_1.jpg?v=1796779974",
+    "buyUrl": "https://chiikawamarket.jp/products/4513576146813",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "かわいいデザイン「ちいかわ」ランドセルカバーです。 ランドセルフラップ部に取り付けて、着替えや体操服を入れたり、文房具なども収納できます。 内側にはお名前が記入できるネーム付き サイズ（約）：H560×W295×D45mm 重さ（約）：200g 材質：ポリエステル 製造地：中国",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "chiikawa",
+      "shisa",
+      "hachiware",
+      "momonga",
+      "rakko"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4513576146813"
+    ]
+  },
+  {
+    "id": "cm-4997938045042",
+    "name": "アニメ『ちいかわ』ピアノBOOK",
+    "brand": "치이카와 마켓",
+    "category": "문구",
+    "releaseDate": "2026-12-11",
+    "price": "2,200엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4997938045042_1.jpg?v=1796779998",
+    "buyUrl": "https://chiikawamarket.jp/products/4997938045042",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "【なんか小さくてかわいいやつ】 通称「ちいかわ」たちが送る、楽しくて、ちょっぴり切ない物語 アニメ『ちいかわ』のオフィシャル・ピアノ・ソロ楽譜集が遂に登場！ サイズ（約）：H303×W222×D100mm 重さ（約）：180g 材質：紙 製造地：日本 エンディングテーマ「ひとりごつ」を筆頭に、作中を楽しく彩る挿入歌・劇",
+    "characters": [
+      "usagi",
+      "chiikawa",
+      "hachiware"
+    ],
+    "available": true,
+    "sources": [
+      "https://chiikawamarket.jp/products/4997938045042"
+    ]
+  },
+  {
+    "id": "cm-4966279051265",
+    "name": "スタンペンG ノック式（くりまんじゅう）Webオーダーパック",
+    "brand": "치이카와 마켓",
+    "category": "문구",
+    "releaseDate": "2026-12-11",
+    "price": "2,860엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4966279051265_1.png?v=1796780118",
+    "buyUrl": "https://chiikawamarket.jp/products/4966279051265",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "9ミリ丸浸透ネーム印付きノック式ボールペンです。印面は商品の中のQRコードから簡単に申し込めます。印面作成代・送料込みです。 サイズ（約）：H173×W57×D17mm 重さ（約）：24g 材質：ABS樹脂・鉄・真鍮 製造地：日本",
+    "characters": [
+      "kurimanju"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4966279051265"
+    ]
+  },
+  {
+    "id": "cm-4966279051258",
+    "name": "スタンペンG ノック式（ラッコ）Webオーダーパック",
+    "brand": "치이카와 마켓",
+    "category": "문구",
+    "releaseDate": "2026-12-11",
+    "price": "2,860엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4966279051258_1.png?v=1796780132",
+    "buyUrl": "https://chiikawamarket.jp/products/4966279051258",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "9ミリ丸浸透ネーム印付きノック式ボールペンです。印面は商品の中のQRコードから簡単に申し込めます。印面作成代・送料込みです。 サイズ（約）：H173×W57×D17mm 重さ（約）：24g 材質：ABS樹脂・鉄・真鍮 製造地：日本",
+    "characters": [
+      "rakko"
+    ],
+    "available": true,
+    "sources": [
+      "https://chiikawamarket.jp/products/4966279051258"
+    ]
+  },
+  {
+    "id": "cm-4550433086837",
+    "name": "アニメ『ちいかわ』 大人のシール収納BOX（うさぎ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "1,100엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550433086837.jpg?v=1796812428",
+    "buyUrl": "https://chiikawamarket.jp/products/4550433086837",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "シールを台紙ごと収納できるジャストボックス 最大20cm×9cmサイズのシールに対応 窓付きのスリーブでお気に入りのコレクションの見せる収納にもおすすめ 引き出し収納なのでまとめて取り出すときにも便利です ラベルシール付きで仕分けもしやすいです しっかりとしたカード紙を使用しました サイズ（約）：H30×W98×D20",
+    "characters": [
+      "usagi"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4550433086837"
+    ]
+  },
+  {
+    "id": "cm-4550433086820",
+    "name": "アニメ『ちいかわ』 大人のシール収納BOX（ハチワレ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "1,100엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550433086820.jpg?v=1796812407",
+    "buyUrl": "https://chiikawamarket.jp/products/4550433086820",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "シールを台紙ごと収納できるジャストボックス 最大20cm×9cmサイズのシールに対応 窓付きのスリーブでお気に入りのコレクションの見せる収納にもおすすめ 引き出し収納なのでまとめて取り出すときにも便利です ラベルシール付きで仕分けもしやすいです しっかりとしたカード紙を使用しました サイズ（約）：H30×W98×D20",
+    "characters": [
+      "hachiware"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4550433086820"
+    ]
+  },
+  {
+    "id": "cm-4550433086844",
+    "name": "アニメ『ちいかわ』 大人のシール収納BOX（モモンガ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "1,100엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550433086844.jpg?v=1796812446",
+    "buyUrl": "https://chiikawamarket.jp/products/4550433086844",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "シールを台紙ごと収納できるジャストボックス 最大20cm×9cmサイズのシールに対応 窓付きのスリーブでお気に入りのコレクションの見せる収納にもおすすめ 引き出し収納なのでまとめて取り出すときにも便利です ラベルシール付きで仕分けもしやすいです しっかりとしたカード紙を使用しました サイズ（約）：H30×W98×D20",
+    "characters": [
+      "momonga"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4550433086844"
+    ]
+  },
+  {
+    "id": "cm-4550433086813",
+    "name": "アニメ『ちいかわ』 大人のシール収納BOX（ちいかわ）",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2026-12-11",
+    "price": "1,100엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4550433086813.jpg?v=1796812376",
+    "buyUrl": "https://chiikawamarket.jp/products/4550433086813",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "シールを台紙ごと収納できるジャストボックス 最大20cm×9cmサイズのシールに対応 窓付きのスリーブでお気に入りのコレクションの見せる収納にもおすすめ 引き出し収納なのでまとめて取り出すときにも便利です ラベルシール付きで仕分けもしやすいです しっかりとしたカード紙を使用しました サイズ（約）：H30×W98×D20",
+    "characters": [
+      "chiikawa"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4550433086813"
     ]
   },
   {
@@ -2055,7 +2948,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2023-11-30",
       "2024-04-25",
@@ -2089,7 +2982,7 @@
       "rakko",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-02-15",
       "2024-08-30",
@@ -2119,7 +3012,7 @@
       "momonga",
       "yoroi-san"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-02-15",
       "2024-08-30",
@@ -2183,7 +3076,7 @@
       "shisa",
       "rakko"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-02-15",
       "2024-07-18",
@@ -2210,7 +3103,7 @@
       "usagi",
       "kurimanju"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2023-12-07",
       "2024-02-15",
@@ -2241,7 +3134,7 @@
       "momonga",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-02-15",
       "2026-12-10"
@@ -2267,7 +3160,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-02-15",
       "2024-08-30",
@@ -2294,7 +3187,7 @@
       "usagi",
       "kurimanju"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-02-15",
       "2024-11-29",
@@ -2441,7 +3334,7 @@
       "momonga",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-02-15",
       "2026-12-10"
@@ -2523,7 +3416,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-02-08",
       "2024-04-11",
@@ -2613,7 +3506,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-02-08",
       "2024-04-11",
@@ -2788,7 +3681,7 @@
     "characters": [
       "kurimanju"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-02-08",
       "2024-04-11",
@@ -2817,7 +3710,7 @@
     "characters": [
       "anoko"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-02-08",
       "2024-04-11",
@@ -2848,7 +3741,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-02-08",
       "2024-04-11",
@@ -2969,7 +3862,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-03-18",
       "2026-12-10"
@@ -2997,7 +3890,7 @@
       "momonga",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-04-24",
       "2025-05-15",
@@ -3025,7 +3918,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-03-18",
       "2026-12-10"
@@ -3074,7 +3967,7 @@
     "characters": [
       "shisa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-01-16",
       "2025-07-18",
@@ -3102,7 +3995,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-10-30",
       "2026-03-18",
@@ -3128,7 +4021,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-07-03",
       "2026-12-10"
@@ -3202,7 +4095,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-10-02",
       "2025-11-20",
@@ -3231,7 +4124,7 @@
       "hachiware",
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-07-03",
       "2026-12-10"
@@ -3255,7 +4148,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-06-26",
       "2025-09-18",
@@ -3306,7 +4199,7 @@
       "usagi",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-10-02",
       "2026-02-26",
@@ -3437,7 +4330,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-10-23",
       "2026-01-29",
@@ -3463,7 +4356,7 @@
     "characters": [
       "rakko"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-10-15",
       "2026-12-10"
@@ -3512,7 +4405,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-10-09",
       "2025-10-23",
@@ -3540,7 +4433,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-10-09",
       "2026-01-08",
@@ -3565,7 +4458,7 @@
     "characters": [
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -3662,7 +4555,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-10-09",
       "2025-10-23",
@@ -3691,7 +4584,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-05-28",
       "2026-08-05",
@@ -3718,7 +4611,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-05-28",
       "2026-09-10",
@@ -3743,7 +4636,7 @@
     "characters": [
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-04-30",
       "2026-09-10",
@@ -3770,7 +4663,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-04-30",
       "2026-07-16",
@@ -3828,7 +4721,7 @@
       "momonga",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-04-30",
       "2026-08-05",
@@ -3856,7 +4749,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-04-30",
       "2026-09-10",
@@ -3883,7 +4776,7 @@
       "hachiware",
       "rakko"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-04-30",
       "2026-09-10",
@@ -3908,7 +4801,7 @@
     "characters": [
       "anoko"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-07-02",
       "2026-08-05",
@@ -3938,7 +4831,7 @@
       "hachiware",
       "rakko"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -3959,7 +4852,7 @@
     "country": "JP",
     "description": "サイズ（約）：H220×W270×D100mm 材質： 本体：ポリエステル100%、POM 中材：ポリウレタン ストラップ：ナイロン、鉄、亜鉛合金 製造地：中国",
     "characters": [],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -3980,7 +4873,7 @@
     "country": "JP",
     "description": "サイズ（約）：H600×W90×D65mm 材質： 本体：ポリエステル100%、POM、ナイロン、鉄 中材：PE、ポリウレタン ストラップ：ナイロン、鉄 製造地：中国",
     "characters": [],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-08-05",
       "2026-12-10"
@@ -4073,7 +4966,7 @@
     "country": "JP",
     "description": "サイズ（約）：H140×W125×D40mm 材質： 本体：ポリエステル、ナイロン、PE ナスカン：亜鉛合金、鉄 カニカン：銅 製造地：中国",
     "characters": [],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-07-02",
       "2026-12-10"
@@ -4123,7 +5016,7 @@
     "characters": [
       "kurimanju"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-07-02",
       "2026-08-05",
@@ -4149,7 +5042,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-07-23",
       "2026-11-12",
@@ -4199,7 +5092,7 @@
     "characters": [
       "rakko"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-08-05",
       "2026-11-12",
@@ -4224,7 +5117,7 @@
     "characters": [
       "shisa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-08-05",
       "2026-11-12",
@@ -4251,7 +5144,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -4274,7 +5167,7 @@
     "characters": [
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-07-02",
       "2026-08-05",
@@ -4354,7 +5247,7 @@
       "furuhonya",
       "yoroi-san"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-08-05",
       "2026-09-10",
@@ -4410,7 +5303,7 @@
       "rakko",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -4461,7 +5354,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -4492,7 +5385,7 @@
       "rakko",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -4523,7 +5416,7 @@
       "rakko",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -4548,7 +5441,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -4573,7 +5466,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -4596,7 +5489,7 @@
     "characters": [
       "seiren"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -4620,7 +5513,7 @@
       "kurimanju",
       "shisa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -4644,7 +5537,7 @@
       "seiren",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -4668,7 +5561,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -4689,7 +5582,7 @@
     "country": "JP",
     "description": "作中セリフのダイカット付箋。 サイズ（約）：H90×W90×D5mm 内容：1柄×30枚 重さ（約）：18g 材質：紙 製造地：日本",
     "characters": [],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -4714,7 +5607,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -4745,7 +5638,7 @@
       "rakko",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -4768,7 +5661,7 @@
     "characters": [
       "seiren"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -4793,7 +5686,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -4823,7 +5716,7 @@
       "rakko",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -4852,7 +5745,7 @@
       "rakko",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -4875,7 +5768,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -4921,7 +5814,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -4969,7 +5862,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -4992,7 +5885,7 @@
     "characters": [
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -5213,7 +6106,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -5364,7 +6257,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -5393,7 +6286,7 @@
       "momonga",
       "rakko"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -5418,7 +6311,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -5441,7 +6334,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -5892,7 +6785,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4582770026016"
     ]
@@ -6076,7 +6969,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-05-23",
       "2024-12-12",
@@ -6101,7 +6994,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-05-23",
       "2024-12-12",
@@ -6244,7 +7137,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-05-23",
       "2024-08-29",
@@ -6298,7 +7191,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-01-09",
       "2026-03-18",
@@ -6449,7 +7342,7 @@
       "rakko",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-03"
     ],
@@ -6472,7 +7365,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-01-09",
       "2026-03-18",
@@ -6500,7 +7393,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-04-24",
       "2025-06-05",
@@ -6635,7 +7528,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-04-24",
       "2026-04-30",
@@ -6683,7 +7576,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-04-24",
       "2026-07-09",
@@ -6736,7 +7629,7 @@
     "characters": [
       "rakko"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-03"
     ],
@@ -6835,7 +7728,7 @@
     "characters": [
       "shisa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-04-30",
       "2026-12-03"
@@ -6886,7 +7779,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-04-24",
       "2026-12-03"
@@ -7072,7 +7965,7 @@
       "rakko",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-10-16",
       "2026-12-03"
@@ -7451,7 +8344,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-10-22",
       "2026-12-03"
@@ -7554,7 +8447,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-10-22",
       "2026-12-03"
@@ -7651,7 +8544,7 @@
     "characters": [
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-10-22",
       "2026-12-03"
@@ -7754,7 +8647,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-09-17",
       "2026-12-03"
@@ -7880,7 +8773,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-03"
     ],
@@ -9150,7 +10043,7 @@
       "rakko",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4571609416968"
     ]
@@ -11552,7 +12445,7 @@
       "usagi",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4550432328860"
     ]
@@ -11594,7 +12487,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4550432328853"
     ]
@@ -12284,7 +13177,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-09-26",
       "2026-03-18",
@@ -12347,7 +13240,7 @@
     "characters": [
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-09-26",
       "2026-03-18",
@@ -12427,7 +13320,7 @@
       "kurimanju",
       "shisa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-11-07",
       "2025-10-16",
@@ -12695,7 +13588,7 @@
       "hachiware",
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-26"
     ],
@@ -12801,7 +13694,7 @@
     "characters": [
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-07-10",
       "2026-11-26"
@@ -13548,7 +14441,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-07-02",
       "2026-08-27",
@@ -13673,7 +14566,7 @@
       "momonga",
       "rakko"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-26"
     ],
@@ -13793,7 +14686,7 @@
     "characters": [
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-26"
     ],
@@ -13846,7 +14739,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-26"
     ],
@@ -13953,7 +14846,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-26"
     ],
@@ -14023,7 +14916,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-26"
     ],
@@ -14315,7 +15208,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-26"
     ],
@@ -15480,7 +16373,7 @@
       "momonga",
       "rakko"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-02-29",
       "2024-05-16",
@@ -15562,7 +16455,7 @@
     "characters": [
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-01-09",
       "2025-12-19",
@@ -15883,7 +16776,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-06-19",
       "2026-11-19"
@@ -16894,7 +17787,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-19"
     ],
@@ -18073,7 +18966,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-10-09",
       "2025-11-06",
@@ -19047,7 +19940,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-07-09",
       "2026-08-27",
@@ -19095,7 +19988,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-07-09",
       "2026-08-27",
@@ -19371,7 +20264,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-10-01",
       "2026-11-12"
@@ -19396,7 +20289,7 @@
       "usagi",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-12"
     ],
@@ -20573,7 +21466,7 @@
       "hachiware",
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4901770755663"
     ]
@@ -24390,7 +25283,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-12-06",
       "2026-10-22"
@@ -25414,7 +26307,7 @@
       "hachiware",
       "rakko"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4550432346055"
     ]
@@ -28753,7 +29646,7 @@
     "characters": [
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-10-08"
     ],
@@ -35330,7 +36223,7 @@
       "momonga",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-06-05",
       "2025-08-21",
@@ -39260,7 +40153,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4571609407225"
     ]
@@ -44246,7 +45139,7 @@
       "hachiware",
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4901770056449"
     ]
@@ -44395,7 +45288,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4550726019634"
     ]
@@ -49674,7 +50567,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4548598445583"
     ]
@@ -56519,7 +57412,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2023-12-14",
       "2024-02-15",
@@ -57733,7 +58626,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4571609389514"
     ]
