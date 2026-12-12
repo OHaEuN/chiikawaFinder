@@ -4075,7 +4075,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4547855361536"
     ]
@@ -4695,6 +4695,31 @@
     "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4571609404361"
+    ]
+  },
+  {
+    "id": "cm-4570189202695",
+    "name": "ちいかわベーカリー キャップ パンなトリオ ナチュラル",
+    "brand": "치이카와 마켓",
+    "category": "의류",
+    "releaseDate": "2026-04-03",
+    "price": "3,850엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189202695_1_0f36615f-f8a2-427a-b26e-f633d282b0f6.jpg?v=1775029915",
+    "buyUrl": "https://chiikawamarket.jp/products/4570189202695",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "パンなトリオを刺繍で施したキャップです。 ベージュ×ブラウンの配色がおしゃれ。 季節問わず使えます♪ サイズ（約）：フリー 材質： 本体：綿100% 刺しゅう糸：ポリエステル100% 製造地：中国",
+    "characters": [
+      "usagi",
+      "chiikawa",
+      "hachiware"
+    ],
+    "available": false,
+    "restocks": [
+      "2026-06-11"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4570189202695"
     ]
   },
   {
@@ -9310,6 +9335,39 @@
     ]
   },
   {
+    "id": "cm-4570189199438",
+    "name": "まじかるちいかわ ZIPパーカー キラキラ ブラック",
+    "brand": "치이카와 마켓",
+    "category": "의류",
+    "releaseDate": "2025-10-24",
+    "price": "5,390엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189199438_1.jpg?v=1761102635",
+    "buyUrl": "https://chiikawamarket.jp/products/4570189199438",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "箔プリントのまじかるちいかわロゴが特徴的なZIPパーカー。 バッグプリントはちいかわ達の可愛いおかおデザイン♡ Tシャツとオソロでまじかるちいかわコーデの完成！ サイズ（約）： Mサイズ：着丈67×身幅55×肩幅48×袖丈60cm Lサイズ：着丈71×身幅58×肩幅52×袖丈61cm 材質：ポリエステル65% 綿35%",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "chiikawa",
+      "kabutomushi",
+      "shisa",
+      "hachiware",
+      "momonga",
+      "rakko",
+      "furuhonya"
+    ],
+    "available": false,
+    "restocks": [
+      "2025-12-19",
+      "2026-04-15",
+      "2026-06-11"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4570189199438"
+    ]
+  },
+  {
     "id": "cm-4571609379973",
     "name": "まじかるちいかわ 前髪クリップ（ちいかわ）",
     "brand": "치이카와 마켓",
@@ -10073,6 +10131,105 @@
     "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4570189191074"
+    ]
+  },
+  {
+    "id": "cm-4570189197199",
+    "name": "シーサーのおみやげやさん エコバッグ 全速力 イエロー",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2025-08-01",
+    "price": "2,750엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189197199_1.jpg?v=1753765597",
+    "buyUrl": "https://chiikawamarket.jp/products/4570189197199",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "勢いよく駆け抜けるシーサーの姿が印象的な、元気をもらえるポーチ付きエコバッグ♪ 持ち運びにも便利で、デイリー使いにぴったりのアイテムです。 サイズ（約）： 使用時：H560×W330mm（持ち手：20cm） ポーチ状畳み時：直径120×H30mm 材質：ポリエステル100% 製造地：中国",
+    "characters": [
+      "shisa"
+    ],
+    "available": false,
+    "restocks": [
+      "2025-09-04",
+      "2025-12-19",
+      "2026-06-11"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4570189197199"
+    ]
+  },
+  {
+    "id": "cm-4570189197182",
+    "name": "シーサーのおみやげやさん Tシャツ イーヤサーサー ブラック",
+    "brand": "치이카와 마켓",
+    "category": "의류",
+    "releaseDate": "2025-08-01",
+    "price": "3,190엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189196871_1.jpg?v=1753765703",
+    "buyUrl": "https://chiikawamarket.jp/products/4570189197182",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "「イーヤサーサ」の文字がインパクト抜群！ 可愛さがぎゅっと詰まった、思わず一緒に踊りたくなるようなTシャツ。 サイズ（約）： Sサイズ：着丈65×身幅49×肩幅42×袖丈19cm Mサイズ：着丈69×身幅52×肩幅46×袖丈20cm Lサイズ：着丈73×身幅55×肩幅50×袖丈22cm XLサイズ：着丈77×身幅58×",
+    "characters": [
+      "shisa"
+    ],
+    "available": false,
+    "restocks": [
+      "2025-09-04",
+      "2025-12-19",
+      "2026-06-11"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4570189197182"
+    ]
+  },
+  {
+    "id": "cm-4570189197175",
+    "name": "シーサーのおみやげやさん Tシャツ おいシーサー ホワイト",
+    "brand": "치이카와 마켓",
+    "category": "의류",
+    "releaseDate": "2025-08-01",
+    "price": "3,190엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189196840_1.jpg?v=1753765800",
+    "buyUrl": "https://chiikawamarket.jp/products/4570189197175",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "「おいシーサー」のロゴがユニークで目を引く、遊び心たっぷりの一枚！ 思わずクスッと笑顔になれる、着るだけで気分が上がるデザインです。 サイズ（約）： Sサイズ：着丈65×身幅49×肩幅42×袖丈19cm Mサイズ：着丈69×身幅52×肩幅46×袖丈20cm Lサイズ：着丈73×身幅55×肩幅50×袖丈22cm XLサイ",
+    "characters": [
+      "shisa"
+    ],
+    "available": false,
+    "restocks": [
+      "2025-09-04",
+      "2025-12-19",
+      "2026-06-11"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4570189197175"
+    ]
+  },
+  {
+    "id": "cm-4570189197205",
+    "name": "シーサーのおみやげやさん エコバッグ いっぱい ホワイト",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2025-08-01",
+    "price": "2,750엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189197205_1.jpg?v=1753765507",
+    "buyUrl": "https://chiikawamarket.jp/products/4570189197205",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "たくさんのシーサーたちが目を引く、見ているだけで楽しくなるデザイン。 青とオレンジの爽やかな配色が映える、気分も明るくなるポーチ付きエコバッグです♪ サイズ（約）： 使用時：H560×W330mm（持ち手：20cm） ポーチ状畳み時：直径120×H30mm 材質：ポリエステル100% 製造地：中国",
+    "characters": [
+      "shisa"
+    ],
+    "available": false,
+    "restocks": [
+      "2025-09-04",
+      "2026-06-11"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4570189197205"
     ]
   },
   {
@@ -10879,6 +11036,60 @@
     "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4571609366188"
+    ]
+  },
+  {
+    "id": "cm-4570189195256",
+    "name": "まじかるちいかわ トートバッグ 悪いバージョンだ みんな ラベンダー",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2025-05-23",
+    "price": "4,180엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189195256_1.jpg?v=1747730161",
+    "buyUrl": "https://chiikawamarket.jp/products/4570189195256",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "悪いバージョンのみんなが集合！ 両サイドや内側、裏側にもポケットがあって色々入れられちゃうトートバッグです。内側生地のハート柄もかわいい！ サイズ（約）：H400×W470mm（持ち手：30cm） 重さ（約）：295g 材質：綿100% 製造地：中国",
+    "characters": [
+      "usagi",
+      "chiikawa",
+      "hachiware",
+      "momonga"
+    ],
+    "available": false,
+    "restocks": [
+      "2025-12-19",
+      "2026-04-15",
+      "2026-06-11"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4570189195256"
+    ]
+  },
+  {
+    "id": "cm-4570189195263",
+    "name": "まじかるちいかわ トートバッグ 悪いバージョンだ ちいかわとモモンガ ブラック",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2025-05-23",
+    "price": "4,180엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189195263_1.jpg?v=1747730069",
+    "buyUrl": "https://chiikawamarket.jp/products/4570189195263",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "ちいかわ、モモンガの悪いバージョンペア！ 両サイドや内側、裏側にもポケットがあって色々入れられちゃうトートバッグです。内側生地のハート柄もかわいい！ サイズ（約）：H400×W470mm（持ち手：30cm） 重さ（約）：295g 材質：綿100% 製造地：中国",
+    "characters": [
+      "chiikawa",
+      "momonga"
+    ],
+    "available": false,
+    "restocks": [
+      "2025-12-19",
+      "2026-04-15",
+      "2026-06-11"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4570189195263"
     ]
   },
   {
@@ -12246,6 +12457,31 @@
     ]
   },
   {
+    "id": "cm-4570189191012",
+    "name": "ちいかわベーカリー Tシャツ 窓からチラッと ホワイト",
+    "brand": "치이카와 마켓",
+    "category": "의류",
+    "releaseDate": "2024-10-29",
+    "price": "3,080엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189191012_1.jpg?v=1729660537",
+    "buyUrl": "https://chiikawamarket.jp/products/4570189191012",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "「よれない・透けない・長持ちする」といった三拍子がそろった上質な一枚に仕上げています。 丈夫な首もとを実現するため、首まわりの縫製に「ダブルステッチ」を採用 サイズ（約）： Mサイズ：着丈69×身幅52×肩幅46×袖丈20cm Lサイズ：着丈73×身幅55×肩幅50×袖丈22cm XLサイズ：着丈77×身幅58×肩幅5",
+    "characters": [
+      "usagi"
+    ],
+    "available": false,
+    "restocks": [
+      "2025-08-07",
+      "2026-04-15",
+      "2026-06-11"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4570189191012"
+    ]
+  },
+  {
     "id": "cm-4582662952935",
     "name": "ちいかわベーカリー 素焼きコースター（転んだ）",
     "brand": "치이카와 마켓",
@@ -12288,7 +12524,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-12-19",
       "2026-03-05"
@@ -18258,6 +18494,89 @@
     ],
     "sources": [
       "https://chiikawamarket.jp/products/4582664152531"
+    ]
+  },
+  {
+    "id": "cm-4570189187886",
+    "name": "まじかるちいかわ トートバッグ Magical Chiikawa ナチュラル",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2024-03-14",
+    "price": "2,530엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/005_c5355ca4-ab98-48ad-aa8e-b60abec9273d.jpg?v=1710233889",
+    "buyUrl": "https://chiikawamarket.jp/products/4570189187886",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "シーチング生地と比較して中身が透けにくく、くっしゅとしたフォルムが個性的、リボン結びもかわいいね♪ サイズ： 本体：約H350×W400×持ち手620mm（持ち手の幅25mm） 材質：コットン 製造地： 本体：バングラデシュ プリント：日本",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "chiikawa",
+      "kabutomushi",
+      "shisa",
+      "hachiware",
+      "momonga",
+      "rakko",
+      "furuhonya"
+    ],
+    "available": false,
+    "restocks": [
+      "2025-02-27",
+      "2026-04-15",
+      "2026-06-11"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4570189187886"
+    ]
+  },
+  {
+    "id": "cm-4570189187893",
+    "name": "まじかるちいかわ トートバッグ BAD CHIIKAWA ブラック",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2024-03-14",
+    "price": "2,530엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/009_9007e85b-7d34-45a6-bbf7-5343c623c04b.jpg?v=1710233871",
+    "buyUrl": "https://chiikawamarket.jp/products/4570189187893",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "シーチング生地と比較して中身が透けにくく、くっしゅとしたフォルムが個性的、リボン結びもかわいいね♪ サイズ： 本体：約H350×W400×持ち手620mm（持ち手の幅25mm） 材質：コットン 製造地： 本体：バングラデシュ プリント：日本",
+    "characters": [
+      "chiikawa"
+    ],
+    "available": false,
+    "restocks": [
+      "2025-02-27",
+      "2026-04-15",
+      "2026-06-11"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4570189187893"
+    ]
+  },
+  {
+    "id": "cm-4570189187909",
+    "name": "まじかるちいかわ トートバッグ GIVE ME POWER！！ ナチュラル",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2024-03-14",
+    "price": "2,530엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/001_5e83e22d-e827-4777-9541-9b762a0005ff.jpg?v=1710233849",
+    "buyUrl": "https://chiikawamarket.jp/products/4570189187909",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "シーチング生地と比較して中身が透けにくく、くっしゅとしたフォルムが個性的、リボン結びもかわいいね♪ サイズ： 本体：約H350×W400×持ち手620mm（持ち手の幅25mm） 材質：コットン 製造地： 本体：バングラデシュ プリント：日本",
+    "characters": [
+      "hachiware"
+    ],
+    "available": false,
+    "restocks": [
+      "2025-02-27",
+      "2026-04-15",
+      "2026-06-11"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4570189187909"
     ]
   },
   {
