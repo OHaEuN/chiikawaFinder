@@ -675,7 +675,7 @@
     "country": "JP",
     "description": "サイズ（約）：80×60mm以内 材質：PET 製造地：日本",
     "characters": [],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4571609389309"
     ]
@@ -10270,7 +10270,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-10-16"
     ],

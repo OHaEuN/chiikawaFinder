@@ -3270,7 +3270,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-02-08",
       "2024-04-11",
@@ -5961,7 +5961,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -6009,7 +6009,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -6161,7 +6161,7 @@
       "rakko",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -14535,7 +14535,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-09-03",
       "2026-10-22",
@@ -15277,7 +15277,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-26"
     ],
@@ -35279,7 +35279,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4550726007273"
     ]
@@ -49094,7 +49094,7 @@
       "hachiware",
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4570189208208"
     ]
@@ -58939,135 +58939,6 @@
     ],
     "sources": [
       "https://chiikawamarket.jp/products/4901770777153"
-    ]
-  },
-  {
-    "id": "daewon-magical-popup",
-    "name": "매지컬 치이카와 마스코트 · 나쁜 버전 마스코트 · 천사&악마 시리즈",
-    "brand": "대원미디어",
-    "collab": "매지컬 치이카와 팝업스토어(아이파크몰 용산)",
-    "category": "인형/마스코트",
-    "releaseDate": "2026-06-12",
-    "price": "가격 미정",
-    "image": "https://cdn.popga.co.kr/spot/7303/main/f2ce8164-d9e3-4c2e-b664-2b590695f758_1780046803428_thumbnail_MAIN_W480.webp",
-    "buyUrl": "https://popga.co.kr/popup/7303",
-    "buyAt": "매지컬 치이카와 팝업(아이파크몰 용산)",
-    "country": "KR",
-    "description": "마법소녀로 변신한 콘셉트의 팝업 한정 굿즈입니다. 방문객에게 홀로그램 스티커를, 5만원 이상 구매 시 신용카드 스티커를 증정했습니다.",
-    "characters": [
-      "chiikawa",
-      "hachiware",
-      "usagi"
-    ],
-    "sources": [
-      "https://www.popcondplay.com/ip/news/view/575",
-      "https://popga.co.kr/popup/7303"
-    ]
-  },
-  {
-    "id": "cm-4570189203906",
-    "name": "ドライTシャツ RUN モモンガ古本屋 ブラック",
-    "brand": "치이카와 마켓",
-    "category": "의류",
-    "releaseDate": "2026-06-12",
-    "price": "3,520엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189203906_1_0291cfa7-18f3-40ec-8638-909e3dab9d16.jpg?v=1780621894",
-    "buyUrl": "https://chiikawamarket.jp/products/4570189203906",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ベタつかない、ストレスフリーな一枚。 ドライタッチ素材×吸水速乾機能で、汗をかいてもさらっと快適な着心地をキープ。 ※着用画像はサンプル品を用いて撮影しております。実際の商品と色味・仕様・サイズ感などが一部異なる場合がございます。 サイズ（約）： Mサイズ：着丈68×身幅51×肩幅47×袖丈21cm Lサイズ：着丈71",
-    "characters": [
-      "momonga",
-      "furuhonya"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4570189203906"
-    ]
-  },
-  {
-    "id": "cm-4570189203876",
-    "name": "ドライTシャツ MOVE みんな ホワイト",
-    "brand": "치이카와 마켓",
-    "category": "의류",
-    "releaseDate": "2026-06-12",
-    "price": "3,520엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189203876_1_55b0269b-789d-4e54-a26b-f0a4b0675385.jpg?v=1780621766",
-    "buyUrl": "https://chiikawamarket.jp/products/4570189203876",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "ベタつかない、ストレスフリーな一枚。 ドライタッチ素材×吸水速乾機能で、汗をかいてもさらっと快適な着心地をキープ。 ※着用画像はサンプル品を用いて撮影しております。実際の商品と色味・仕様・サイズ感などが一部異なる場合がございます。 サイズ（約）： Mサイズ：着丈68×身幅51×肩幅47×袖丈21cm Lサイズ：着丈71",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4570189203876"
-    ]
-  },
-  {
-    "id": "cm-4570189206228",
-    "name": "ぷっくりアップリケポーチ ハチワレ＆うさぎ ブルー",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-06-12",
-    "price": "2,750엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189206228_1.jpg?v=1781124625",
-    "buyUrl": "https://chiikawamarket.jp/products/4570189206228",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "思わず触りたくなる、ぷっくりとしたアップリケがポイントのポーチ。 ハチワレとうさぎが寄り添う姿が愛らしく、見ているだけで心がふっと軽くなるようなデザインです。 サイドの織ネームには、「Have a Good Day」あなたに贈る小さな幸せの言葉を込めています。 イヤホンやリップなど、小物収納にぴったりなサイズ感◎ カラ",
-    "characters": [
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4570189206228"
-    ]
-  },
-  {
-    "id": "cm-4570189206235",
-    "name": "ぷっくりアップリケポーチ くりまんじゅう＆シーサー グリーン",
-    "brand": "치이카와 마켓",
-    "category": "잡화",
-    "releaseDate": "2026-06-12",
-    "price": "2,750엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570189206235_1.jpg?v=1781124651",
-    "buyUrl": "https://chiikawamarket.jp/products/4570189206235",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "思わず触りたくなる、ぷっくりとしたアップリケがポイントのポーチ。 落ち着いたカラーの中にくりまんじゅうとシーサーの愛らしい表情が映え、日常の中の小さな幸せを感じられるデザインです。 サイドの織ネームには、「Have a Good Day」あなたに贈る小さな幸せの言葉を込めています。 イヤホンやリップなど、小物収納にぴっ",
-    "characters": [
-      "shisa"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4570189206235"
-    ]
-  },
-  {
-    "id": "cm-4570117927188",
-    "name": "くりまんじゅうの炙りしめ鯖スナック",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-06-12",
-    "price": "181엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4570117927188_1_01b6784e-bea9-4af6-be70-3b013c407b9e.jpg?v=1781156266",
-    "buyUrl": "https://chiikawamarket.jp/products/4570117927188",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "くりまんじゅうが好む”炙りしめ鯖”の味のスナックが登場! おつまみ風デザインのステッカー1枚が付属した、おやつにもおつまみにもぴったりのスナックです。 ※パッケージ2種はランダムお届けになります。 サイズ（約）：（ステッカー）H55×W44mm 内容：おつまみ風ステッカー1枚付き、スナック菓子21g 重さ（約）：30g",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "sources": [
-      "https://chiikawamarket.jp/products/4570117927188"
     ]
   }
 ]
