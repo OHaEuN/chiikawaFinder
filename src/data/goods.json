@@ -5067,7 +5067,7 @@
     "characters": [
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-07-23",
       "2026-11-12",
@@ -7451,7 +7451,7 @@
     "characters": [
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-09-18",
       "2026-12-03"
