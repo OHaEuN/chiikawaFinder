@@ -7,7 +7,7 @@ import { PlaceCard } from '@/components/PlaceCard';
 import { Tag } from '@/components/Tag';
 
 export const metadata: Metadata = {
-  title: '발매 · 재입고 캘린더',
+  title: '치이카와 굿즈 발매 · 재입고 캘린더',
   description: '앞으로 나올 치이카와 굿즈와 최근 다시 들어온 상품을 날짜순으로 모았습니다.',
 };
 

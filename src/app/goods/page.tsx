@@ -4,7 +4,7 @@ import { GoodsExplorer } from './GoodsExplorer';
 import { GoodsTabs } from '@/components/GoodsTabs';
 
 export const metadata: Metadata = {
-  title: '굿즈 신상',
+  title: '치이카와 굿즈 신상',
   description:
     '치이카와 공식몰 굿즈를 매일 확인해 모았습니다. 일본어 상품명을 한국어로 바꿔 두어 인형·키링·문구를 한국어로 검색할 수 있고, 품절 여부와 가격을 함께 봅니다.',
 };

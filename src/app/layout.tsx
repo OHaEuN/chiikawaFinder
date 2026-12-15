@@ -33,9 +33,10 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://chiikawa-finder.ve
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: '치이카와 파인더', template: '%s | 치이카와 파인더' },
+  // 홈 제목은 '치이카와 굿즈'로 찾는 사람이 검색 결과에서 바로 알아보게 사이트 이름 뒤에 하는 일을 붙인다.
+  title: { default: '치이카와 파인더 - 치이카와 굿즈 신상 · 품절 · 재입고, 팝업스토어 지도', template: '%s | 치이카와 파인더' },
   description:
-    '치이카와 굿즈를 살 때 보는 곳. 공식몰을 매일 확인해 오늘 품절된 것과 새로 올라온 것을 모으고, 일본어 상품명을 한국어로 바꾸고, 환율과 관부가세까지 더한 실구매가를 계산합니다.',
+    '치이카와 굿즈 정보를 한곳에 모은 사이트. 치이카와 마켓 공식몰을 매일 확인해 신상과 품절, 재입고를 모으고, 일본어 상품명을 한국어로 바꿔 원화 가격과 함께 보여 줍니다. 팝업스토어와 매장은 지도로 찾아볼 수 있습니다.',
   // 제목과 설명은 페이지마다 쓰는 값을 그대로 물려받는다.
   openGraph: {
     type: 'website',

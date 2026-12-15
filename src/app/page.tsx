@@ -20,6 +20,18 @@ const TILES: { href: string; icon: IconName; title: string; desc: string }[] = [
 
 const HOME_LIMIT = 8;
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://chiikawa-finder.vercel.app/';
+
+/** 구글이 검색 결과 위에 띄우는 사이트 이름. 없으면 도메인(vercel.app)이 대신 뜬다. */
+const WEBSITE_SCHEMA = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: '치이카와 파인더',
+  alternateName: ['치이카와 굿즈 파인더', 'Chiikawa Finder'],
+  url: SITE_URL,
+  inLanguage: 'ko',
+});
+
 export default function HomePage() {
   const ongoing = PLACES.filter((p) => isOngoing(p) && p.period).slice(0, 4);
   const summaries = goodsSummaries();
@@ -27,6 +39,7 @@ export default function HomePage() {
   const verdict = fxVerdict(fxSeries(HISTORY));
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: WEBSITE_SCHEMA }} />
       <section className="hero">
         <div className="hero-copy">
           <h1>치이카와 파인더</h1>

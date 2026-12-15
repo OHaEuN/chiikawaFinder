@@ -7,7 +7,7 @@ import { themeCover } from '@/lib/themes';
 import { GoodsTabs } from '@/components/GoodsTabs';
 
 export const metadata: Metadata = {
-  title: '인기 테마 굿즈',
+  title: '치이카와 인기 테마 굿즈',
   description: '마지카루 치이카와, 치이카와 클리닉 같은 인기 테마의 공식몰 상품을 테마별로 모았습니다. 가격과 지금 판매 중인지, 품절인지를 함께 봅니다.',
 };
 
