@@ -6,7 +6,7 @@ import { Tag } from '@/components/Tag';
 import { CostCalculator } from './CostCalculator';
 
 export const metadata: Metadata = {
-  title: '직구 계산기',
+  title: '치이카와 굿즈 직구 계산기',
   description: '치이카와 굿즈를 직구하거나 공구로 살 때 최종 얼마인지, 공구 환율에 수수료가 얼마나 섞였는지 계산합니다.',
 };
 

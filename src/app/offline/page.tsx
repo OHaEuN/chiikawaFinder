@@ -4,7 +4,7 @@ import { PLACES } from '@/lib/data';
 import { OfflineExplorer } from './OfflineExplorer';
 
 export const metadata: Metadata = {
-  title: '오프라인 콘텐츠',
+  title: '치이카와 팝업스토어 · 매장 지도',
   description:
     '치이카와 랜드와 콜라보 카페, 팝업스토어를 지도에 모았습니다. 지금 열려 있는 곳과 끝난 곳, 매장별 한정 굿즈를 함께 봅니다.',
 };

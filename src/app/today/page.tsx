@@ -9,7 +9,7 @@ import { Sparkline } from '@/components/Sparkline';
 import { Tag } from '@/components/Tag';
 
 export const metadata: Metadata = {
-  title: '오늘의 변화',
+  title: '치이카와 굿즈 오늘의 품절 · 신상',
   description:
     '치이카와 마켓을 매일 확인해 어제와 달라진 것만 모읍니다. 오늘 품절된 상품, 새로 올라온 상품, 다시 들어온 상품과 원/엔 환율 흐름.',
 };
