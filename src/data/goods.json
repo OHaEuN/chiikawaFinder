@@ -1,5 +1,45 @@
 [
   {
+    "id": "cm-4571609413806-01",
+    "name": "【予約・数量限定】ちいかわ マスコットセット（福の神なくりまんじゅう・おかめ））【2027年4月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【キャンペーン対象外】",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-12-18",
+    "price": "3,080엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609413806_01.jpg?v=1796189687",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609413806-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限定】マスコットセット（福の神なくりまんじゅう・おかめ）」と「【予約・数量限定】優しくなったうさぎとお守りセット」は、2027年4月下旬以降、入荷次第の順次発送を予定しております。 ◆本商品と他の商品を同じカートでご注文され",
+    "characters": [
+      "kurimanju"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609413806-01"
+    ]
+  },
+  {
+    "id": "cm-4571609413790-01",
+    "name": "【予約・数量限定】ちいかわ 優しくなったうさぎとお守りセット【2027年4月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【キャンペーン対象外】",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-12-18",
+    "price": "2,750엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609413790_01.jpg?v=1796189669",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609413790-01",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "【必ずお読みください】 ◆数量には限りがございます。受注生産ではございません。 ◆「【予約・数量限定】マスコットセット（福の神なくりまんじゅう・おかめ）」と「【予約・数量限定】優しくなったうさぎとお守りセット」は、2027年4月下旬以降、入荷次第の順次発送を予定しております。 ◆本商品と他の商品を同じカートでご注文され",
+    "characters": [
+      "usagi"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609413790-01"
+    ]
+  },
+  {
     "id": "cm-4571609419976",
     "name": "ラバーストラップキーホルダー（古本屋）",
     "brand": "치이카와 마켓",
@@ -4045,7 +4085,7 @@
     "characters": [
       "shisa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-07-10",
       "2026-12-10"
@@ -4301,7 +4341,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-10-09",
       "2025-10-23",
@@ -5215,7 +5255,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-09-10",
       "2026-12-10"
@@ -6131,7 +6171,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -6232,7 +6272,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10"
     ],
@@ -7553,7 +7593,7 @@
     "characters": [
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-03"
     ],
@@ -13482,7 +13522,7 @@
       "momonga",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-05-21",
       "2026-10-01",
@@ -14262,7 +14302,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-26"
     ],
@@ -14768,7 +14808,7 @@
       "momonga",
       "rakko"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-09-10",
       "2026-11-26"
@@ -17893,7 +17933,7 @@
       "hachiware",
       "momonga"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-19"
     ],
@@ -29554,7 +29594,7 @@
     "characters": [
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-10-08"
     ],
@@ -30497,7 +30537,7 @@
       "rakko",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4570189211741"
     ]
@@ -36401,7 +36441,7 @@
     "characters": [
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-09-17"
     ],
@@ -57547,7 +57587,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-02-07",
       "2026-04-30",
