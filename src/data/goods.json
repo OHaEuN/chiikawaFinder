@@ -5168,31 +5168,6 @@
     ]
   },
   {
-    "id": "cm-4904650009368",
-    "name": "CRチャッカマンmini",
-    "brand": "치이카와 마켓",
-    "category": "기타",
-    "releaseDate": "2026-11-27",
-    "price": "363엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4904650009368_1.jpg?v=1783408025",
-    "buyUrl": "https://chiikawamarket.jp/products/4904650009368",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "「カチッ。……熱いかも……。」あの日の灯りを再現！？ちいかわ仕様のCRチャッカマン®miniが誕生！ サイズ（約）：H161×W45×D15.3mm 重さ（約）：44.9g 材質： 本体：ABS樹脂 パイプ：鉄 ガスタンク：AS樹脂 製造地：日本 ※銀系無機抗菌剤使用した抗菌仕様 ※子供の事故防止の為、着火レバーを重く",
-    "characters": [
-      "usagi",
-      "chiikawa",
-      "hachiware"
-    ],
-    "available": false,
-    "restocks": [
-      "2026-12-10"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4904650009368"
-    ]
-  },
-  {
     "id": "cm-4547274055108",
     "name": "アニメ『ちいかわ』 ミニがま口コインケース（古本屋）",
     "brand": "치이카와 마켓",
@@ -5948,7 +5923,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-10-29",
       "2026-11-12",
@@ -8363,7 +8338,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-03"
     ],
@@ -55290,116 +55265,6 @@
     "available": true,
     "sources": [
       "https://chiikawamarket.jp/products/4571609397267"
-    ]
-  },
-  {
-    "id": "cm-4901770777146",
-    "name": "ボンボンドロップシール（モモンガ）",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2025-11-21",
-    "price": "550엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4901770777146_1.jpg?v=1763537398",
-    "buyUrl": "https://chiikawamarket.jp/products/4901770777146",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "まるでレジンみたいにぷっくりつやつやな立体感が可愛いシール！ お気に入りのグッズを可愛くデコレーションできます。 サイズ（約）：H200×W95×D7mm 重さ（約）：33g 材質：PVC 製造地：中国",
-    "characters": [
-      "momonga"
-    ],
-    "available": false,
-    "restocks": [
-      "2025-12-04",
-      "2026-06-16"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4901770777146"
-    ]
-  },
-  {
-    "id": "cm-4901770777177",
-    "name": "ボンボンドロップシール（みんな・ニコニコ）",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2025-11-21",
-    "price": "550엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4901770777184_1_65e6432c-81ec-4326-bfde-2a468fff13f3.jpg?v=1763631355",
-    "buyUrl": "https://chiikawamarket.jp/products/4901770777177",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "まるでレジンみたいにぷっくりつやつやな立体感が可愛いシール！ お気に入りのグッズを可愛くデコレーションできます。 サイズ（約）：H200×W95×D7mm 重さ（約）：33g 材質：PVC 製造地：中国",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya"
-    ],
-    "available": false,
-    "restocks": [
-      "2025-12-04",
-      "2026-06-16"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4901770777177"
-    ]
-  },
-  {
-    "id": "cm-4901770777184",
-    "name": "ボンボンドロップシール（みんな・ポーズ）",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2025-11-21",
-    "price": "550엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4901770777177_1_330dd13a-b05b-49ab-9861-83104b01eda7.jpg?v=1763631471",
-    "buyUrl": "https://chiikawamarket.jp/products/4901770777184",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "まるでレジンみたいにぷっくりつやつやな立体感が可愛いシール！ お気に入りのグッズを可愛くデコレーションできます。 サイズ（約）：H200×W95×D7mm 重さ（約）：33g 材質：PVC 製造地：中国",
-    "characters": [
-      "usagi",
-      "kurimanju",
-      "chiikawa",
-      "shisa",
-      "hachiware",
-      "momonga",
-      "rakko",
-      "furuhonya"
-    ],
-    "available": false,
-    "restocks": [
-      "2025-12-04",
-      "2026-06-16"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4901770777184"
-    ]
-  },
-  {
-    "id": "cm-4901770777153",
-    "name": "ボンボンドロップシール（古本屋）",
-    "brand": "치이카와 마켓",
-    "category": "문구",
-    "releaseDate": "2025-11-21",
-    "price": "550엔",
-    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4901770777153_1_6b78a159-0dc2-4c21-b79c-99012b032a89.jpg?v=1763540542",
-    "buyUrl": "https://chiikawamarket.jp/products/4901770777153",
-    "buyAt": "치이카와 마켓 온라인",
-    "country": "JP",
-    "description": "まるでレジンみたいにぷっくりつやつやな立体感が可愛いシール！ お気に入りのグッズを可愛くデコレーションできます。 サイズ（約）：H200×W95×D7mm 重さ（約）：33g 材質：PVC 製造地：中国",
-    "characters": [
-      "furuhonya"
-    ],
-    "available": false,
-    "restocks": [
-      "2025-12-04",
-      "2026-06-16"
-    ],
-    "sources": [
-      "https://chiikawamarket.jp/products/4901770777153"
     ]
   }
 ]
