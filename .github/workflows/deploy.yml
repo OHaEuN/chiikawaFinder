@@ -1,0 +1,60 @@
+name: deploy to vercel
+
+# Vercel 이 저장소를 직접 받아 배포하던 것을 Actions 로 옮겼다.
+# 실패하면 Actions 로그에 원인이 그대로 남고, 실패한 배포는 Run workflow 로 바로 다시 돌릴 수 있다.
+on:
+  push:
+    branches: [master]
+  # 스크랩이 데이터를 갱신한 뒤에도 다시 올린다.
+  # GITHUB_TOKEN 이 만든 푸시는 push 트리거를 켜지 않아 따로 걸어 둔다.
+  workflow_run:
+    workflows: ['scrape goods']
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# 배포가 겹치면 뒤엣것을 기다리게 한다.
+concurrency:
+  group: vercel-production
+  cancel-in-progress: false
+
+env:
+  VERCEL_CLI: vercel@68.0.0
+  VERCEL_PROJECT: chiikawa-finder
+  VERCEL_SCOPE: ohrhe0801-2678
+
+jobs:
+  deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      # workflow_run 은 이벤트를 만든 커밋이 아니라 기본 브랜치 최신을 받아야 스크랩 커밋이 들어온다.
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm check
+
+      # 프로젝트 ID 를 시크릿으로 따로 두지 않고 이름으로 연결한다. 토큰 하나만 있으면 된다.
+      - name: Link project
+        run: npx --yes $VERCEL_CLI link --yes --project $VERCEL_PROJECT --scope $VERCEL_SCOPE --token=${{ secrets.VERCEL_TOKEN }}
+
+      # Vercel 프로젝트에 넣어 둔 환경변수(분석·검색엔진 확인 값)를 받아 빌드에 넣는다.
+      - name: Pull production settings
+        run: npx --yes $VERCEL_CLI pull --yes --environment=production --token=${{ secrets.VERCEL_TOKEN }}
+
+      - name: Build
+        run: npx --yes $VERCEL_CLI build --prod --token=${{ secrets.VERCEL_TOKEN }}
+
+      - name: Deploy
+        run: npx --yes $VERCEL_CLI deploy --prebuilt --prod --token=${{ secrets.VERCEL_TOKEN }}
