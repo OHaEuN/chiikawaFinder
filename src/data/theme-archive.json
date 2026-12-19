@@ -521,7 +521,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4571609390305"
     ]
@@ -1404,7 +1404,7 @@
       "shisa",
       "rakko"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4571609367826"
     ]
@@ -1484,7 +1484,7 @@
     "characters": [
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4571609370376"
     ]
@@ -3199,7 +3199,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4571609362685"
     ]
@@ -17295,7 +17295,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-09-19"
     ],
