@@ -980,7 +980,7 @@
       "rakko",
       "yoroi-san"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4901771320969"
     ]
@@ -1458,7 +1458,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-10",
       "2026-12-17"
@@ -1972,7 +1972,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-10-01",
       "2026-11-12",
@@ -4195,7 +4195,7 @@
       "rakko",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-07-10",
       "2025-12-19",
@@ -4445,7 +4445,7 @@
       "rakko",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2025-08-28",
       "2025-11-13",
@@ -5619,7 +5619,7 @@
     "country": "JP",
     "description": "サイズ：サイズ：H60×W59×D50mm 材質：アクリル 製造地：日本",
     "characters": [],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-04-11",
       "2025-07-18",
@@ -5750,7 +5750,7 @@
     "country": "JP",
     "description": "サイズ：H66×W58mm 材質：PET 製造地：日本",
     "characters": [],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-04-11",
       "2025-05-22",
@@ -5780,7 +5780,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-06-13",
       "2025-04-03",
@@ -9535,7 +9535,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-02-08",
       "2024-04-11",
@@ -10912,7 +10912,7 @@
     "characters": [
       "chiikawa"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-07-23",
       "2026-11-12",
@@ -13787,7 +13787,7 @@
       "rakko",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-03"
     ],
@@ -27413,7 +27413,7 @@
     "characters": [
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-10-29"
     ],
@@ -34628,7 +34628,7 @@
       "momonga",
       "rakko"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4901770057897"
     ]
@@ -55705,7 +55705,7 @@
       "rakko",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4571609404798"
     ]
