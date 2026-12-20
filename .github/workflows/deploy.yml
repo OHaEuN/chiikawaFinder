@@ -1,15 +1,9 @@
 name: deploy to vercel
 
-# Vercel 이 저장소를 직접 받아 배포하던 것을 Actions 로 옮겼다.
-# 실패하면 Actions 로그에 원인이 그대로 남고, 실패한 배포는 Run workflow 로 바로 다시 돌릴 수 있다.
+# 평소 배포는 Vercel 이 master 푸시를 받아 직접 한다.
+# 이 워크플로는 그게 실패했을 때 Actions 탭의 Run workflow 로 다시 올리는 용도다.
+# 같은 커밋이 두 번 배포되지 않게 자동으로는 돌지 않는다.
 on:
-  push:
-    branches: [master]
-  # 스크랩이 데이터를 갱신한 뒤에도 다시 올린다.
-  # GITHUB_TOKEN 이 만든 푸시는 push 트리거를 켜지 않아 따로 걸어 둔다.
-  workflow_run:
-    workflows: ['scrape goods']
-    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -27,10 +21,18 @@ env:
 
 jobs:
   deploy:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
-      # workflow_run 은 이벤트를 만든 커밋이 아니라 기본 브랜치 최신을 받아야 스크랩 커밋이 들어온다.
+      # 토큰이 없으면 Vercel CLI 가 '--token 값이 없다'는 말만 남기고 끝나 원인을 찾기 어렵다.
+      - name: Check token
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          if [ -z "$VERCEL_TOKEN" ]; then
+            echo "::error::저장소 Settings → Secrets and variables → Actions 에 VERCEL_TOKEN 이 없습니다."
+            exit 1
+          fi
+
       - uses: actions/checkout@v4
         with:
           ref: master
