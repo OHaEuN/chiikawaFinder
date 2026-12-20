@@ -12,8 +12,8 @@ Vercel 프로젝트의 Analytics 탭에서 기능을 켜 두면 다음 배포부
 아래 이벤트는 `src/lib/analytics.ts` 의 `track()` 으로 보낸다.
 사용자 정의 이벤트는 Vercel Pro 이상에서만 대시보드에 보인다. Hobby 에서는 호출만 되고 집계되지 않는다.
 
-배포는 `.github/workflows/deploy.yml` 이 Vercel CLI 로 한다. master 푸시와 매일 스크랩 뒤에 돌고, 저장소 Secrets 의 `VERCEL_TOKEN` 이 필요하다.
-Vercel 의 Git 자동 배포는 `vercel.json` 에서 꺼 두었다. 같은 커밋을 두 번 배포하지 않게 하려는 것이다.
+배포는 Vercel 이 master 푸시를 받아 한다.
+그게 실패하면 Actions 탭에서 `deploy to vercel` 을 Run workflow 로 돌려 다시 올린다. 저장소 Secrets 의 `VERCEL_TOKEN` 이 필요하다.
 
 ## 남기는 이벤트
 
