@@ -1,5 +1,6 @@
 import type { GoodsSummary } from '@/types/goods';
 import { lastRestock } from './restock.ts';
+import { todayKst } from './today.ts';
 
 export interface ReleaseDay {
   date: string;
@@ -8,7 +9,7 @@ export interface ReleaseDay {
   items: GoodsSummary[];
 }
 
-export const today = () => new Date().toISOString().slice(0, 10);
+export const today = () => todayKst();
 
 const daysBetween = (from: string, to: string) =>
   Math.round((Date.parse(`${to}T00:00:00Z`) - Date.parse(`${from}T00:00:00Z`)) / 86_400_000);

@@ -34,6 +34,9 @@ const RELEASE_TAG = /^(\d{8})$/;
 const PREORDER_TAG = /^PRE(\d{8})$/;
 const RESTOCK_TAG = /^RE(\d{8})$/;
 
+/** 한국 날짜로 오늘. 스크랩은 한국 아침에 돌아 UTC 로 세면 전날이 된다. src/lib/today.ts 와 같다. */
+export const todayKst = (now = new Date()) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul' }).format(now);
+
 export const cutoffDate = (today = new Date()) => {
   const d = new Date(today);
   d.setMonth(d.getMonth() - WINDOW_MONTHS);
