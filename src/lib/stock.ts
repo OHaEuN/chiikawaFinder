@@ -1,4 +1,5 @@
 import type { GoodsSummary } from '@/types/goods';
+import { todayKst } from './today.ts';
 
 export type StockState = 'upcoming' | 'available' | 'soldout' | 'unknown';
 
@@ -10,7 +11,7 @@ export type StockState = 'upcoming' | 'available' | 'soldout' | 'unknown';
  */
 export function stockState(
   goods: Pick<GoodsSummary, 'available' | 'releaseDate'>,
-  today = new Date().toISOString().slice(0, 10),
+  today = todayKst(),
 ): StockState {
   if (goods.releaseDate > today) return 'upcoming';
   if (goods.available === true) return 'available';

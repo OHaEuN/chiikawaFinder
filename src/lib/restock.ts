@@ -4,6 +4,7 @@
  * 치이카와 마켓은 상품의 75%가 품절 상태로 남아 있고, 인기 상품은 여러 번 재입고된다.
  * 몇 번 들어왔는지보다 얼마 만에 한 번씩 들어오는지가 기다릴지 리셀로 살지를 가른다.
  */
+import { todayKst } from './today.ts';
 
 /** 이 이상 재입고됐으면 정기적으로 다시 들어오는 상품으로 본다. */
 const REPEAT_THRESHOLD = 3;
@@ -48,7 +49,7 @@ export function restockCadence(restocks: string[] | undefined): RestockCadence |
 
 export function restockHint(
   goods: HasRestocks & { available?: boolean },
-  today = new Date().toISOString().slice(0, 10),
+  today = todayKst(),
 ): RestockHint | null {
   if (goods.available !== false) return null;
   const cadence = restockCadence(goods.restocks);

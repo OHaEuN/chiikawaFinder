@@ -1,5 +1,5 @@
 import { readFile, writeFile } from 'node:fs/promises';
-import { SHOP, assertYen, cutoffDate, inTheme, latestActivity, mapProduct, mergeGoods } from './lib.mjs';
+import { SHOP, assertYen, cutoffDate, inTheme, latestActivity, mapProduct, mergeGoods, todayKst } from './lib.mjs';
 import { appendDay, diffDay, emptyHistory } from './history.mjs';
 
 const OUT = new URL('../src/data/goods.json', import.meta.url);
@@ -56,7 +56,7 @@ await writeFile(THEME_ARCHIVE, JSON.stringify(archive, null, 2) + '\n');
 const { krwPerJpy } = await readJson(FX, { krwPerJpy: 0 });
 const history = await readJson(HISTORY, emptyHistory());
 const day = diffDay({
-  date: new Date().toISOString().slice(0, 10),
+  date: todayKst(),
   previous: existing,
   current: merged,
   krwPerJpy,
