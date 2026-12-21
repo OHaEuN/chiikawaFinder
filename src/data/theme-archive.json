@@ -1,5 +1,32 @@
 [
   {
+    "id": "cm-4571609395102",
+    "name": "ちいかわパーク ライティングマスコット（全8種）",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2026-06-19",
+    "price": "1,430엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609395102_0.jpg?v=1781688453",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609395102",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "夜までずっと 楽しさつづく🌠 ぴかいちの 思い出に💡 サイズ（約）： 本体：H75×W77×D30mm以内 個箱：H80×W80×D45mm BOX：H85×W164×D184mm 材質： 本体：ABS、PVC（ST基準对応可塑剤使用） ボ-ルチェーン：ステンレス 製造地：中国 ※単品はランダム仕様となっており、種",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "chiikawa",
+      "shisa",
+      "hachiware",
+      "momonga",
+      "rakko",
+      "furuhonya"
+    ],
+    "available": true,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609395102"
+    ]
+  },
+  {
     "id": "cm-4570189208413",
     "name": "ちいかわベーカリー Tシャツ 実写パンなみんな ベージュ",
     "brand": "치이카와 마켓",
@@ -17536,6 +17563,56 @@
     ]
   },
   {
+    "id": "cm-4582662950566",
+    "name": "ちいかわらんど うきうきマスコット（ハチワレ）",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2024-06-14",
+    "price": "1,760엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4582662950566_1.jpg?v=1718010117",
+    "buyUrl": "https://chiikawamarket.jp/products/4582662950566",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H115×W75×D60mm 材質： 本体：ポリエステル、ポリウレタン、ナイロン ボールチェーン：鉄 製造地：中国",
+    "characters": [
+      "hachiware"
+    ],
+    "available": false,
+    "restocks": [
+      "2024-08-07",
+      "2025-04-03",
+      "2026-06-19"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4582662950566"
+    ]
+  },
+  {
+    "id": "cm-4582662950856",
+    "name": "ちいかわらんど うきうきマスコット（うさぎ）",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2024-06-14",
+    "price": "1,760엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4582662950856_1.jpg?v=1718010171",
+    "buyUrl": "https://chiikawamarket.jp/products/4582662950856",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）：H145×W110×D90mm 材質： 本体：ポリエステル、ポリウレタン、ナイロン ボールチェーン：鉄 製造地：中国",
+    "characters": [
+      "usagi"
+    ],
+    "available": true,
+    "restocks": [
+      "2024-08-07",
+      "2025-04-03",
+      "2026-06-19"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4582662950856"
+    ]
+  },
+  {
     "id": "cm-4582662950559",
     "name": "ちいかわらんど うきうきマスコット（ちいかわ）",
     "brand": "치이카와 마켓",
@@ -25832,6 +25909,81 @@
     "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4582662929845"
+    ]
+  },
+  {
+    "id": "cm-4582662917217",
+    "name": "ちいかわらんど ぴーぽぽぬいぐるみ（ハチワレ）",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2022-12-03",
+    "price": "2,860엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/products/4582662917217_1.jpg?v=1669876339",
+    "buyUrl": "https://chiikawamarket.jp/products/4582662917217",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ：約H200×W100×D150mm 材質：ポリエステル 製造地：中国",
+    "characters": [
+      "hachiware"
+    ],
+    "available": true,
+    "restocks": [
+      "2023-10-19",
+      "2025-07-18",
+      "2026-06-19"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4582662917217"
+    ]
+  },
+  {
+    "id": "cm-4582662917200",
+    "name": "ちいかわらんど ぴーぽぽぬいぐるみ（ちいかわ）",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2022-12-03",
+    "price": "2,860엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/products/4582662917200_1.jpg?v=1669876243",
+    "buyUrl": "https://chiikawamarket.jp/products/4582662917200",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ：約H200×W100×D150mm 材質：ポリエステル 製造地：中国",
+    "characters": [
+      "chiikawa"
+    ],
+    "available": true,
+    "restocks": [
+      "2023-10-19",
+      "2025-07-18",
+      "2026-06-19"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4582662917200"
+    ]
+  },
+  {
+    "id": "cm-4582662917224",
+    "name": "ちいかわらんど ぴーぽぽぬいぐるみ（うさぎ）",
+    "brand": "치이카와 마켓",
+    "category": "인형/마스코트",
+    "releaseDate": "2022-12-03",
+    "price": "2,860엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/products/4582662917224_1.jpg?v=1669876401",
+    "buyUrl": "https://chiikawamarket.jp/products/4582662917224",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ：約H200×W100×D150mm 材質：ポリエステル 製造地：中国",
+    "characters": [
+      "usagi"
+    ],
+    "available": true,
+    "restocks": [
+      "2023-10-19",
+      "2025-07-18",
+      "2026-06-19"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4582662917224"
     ]
   },
   {
