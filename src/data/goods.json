@@ -513,7 +513,7 @@
       "rakko",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4582770092813"
     ]
@@ -2990,7 +2990,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-08-05",
       "2026-12-17"
@@ -4971,7 +4971,7 @@
       "momonga",
       "yoroi-san"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-06-06",
       "2024-07-04",
@@ -6040,7 +6040,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-11-19",
       "2026-12-17"
@@ -20135,7 +20135,7 @@
       "rakko",
       "furuhonya"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-09-17",
       "2026-11-26"
@@ -21350,7 +21350,7 @@
     "characters": [
       "usagi"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2024-01-25",
       "2024-02-21",
@@ -48011,7 +48011,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "sources": [
       "https://chiikawamarket.jp/products/4901770056432"
     ]
