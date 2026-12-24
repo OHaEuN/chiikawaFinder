@@ -1388,7 +1388,7 @@
     "characters": [
       "rakko"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-17"
     ],
@@ -60309,50 +60309,6 @@
     ],
     "sources": [
       "https://chiikawamarket.jp/products/4582664152500"
-    ]
-  },
-  {
-    "id": "daewon-fairy-album",
-    "name": "먼작귀 페어리 시리즈 네컷 앨범",
-    "brand": "대원미디어",
-    "collab": "페어리 시리즈 한국 첫 런칭",
-    "category": "문구",
-    "releaseDate": "2026-06-23",
-    "price": "10,900원",
-    "image": "https://cdn.popcondplay.com/ip_news/20260625164206_6a3cdbce48c77.jpg",
-    "buyUrl": "https://brand.naver.com/daewonmedia",
-    "buyAt": "네이버 대원미디어 브랜드스토어",
-    "country": "KR",
-    "description": "네컷 사진을 모아두는 앨범입니다. 요정이 된 치이카와 친구들 콘셉트로 국내에 처음 나온 시리즈입니다.",
-    "characters": [
-      "chiikawa",
-      "hachiware",
-      "usagi"
-    ],
-    "sources": [
-      "https://www.popcondplay.com/ip/news/view/591"
-    ]
-  },
-  {
-    "id": "daewon-fairy-mousepad",
-    "name": "먼작귀 페어리 시리즈 마우스패드 3종",
-    "brand": "대원미디어",
-    "collab": "페어리 시리즈 한국 첫 런칭",
-    "category": "문구",
-    "releaseDate": "2026-06-23",
-    "price": "5,500원",
-    "image": "https://cdn.popcondplay.com/ip_news/20260625164204_6a3cdbccce9c0.jpg",
-    "buyUrl": "https://brand.naver.com/daewonmedia",
-    "buyAt": "네이버 대원미디어 브랜드스토어",
-    "country": "KR",
-    "description": "같은 시리즈로 아크릴 키링 5,900원, 비즈 참 볼펜 6,500원, 조각 스티커팩 4,500원, 점착 메모 6,500원이 함께 나왔습니다.",
-    "characters": [
-      "chiikawa",
-      "hachiware",
-      "usagi"
-    ],
-    "sources": [
-      "https://www.popcondplay.com/ip/news/view/591"
     ]
   }
 ]
