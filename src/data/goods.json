@@ -1,5 +1,28 @@
 [
   {
+    "id": "cm-4571609412861",
+    "name": "ちいかわクリニック GPSBOX ナースになっちゃった・・・！お助けフィギュアコレクションvol.2（全4種）",
+    "brand": "치이카와 마켓",
+    "category": "피규어/프라이즈",
+    "releaseDate": "2027-01-08",
+    "price": "1,650엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412861_0_5e55812a-26ff-43cd-81a2-268c2a8bb35c.jpg?v=1795489438",
+    "buyUrl": "https://chiikawamarket.jp/products/4571609412861",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "サイズ（約）： 本体：H70×W70×D59mm 台座：H11×W74×D40mm 個箱：H120×W74×D74mm 4個入りBOX：H125×W156×D155mm 材質： 本体：PVC・ABS 台座・支柱：ABS 製造地：中国 ※単品はランダム仕様となっており、種類はお選びいただけません。 ※単品はランダム封入の",
+    "characters": [
+      "usagi",
+      "momonga",
+      "rakko",
+      "furuhonya"
+    ],
+    "available": false,
+    "sources": [
+      "https://chiikawamarket.jp/products/4571609412861"
+    ]
+  },
+  {
     "id": "cm-4571609410218",
     "name": "ふわふわヘアバンド（ちいかわ）",
     "brand": "치이카와 마켓",
@@ -1438,7 +1461,7 @@
       "chiikawa",
       "hachiware"
     ],
-    "available": true,
+    "available": false,
     "restocks": [
       "2026-12-17"
     ],
