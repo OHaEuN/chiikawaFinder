@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "days": [
     {
       "date": "2026-09-18",
@@ -3069,6 +3069,15 @@
       ],
       "soldOut": [
         "cm-4550432329201"
+      ],
+      "backInStock": []
+    },
+    {
+      "date": "2026-12-26",
+      "krwPerJpy": 8.250379,
+      "added": [],
+      "soldOut": [
+        "cm-4966279030109"
       ],
       "backInStock": []
     }

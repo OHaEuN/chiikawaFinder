@@ -11645,6 +11645,33 @@
     ]
   },
   {
+    "id": "cm-4582664158786",
+    "name": "ちいかわラーメン豚 どんぶり味噌（くりまんじゅう）",
+    "brand": "치이카와 마켓",
+    "category": "기타",
+    "releaseDate": "2025-01-17",
+    "price": "2,530엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4582664158786_1.jpg?v=1736924056",
+    "buyUrl": "https://chiikawamarket.jp/products/4582664158786",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "ちいかわラーメン豚オリジナルグッズ♪ 店舗でラーメン提供時に使用しています！ サイズ（約）：直径170×H85mm（底面：約直径82mm） 容量：1,100ml 材質：磁器 製造地：日本 ※電子レンジ・食器洗浄機・食器乾燥機 使用可 ※直火・オーブン 使用不可",
+    "characters": [
+      "kurimanju",
+      "chiikawa"
+    ],
+    "available": false,
+    "restocks": [
+      "2025-03-06",
+      "2025-05-01",
+      "2025-06-19",
+      "2026-06-25"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4582664158786"
+    ]
+  },
+  {
     "id": "cm-4571609351221",
     "name": "シーサーのおみやげやさん シャカシャカキーホルダー（くりまんじゅう）",
     "brand": "치이카와 마켓",
@@ -15850,6 +15877,35 @@
     ]
   },
   {
+    "id": "cm-4582664155082",
+    "name": "ちいかわレストラン うまカレー（鬼）レトルト",
+    "brand": "치이카와 마켓",
+    "category": "식품",
+    "releaseDate": "2024-08-08",
+    "price": "648엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4582664155082_1.jpg?v=1722502491",
+    "buyUrl": "https://chiikawamarket.jp/products/4582664155082",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "ちいかわレストランオリジナルグッズ♪ レストランの「食欲そそるHOTなフェア」の『うまカレー（鬼）』をおうちで！ ※やけどにご注意 ・中袋開封時のソース飛び散り ・電子レンジ加熱後の皿の熱さ、蒸気、具の破損 ※ラップを取る際には顔を近づけないでください。 ※中袋の開封後は1回で使い切ってください。未開封であれば、もう一",
+    "characters": [
+      "usagi",
+      "chiikawa",
+      "hachiware"
+    ],
+    "available": false,
+    "restocks": [
+      "2024-09-19",
+      "2025-01-23",
+      "2025-06-19",
+      "2025-12-04",
+      "2026-06-25"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4582664155082"
+    ]
+  },
+  {
     "id": "cm-4570189189743",
     "name": "シーサーのおみやげやさん アロハシャツ シーサー ネイビー",
     "brand": "치이카와 마켓",
@@ -17996,6 +18052,91 @@
     ]
   },
   {
+    "id": "cm-4582664152494",
+    "name": "ちいかわラーメン豚 どんぶりミニ（ちいかわ）",
+    "brand": "치이카와 마켓",
+    "category": "기타",
+    "releaseDate": "2024-03-19",
+    "price": "2,200엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4582664152494_1.jpg?v=1710477784",
+    "buyUrl": "https://chiikawamarket.jp/products/4582664152494",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "ちいかわラーメン豚オリジナルグッズ♪ 店舗で使用しているミニサイズ（ちいかわ）のどんぶりです！ サイズ：約直径164×H86mm（底面：約直径75mm） 容量：880ml 材質：磁器 製造地：日本 ※電子レンジ・食器洗浄機・食器乾燥機 使用可 ※直火・オーブン 使用不可",
+    "characters": [
+      "chiikawa"
+    ],
+    "available": false,
+    "restocks": [
+      "2024-06-13",
+      "2024-08-23",
+      "2024-12-12",
+      "2025-03-06",
+      "2025-05-01",
+      "2025-10-30",
+      "2026-04-15",
+      "2026-06-25"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4582664152494"
+    ]
+  },
+  {
+    "id": "cm-4582664152524",
+    "name": "ちいかわラーメン豚 フェイスタオル",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2024-03-19",
+    "price": "2,090엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4582664152524_1.jpg?v=1710477875",
+    "buyUrl": "https://chiikawamarket.jp/products/4582664152524",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "ちいかわラーメン豚オリジナルグッズ♪ スタッフも使用しています！ サイズ：約H350×W820mm 材質：綿100％ 製造地：日本",
+    "characters": [
+      "chiikawa"
+    ],
+    "available": false,
+    "restocks": [
+      "2024-04-25",
+      "2024-12-12",
+      "2025-06-19",
+      "2026-01-29",
+      "2026-06-25"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4582664152524"
+    ]
+  },
+  {
+    "id": "cm-4582664152500",
+    "name": "ちいかわラーメン豚 ジョッキグラス",
+    "brand": "치이카와 마켓",
+    "category": "잡화",
+    "releaseDate": "2024-03-19",
+    "price": "2,090엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4582664152500_1.jpg?v=1710477852",
+    "buyUrl": "https://chiikawamarket.jp/products/4582664152500",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "ちいかわラーメン豚オリジナルグッズ♪ 店舗で使用しているジョッキグラスです！ サイズ：約直径71×H152mm 容量：360ml 材質：ガラス 製造地：日本",
+    "characters": [
+      "anoko"
+    ],
+    "available": false,
+    "restocks": [
+      "2024-05-09",
+      "2024-08-23",
+      "2024-12-12",
+      "2025-03-06",
+      "2025-06-19",
+      "2026-06-25"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4582664152500"
+    ]
+  },
+  {
     "id": "cm-4582664152487",
     "name": "ちいかわラーメン豚 どんぶり小（ハチワレ）",
     "brand": "치이카와 마켓",
@@ -19850,6 +19991,94 @@
     ],
     "sources": [
       "https://chiikawamarket.jp/products/4570118083517"
+    ]
+  },
+  {
+    "id": "cm-4582664151640",
+    "name": "ちいかわレストラン プラワンプレート",
+    "brand": "치이카와 마켓",
+    "category": "기타",
+    "releaseDate": "2023-11-16",
+    "price": "2,200엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4582664151640_01.jpg?v=1700040278",
+    "buyUrl": "https://chiikawamarket.jp/products/4582664151640",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "ちいかわレストランオリジナルグッズです。 ちいかわレストランのメニューにて使用しています！ ※電子レンジ使用不可 サイズ：約H228×W254mm 材質：メラミン 製造地：中国",
+    "characters": [
+      "usagi",
+      "chiikawa",
+      "hachiware"
+    ],
+    "available": false,
+    "restocks": [
+      "2023-12-07",
+      "2024-02-15",
+      "2024-03-21",
+      "2024-12-12",
+      "2025-10-30",
+      "2026-06-25"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4582664151640"
+    ]
+  },
+  {
+    "id": "cm-4582664151688",
+    "name": "ちいかわレストラン カトラリーセット",
+    "brand": "치이카와 마켓",
+    "category": "기타",
+    "releaseDate": "2023-11-16",
+    "price": "2,420엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4582664151688_01.jpg?v=1700040310",
+    "buyUrl": "https://chiikawamarket.jp/products/4582664151688",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "ちいかわレストランオリジナルグッズです。 スライド式ケースに、お弁当の箸・スプーン・フォークの三点が一つになった便利なセットです！ サイズ： ケース：約H82×W193×D16mm 箸：長さ約165mm フォーク・スプーンハンドル：約H88mm 材質： 本体：ABS樹脂（耐熱温度：80度） フタ：AS樹脂（耐熱温度：8",
+    "characters": [
+      "usagi",
+      "chiikawa",
+      "hachiware"
+    ],
+    "available": false,
+    "restocks": [
+      "2024-01-11",
+      "2024-07-11",
+      "2025-05-01",
+      "2025-06-19",
+      "2026-06-25"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4582664151688"
+    ]
+  },
+  {
+    "id": "cm-4582664151824",
+    "name": "ちいかわレストラン A5封筒型ケース（イエロー）",
+    "brand": "치이카와 마켓",
+    "category": "기타",
+    "releaseDate": "2023-11-16",
+    "price": "440엔",
+    "image": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4582664151824_01.jpg?v=1700040533",
+    "buyUrl": "https://chiikawamarket.jp/products/4582664151824",
+    "buyAt": "치이카와 마켓 온라인",
+    "country": "JP",
+    "description": "ちいかわレストランのオリジナルグッズです。 フタ部分はダイカットになっており、開けると表とは違う絵柄が登場し開け閉めするのが楽しい一品です。 サイズ：約H154×W245mm 重さ：約20g 材質：PPツヤクリア0.2mm 製造地：日本",
+    "characters": [
+      "usagi",
+      "kurimanju",
+      "chiikawa",
+      "hachiware"
+    ],
+    "available": false,
+    "restocks": [
+      "2023-12-14",
+      "2024-02-15",
+      "2024-12-12",
+      "2026-06-25"
+    ],
+    "sources": [
+      "https://chiikawamarket.jp/products/4582664151824"
     ]
   },
   {
